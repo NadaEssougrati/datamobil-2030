@@ -1,0 +1,551 @@
+de,vers,mode,ligne,duree_min,cout_mad,frequence_min,capacite,distance_km
+stade_tanger,gare_tanger_ville,route,,12,,,1800.0,9.0
+stade_tanger,gare_routiere_tanger,route,,5,,,1800.0,3.0
+stade_tanger,gare_ctm_tanger,route,,12,,,1800.0,11.4
+stade_tanger,aeroport_tanger,route,,22,,,1800.0,9.4
+stade_tanger,port_tanger_med,route,,52,,,3600.0,56.7
+stade_tanger,port_tanger_ville,route,,14,,,1800.0,9.9
+stade_tanger,medina_tanger,route,,11,,,1800.0,7.8
+stade_tanger,fan_zone_tanger,route,,15,,,1800.0,11.3
+stade_tanger,gare_routiere_tetouan,route,,66,,,3600.0,68.0
+stade_tanger,gare_ctm_tetouan,route,,66,,,3600.0,68.0
+stade_tanger,tanger_medina,route,,12,,,1800.0,8.1
+stade_tanger,charf_souani,route,,8,,,1800.0,5.9
+stade_tanger,charf_mghogha,route,,16,,,1800.0,10.3
+stade_tanger,bni_makada,route,,9,,,1800.0,6.0
+stade_tanger,gueznaya,route,,12,,,1800.0,7.3
+stade_tanger,assilah,route,,37,,,3600.0,41.9
+stade_tanger,ksar_sghir,route,,40,,,3600.0,50.8
+stade_tanger,martil,route,,80,,,3600.0,80.8
+stade_tanger,tetouan,route,,66,,,3600.0,68.2
+gare_tanger_ville,stade_tanger,route,,12,,,1800.0,9.3
+gare_tanger_ville,gare_routiere_tanger,route,,14,,,1800.0,10.0
+gare_tanger_ville,gare_ctm_tanger,route,,6,,,1800.0,4.0
+gare_tanger_ville,aeroport_tanger,route,,31,,,1800.0,17.6
+gare_tanger_ville,port_tanger_med,route,,47,,,1800.0,47.0
+gare_tanger_ville,port_tanger_ville,route,,6,,,1800.0,3.8
+gare_tanger_ville,medina_tanger,route,,5,,,1800.0,3.3
+gare_tanger_ville,fan_zone_tanger,route,,4,,,1800.0,2.4
+gare_tanger_ville,gare_routiere_tetouan,route,,58,,,1800.0,56.7
+gare_tanger_ville,gare_ctm_tetouan,route,,58,,,1800.0,56.7
+gare_tanger_ville,tanger_medina,route,,6,,,1800.0,3.6
+gare_tanger_ville,charf_souani,route,,5,,,1800.0,4.3
+gare_tanger_ville,charf_mghogha,route,,6,,,1800.0,3.6
+gare_tanger_ville,bni_makada,route,,8,,,1800.0,5.6
+gare_tanger_ville,gueznaya,route,,20,,,1800.0,18.0
+gare_tanger_ville,assilah,route,,46,,,3600.0,57.6
+gare_tanger_ville,ksar_sghir,route,,36,,,3600.0,41.1
+gare_tanger_ville,fnideq,route,,66,,,3600.0,71.8
+gare_tanger_ville,mdiq,route,,75,,,1800.0,74.1
+gare_tanger_ville,martil,route,,72,,,1800.0,69.5
+gare_tanger_ville,tetouan,route,,58,,,1800.0,56.9
+gare_routiere_tanger,stade_tanger,route,,5,,,1800.0,2.9
+gare_routiere_tanger,gare_tanger_ville,route,,14,,,1800.0,9.6
+gare_routiere_tanger,gare_ctm_tanger,route,,10,,,1800.0,9.3
+gare_routiere_tanger,aeroport_tanger,route,,21,,,1800.0,10.1
+gare_routiere_tanger,port_tanger_med,route,,49,,,3600.0,55.5
+gare_routiere_tanger,port_tanger_ville,route,,16,,,1800.0,10.5
+gare_routiere_tanger,medina_tanger,route,,14,,,1800.0,10.4
+gare_routiere_tanger,fan_zone_tanger,route,,17,,,1800.0,12.0
+gare_routiere_tanger,gare_routiere_tetouan,route,,63,,,3600.0,66.8
+gare_routiere_tanger,gare_ctm_tetouan,route,,63,,,3600.0,66.8
+gare_routiere_tanger,gare_routiere_al_hoceima,route,,304,,,1800.0,294.4
+gare_routiere_tanger,tanger_medina,route,,15,,,1800.0,10.7
+gare_routiere_tanger,charf_souani,route,,11,,,1800.0,8.5
+gare_routiere_tanger,charf_mghogha,route,,14,,,1800.0,11.3
+gare_routiere_tanger,bni_makada,route,,9,,,1800.0,6.2
+gare_routiere_tanger,gueznaya,route,,9,,,1800.0,4.8
+gare_routiere_tanger,assilah,route,,36,,,3600.0,42.5
+gare_routiere_tanger,ksar_sghir,route,,37,,,3600.0,49.6
+gare_routiere_tanger,fnideq,route,,68,,,3600.0,80.4
+gare_routiere_tanger,martil,route,,77,,,3600.0,79.5
+gare_routiere_tanger,tetouan,route,,63,,,3600.0,67.0
+gare_ctm_tanger,stade_tanger,route,,12,,,1800.0,11.4
+gare_ctm_tanger,gare_tanger_ville,route,,5,,,1800.0,3.8
+gare_ctm_tanger,gare_routiere_tanger,route,,10,,,1800.0,9.4
+gare_ctm_tanger,aeroport_tanger,route,,28,,,1800.0,19.5
+gare_ctm_tanger,port_tanger_med,route,,45,,,1800.0,44.3
+gare_ctm_tanger,port_tanger_ville,route,,8,,,1800.0,5.4
+gare_ctm_tanger,medina_tanger,route,,7,,,1800.0,5.0
+gare_ctm_tanger,fan_zone_tanger,route,,8,,,1800.0,6.0
+gare_ctm_tanger,gare_routiere_tetouan,route,,56,,,1800.0,54.0
+gare_ctm_tanger,gare_ctm_tetouan,route,,55,,,1800.0,54.0
+gare_ctm_tanger,tanger_medina,route,,8,,,1800.0,5.3
+gare_ctm_tanger,charf_souani,route,,7,,,1800.0,5.1
+gare_ctm_tanger,charf_mghogha,route,,5,,,1800.0,2.3
+gare_ctm_tanger,bni_makada,route,,6,,,1800.0,3.3
+gare_ctm_tanger,gueznaya,route,,16,,,1800.0,14.3
+gare_ctm_tanger,assilah,route,,42,,,3600.0,53.8
+gare_ctm_tanger,ksar_sghir,route,,33,,,3600.0,38.3
+gare_ctm_tanger,fnideq,route,,63,,,3600.0,69.1
+gare_ctm_tanger,mdiq,route,,72,,,1800.0,71.4
+gare_ctm_tanger,martil,route,,70,,,1800.0,66.7
+gare_ctm_tanger,tetouan,route,,56,,,1800.0,54.2
+aeroport_tanger,stade_tanger,route,,22,,,1800.0,9.5
+aeroport_tanger,gare_tanger_ville,route,,31,,,1800.0,17.4
+aeroport_tanger,gare_routiere_tanger,route,,21,,,1800.0,10.2
+aeroport_tanger,gare_ctm_tanger,route,,28,,,1800.0,19.5
+aeroport_tanger,port_tanger_med,route,,64,,,1800.0,62.2
+aeroport_tanger,port_tanger_ville,route,,33,,,1800.0,18.3
+aeroport_tanger,medina_tanger,route,,30,,,1800.0,16.5
+aeroport_tanger,fan_zone_tanger,route,,34,,,1800.0,19.7
+aeroport_tanger,gare_routiere_tetouan,route,,78,,,1800.0,73.4
+aeroport_tanger,gare_ctm_tetouan,route,,77,,,1800.0,73.5
+aeroport_tanger,tanger_medina,route,,31,,,1800.0,16.7
+aeroport_tanger,charf_souani,route,,27,,,1800.0,14.6
+aeroport_tanger,charf_mghogha,route,,32,,,1800.0,21.6
+aeroport_tanger,bni_makada,route,,27,,,1800.0,14.4
+aeroport_tanger,gueznaya,route,,18,,,1800.0,6.7
+aeroport_tanger,assilah,route,,43,,,1800.0,40.2
+aeroport_tanger,ksar_sghir,route,,52,,,3600.0,56.2
+aeroport_tanger,tetouan,route,,78,,,1800.0,73.6
+port_tanger_med,stade_tanger,route,,49,,,3600.0,55.3
+port_tanger_med,gare_tanger_ville,route,,47,,,3600.0,47.5
+port_tanger_med,gare_routiere_tanger,route,,47,,,3600.0,54.1
+port_tanger_med,gare_ctm_tanger,route,,45,,,3600.0,45.2
+port_tanger_med,aeroport_tanger,route,,61,,,1800.0,60.8
+port_tanger_med,port_tanger_ville,route,,50,,,1800.0,49.1
+port_tanger_med,medina_tanger,route,,50,,,1800.0,48.7
+port_tanger_med,fan_zone_tanger,route,,47,,,3600.0,47.2
+port_tanger_med,gare_routiere_tetouan,route,,67,,,1800.0,65.6
+port_tanger_med,gare_ctm_tetouan,route,,64,,,1800.0,61.8
+port_tanger_med,tanger_medina,route,,50,,,1800.0,48.9
+port_tanger_med,charf_souani,route,,49,,,1800.0,48.7
+port_tanger_med,charf_mghogha,route,,44,,,1800.0,43.9
+port_tanger_med,bni_makada,route,,48,,,1800.0,47.6
+port_tanger_med,gueznaya,route,,49,,,3600.0,55.5
+port_tanger_med,ksar_sghir,route,,15,,,1800.0,6.6
+port_tanger_med,fnideq,route,,38,,,1800.0,27.8
+port_tanger_med,mdiq,route,,56,,,1800.0,45.8
+port_tanger_med,martil,route,,65,,,1800.0,59.7
+port_tanger_med,tetouan,route,,64,,,1800.0,62.1
+port_tanger_ville,stade_tanger,route,,13,,,1800.0,9.4
+port_tanger_ville,gare_tanger_ville,route,,5,,,1800.0,3.6
+port_tanger_ville,gare_routiere_tanger,route,,15,,,1800.0,10.6
+port_tanger_ville,gare_ctm_tanger,route,,8,,,1800.0,5.5
+port_tanger_ville,aeroport_tanger,route,,32,,,1800.0,18.0
+port_tanger_ville,port_tanger_med,route,,50,,,1800.0,49.0
+port_tanger_ville,medina_tanger,route,,3,,,1800.0,1.5
+port_tanger_ville,fan_zone_tanger,route,,7,,,1800.0,5.4
+port_tanger_ville,gare_routiere_tetouan,route,,61,,,1800.0,58.7
+port_tanger_ville,gare_ctm_tetouan,route,,61,,,1800.0,58.7
+port_tanger_ville,tanger_medina,route,,4,,,1800.0,1.8
+port_tanger_ville,charf_souani,route,,6,,,1800.0,5.1
+port_tanger_ville,charf_mghogha,route,,10,,,1800.0,7.1
+port_tanger_ville,bni_makada,route,,9,,,1800.0,6.2
+port_tanger_ville,gueznaya,route,,22,,,1800.0,16.0
+port_tanger_ville,assilah,route,,47,,,3600.0,50.4
+port_tanger_ville,ksar_sghir,route,,39,,,3600.0,43.1
+port_tanger_ville,fnideq,route,,69,,,3600.0,73.8
+port_tanger_ville,mdiq,route,,78,,,1800.0,76.1
+port_tanger_ville,martil,route,,76,,,1800.0,71.5
+port_tanger_ville,tetouan,route,,62,,,1800.0,58.9
+medina_tanger,stade_tanger,route,,12,,,1800.0,8.9
+medina_tanger,gare_tanger_ville,route,,4,,,1800.0,3.1
+medina_tanger,gare_routiere_tanger,route,,14,,,1800.0,10.1
+medina_tanger,gare_ctm_tanger,route,,7,,,1800.0,4.9
+medina_tanger,aeroport_tanger,route,,31,,,1800.0,17.5
+medina_tanger,port_tanger_med,route,,50,,,1800.0,48.5
+medina_tanger,port_tanger_ville,route,,3,,,1800.0,1.5
+medina_tanger,fan_zone_tanger,route,,6,,,1800.0,4.8
+medina_tanger,gare_routiere_tetouan,route,,61,,,1800.0,58.2
+medina_tanger,gare_ctm_tetouan,route,,60,,,1800.0,58.2
+medina_tanger,tanger_medina,route,,1,,,1800.0,0.3
+medina_tanger,charf_souani,route,,6,,,1800.0,4.5
+medina_tanger,charf_mghogha,route,,9,,,1800.0,6.6
+medina_tanger,bni_makada,route,,8,,,1800.0,5.7
+medina_tanger,gueznaya,route,,21,,,1800.0,15.4
+medina_tanger,assilah,route,,46,,,3600.0,49.9
+medina_tanger,ksar_sghir,route,,38,,,3600.0,42.5
+medina_tanger,fnideq,route,,68,,,3600.0,73.3
+medina_tanger,mdiq,route,,77,,,1800.0,75.6
+medina_tanger,martil,route,,75,,,1800.0,70.9
+medina_tanger,tetouan,route,,61,,,1800.0,58.4
+fan_zone_tanger,stade_tanger,route,,16,,,1800.0,12.5
+fan_zone_tanger,gare_tanger_ville,route,,5,,,1800.0,3.9
+fan_zone_tanger,gare_routiere_tanger,route,,18,,,1800.0,13.1
+fan_zone_tanger,gare_ctm_tanger,route,,9,,,1800.0,7.2
+fan_zone_tanger,aeroport_tanger,route,,35,,,1800.0,20.7
+fan_zone_tanger,port_tanger_med,route,,50,,,1800.0,49.0
+fan_zone_tanger,port_tanger_ville,route,,9,,,1800.0,6.3
+fan_zone_tanger,medina_tanger,route,,8,,,1800.0,5.8
+fan_zone_tanger,gare_routiere_tetouan,route,,61,,,1800.0,58.7
+fan_zone_tanger,gare_ctm_tetouan,route,,60,,,1800.0,58.8
+fan_zone_tanger,tanger_medina,route,,9,,,1800.0,6.1
+fan_zone_tanger,charf_souani,route,,9,,,1800.0,7.5
+fan_zone_tanger,charf_mghogha,route,,10,,,1800.0,6.3
+fan_zone_tanger,bni_makada,route,,11,,,1800.0,8.7
+fan_zone_tanger,gueznaya,route,,24,,,1800.0,21.3
+fan_zone_tanger,assilah,route,,50,,,3600.0,53.1
+fan_zone_tanger,ksar_sghir,route,,38,,,3600.0,43.1
+fan_zone_tanger,fnideq,route,,68,,,3600.0,73.9
+fan_zone_tanger,mdiq,route,,77,,,1800.0,76.2
+fan_zone_tanger,martil,route,,75,,,1800.0,71.5
+fan_zone_tanger,tetouan,route,,61,,,1800.0,58.9
+gare_routiere_tetouan,stade_tanger,route,,64,,,3600.0,68.0
+gare_routiere_tetouan,gare_tanger_ville,route,,59,,,1800.0,58.1
+gare_routiere_tetouan,gare_routiere_tanger,route,,61,,,3600.0,66.9
+gare_routiere_tetouan,gare_ctm_tanger,route,,56,,,1800.0,55.7
+gare_routiere_tetouan,aeroport_tanger,route,,76,,,1800.0,73.5
+gare_routiere_tetouan,port_tanger_med,route,,61,,,3600.0,63.9
+gare_routiere_tetouan,port_tanger_ville,route,,62,,,1800.0,59.7
+gare_routiere_tetouan,medina_tanger,route,,61,,,1800.0,59.3
+gare_routiere_tetouan,fan_zone_tanger,route,,58,,,1800.0,57.8
+gare_routiere_tetouan,gare_ctm_tetouan,route,,3,,,1800.0,2.0
+gare_routiere_tetouan,gare_routiere_al_hoceima,route,,243,,,1800.0,228.6
+gare_routiere_tetouan,tanger_medina,route,,62,,,1800.0,59.5
+gare_routiere_tetouan,charf_souani,route,,60,,,1800.0,59.3
+gare_routiere_tetouan,charf_mghogha,route,,55,,,1800.0,54.5
+gare_routiere_tetouan,bni_makada,route,,59,,,1800.0,58.2
+gare_routiere_tetouan,gueznaya,route,,63,,,3600.0,68.3
+gare_routiere_tetouan,ksar_sghir,route,,60,,,3600.0,67.8
+gare_routiere_tetouan,fnideq,route,,30,,,3600.0,37.1
+gare_routiere_tetouan,mdiq,route,,18,,,1800.0,18.4
+gare_routiere_tetouan,martil,route,,16,,,1800.0,13.7
+gare_routiere_tetouan,tetouan,route,,4,,,1800.0,2.6
+gare_ctm_tetouan,stade_tanger,route,,62,,,3600.0,67.0
+gare_ctm_tetouan,gare_tanger_ville,route,,57,,,3600.0,57.1
+gare_ctm_tetouan,gare_routiere_tanger,route,,59,,,3600.0,65.8
+gare_ctm_tetouan,gare_ctm_tanger,route,,54,,,3600.0,54.7
+gare_ctm_tetouan,aeroport_tanger,route,,74,,,1800.0,72.4
+gare_ctm_tetouan,port_tanger_med,route,,60,,,3600.0,61.7
+gare_ctm_tetouan,port_tanger_ville,route,,60,,,1800.0,58.6
+gare_ctm_tetouan,medina_tanger,route,,59,,,1800.0,58.2
+gare_ctm_tetouan,fan_zone_tanger,route,,56,,,3600.0,56.7
+gare_ctm_tetouan,gare_routiere_tetouan,route,,3,,,1800.0,2.3
+gare_ctm_tetouan,tanger_medina,route,,60,,,1800.0,58.5
+gare_ctm_tetouan,charf_souani,route,,58,,,1800.0,58.2
+gare_ctm_tetouan,charf_mghogha,route,,53,,,3600.0,53.4
+gare_ctm_tetouan,bni_makada,route,,57,,,1800.0,57.1
+gare_ctm_tetouan,gueznaya,route,,61,,,3600.0,67.2
+gare_ctm_tetouan,ksar_sghir,route,,58,,,3600.0,66.8
+gare_ctm_tetouan,fnideq,route,,28,,,3600.0,34.9
+gare_ctm_tetouan,mdiq,route,,17,,,1800.0,16.2
+gare_ctm_tetouan,martil,route,,16,,,1800.0,12.2
+gare_ctm_tetouan,tetouan,route,,2,,,1800.0,1.4
+gare_routiere_al_hoceima,gare_routiere_tanger,route,,300,,,1800.0,293.5
+gare_routiere_al_hoceima,gare_routiere_tetouan,route,,244,,,1800.0,230.0
+gare_routiere_al_hoceima,aeroport_al_hoceima,route,,20,,,1800.0,15.0
+gare_routiere_al_hoceima,al_hoceima,route,,3,,,1800.0,1.8
+gare_routiere_al_hoceima,imzouren,route,,21,,,1800.0,16.1
+aeroport_al_hoceima,gare_routiere_al_hoceima,route,,21,,,1800.0,14.9
+aeroport_al_hoceima,al_hoceima,route,,23,,,1800.0,16.4
+aeroport_al_hoceima,imzouren,route,,8,,,1800.0,5.4
+tanger_medina,stade_tanger,route,,12,,,1800.0,8.9
+tanger_medina,gare_tanger_ville,route,,4,,,1800.0,3.1
+tanger_medina,gare_routiere_tanger,route,,15,,,1800.0,10.1
+tanger_medina,gare_ctm_tanger,route,,7,,,1800.0,5.0
+tanger_medina,aeroport_tanger,route,,31,,,1800.0,17.5
+tanger_medina,port_tanger_med,route,,50,,,1800.0,48.5
+tanger_medina,port_tanger_ville,route,,3,,,1800.0,1.5
+tanger_medina,medina_tanger,route,,2,,,1800.0,1.0
+tanger_medina,fan_zone_tanger,route,,6,,,1800.0,4.8
+tanger_medina,gare_routiere_tetouan,route,,61,,,1800.0,58.2
+tanger_medina,gare_ctm_tetouan,route,,60,,,1800.0,58.2
+tanger_medina,charf_souani,route,,6,,,1800.0,4.5
+tanger_medina,charf_mghogha,route,,9,,,1800.0,6.6
+tanger_medina,bni_makada,route,,8,,,1800.0,5.7
+tanger_medina,gueznaya,route,,21,,,1800.0,15.4
+tanger_medina,assilah,route,,46,,,3600.0,49.9
+tanger_medina,ksar_sghir,route,,38,,,3600.0,42.5
+tanger_medina,fnideq,route,,68,,,3600.0,73.3
+tanger_medina,mdiq,route,,77,,,1800.0,75.6
+tanger_medina,martil,route,,75,,,1800.0,70.9
+tanger_medina,tetouan,route,,61,,,1800.0,58.4
+charf_souani,stade_tanger,route,,9,,,1800.0,6.4
+charf_souani,gare_tanger_ville,route,,4,,,1800.0,3.5
+charf_souani,gare_routiere_tanger,route,,11,,,1800.0,7.4
+charf_souani,gare_ctm_tanger,route,,6,,,1800.0,4.5
+charf_souani,aeroport_tanger,route,,28,,,1800.0,15.0
+charf_souani,port_tanger_med,route,,49,,,1800.0,48.4
+charf_souani,port_tanger_ville,route,,6,,,1800.0,4.6
+charf_souani,medina_tanger,route,,5,,,1800.0,3.6
+charf_souani,fan_zone_tanger,route,,7,,,1800.0,5.7
+charf_souani,gare_routiere_tetouan,route,,60,,,1800.0,58.1
+charf_souani,gare_ctm_tetouan,route,,59,,,1800.0,58.1
+charf_souani,tanger_medina,route,,6,,,1800.0,3.9
+charf_souani,charf_mghogha,route,,9,,,1800.0,6.4
+charf_souani,bni_makada,route,,5,,,1800.0,3.2
+charf_souani,gueznaya,route,,17,,,1800.0,11.7
+charf_souani,assilah,route,,43,,,3600.0,47.5
+charf_souani,ksar_sghir,route,,37,,,3600.0,42.5
+charf_souani,fnideq,route,,67,,,3600.0,73.2
+charf_souani,mdiq,route,,76,,,1800.0,75.5
+charf_souani,martil,route,,74,,,1800.0,70.9
+charf_souani,tetouan,route,,60,,,1800.0,58.3
+charf_mghogha,stade_tanger,route,,15,,,1800.0,10.0
+charf_mghogha,gare_tanger_ville,route,,6,,,1800.0,4.1
+charf_mghogha,gare_routiere_tanger,route,,14,,,1800.0,11.7
+charf_mghogha,gare_ctm_tanger,route,,5,,,1800.0,2.6
+charf_mghogha,aeroport_tanger,route,,32,,,1800.0,21.8
+charf_mghogha,port_tanger_med,route,,45,,,1800.0,43.5
+charf_mghogha,port_tanger_ville,route,,10,,,1800.0,6.5
+charf_mghogha,medina_tanger,route,,9,,,1800.0,6.1
+charf_mghogha,fan_zone_tanger,route,,8,,,1800.0,5.3
+charf_mghogha,gare_routiere_tetouan,route,,56,,,1800.0,53.3
+charf_mghogha,gare_ctm_tetouan,route,,55,,,1800.0,53.3
+charf_mghogha,tanger_medina,route,,10,,,1800.0,6.4
+charf_mghogha,charf_souani,route,,9,,,1800.0,6.1
+charf_mghogha,bni_makada,route,,8,,,1800.0,5.0
+charf_mghogha,gueznaya,route,,19,,,1800.0,16.6
+charf_mghogha,assilah,route,,45,,,3600.0,56.2
+charf_mghogha,ksar_sghir,route,,33,,,3600.0,37.6
+charf_mghogha,fnideq,route,,63,,,3600.0,68.4
+charf_mghogha,mdiq,route,,72,,,1800.0,70.7
+charf_mghogha,martil,route,,70,,,1800.0,66.0
+charf_mghogha,tetouan,route,,56,,,1800.0,53.4
+bni_makada,stade_tanger,route,,9,,,1800.0,6.0
+bni_makada,gare_tanger_ville,route,,7,,,1800.0,5.4
+bni_makada,gare_routiere_tanger,route,,9,,,1800.0,6.2
+bni_makada,gare_ctm_tanger,route,,6,,,1800.0,3.5
+bni_makada,aeroport_tanger,route,,27,,,1800.0,14.4
+bni_makada,port_tanger_med,route,,49,,,1800.0,47.4
+bni_makada,port_tanger_ville,route,,9,,,1800.0,6.2
+bni_makada,medina_tanger,route,,8,,,1800.0,5.8
+bni_makada,fan_zone_tanger,route,,10,,,1800.0,7.7
+bni_makada,gare_routiere_tetouan,route,,60,,,1800.0,57.1
+bni_makada,gare_ctm_tetouan,route,,59,,,1800.0,57.1
+bni_makada,tanger_medina,route,,9,,,1800.0,6.1
+bni_makada,charf_souani,route,,5,,,1800.0,4.1
+bni_makada,charf_mghogha,route,,9,,,1800.0,5.4
+bni_makada,gueznaya,route,,16,,,1800.0,10.5
+bni_makada,assilah,route,,43,,,3600.0,46.9
+bni_makada,ksar_sghir,route,,37,,,3600.0,41.4
+bni_makada,fnideq,route,,67,,,3600.0,72.2
+bni_makada,mdiq,route,,76,,,1800.0,74.5
+bni_makada,martil,route,,74,,,1800.0,69.8
+bni_makada,tetouan,route,,60,,,1800.0,57.3
+gueznaya,stade_tanger,route,,12,,,1800.0,7.8
+gueznaya,gare_tanger_ville,route,,20,,,1800.0,14.5
+gueznaya,gare_routiere_tanger,route,,9,,,1800.0,5.4
+gueznaya,gare_ctm_tanger,route,,16,,,1800.0,14.7
+gueznaya,aeroport_tanger,route,,18,,,1800.0,6.7
+gueznaya,port_tanger_med,route,,51,,,3600.0,57.4
+gueznaya,port_tanger_ville,route,,22,,,1800.0,15.4
+gueznaya,medina_tanger,route,,20,,,1800.0,14.4
+gueznaya,fan_zone_tanger,route,,23,,,1800.0,16.9
+gueznaya,gare_routiere_tetouan,route,,65,,,3600.0,68.7
+gueznaya,gare_ctm_tetouan,route,,65,,,3600.0,68.7
+gueznaya,tanger_medina,route,,21,,,1800.0,14.6
+gueznaya,charf_souani,route,,17,,,1800.0,12.4
+gueznaya,charf_mghogha,route,,20,,,1800.0,16.8
+gueznaya,bni_makada,route,,16,,,1800.0,11.1
+gueznaya,assilah,route,,31,,,3600.0,37.3
+gueznaya,ksar_sghir,route,,40,,,3600.0,51.5
+gueznaya,martil,route,,80,,,3600.0,81.4
+gueznaya,tetouan,route,,66,,,3600.0,68.9
+assilah,stade_tanger,route,,37,,,3600.0,42.5
+assilah,gare_tanger_ville,route,,46,,,3600.0,50.3
+assilah,gare_routiere_tanger,route,,36,,,3600.0,43.1
+assilah,gare_ctm_tanger,route,,42,,,3600.0,54.1
+assilah,aeroport_tanger,route,,43,,,1800.0,40.9
+assilah,port_tanger_ville,route,,48,,,3600.0,51.2
+assilah,medina_tanger,route,,45,,,3600.0,49.4
+assilah,fan_zone_tanger,route,,49,,,3600.0,52.7
+assilah,tanger_medina,route,,46,,,3600.0,49.7
+assilah,charf_souani,route,,42,,,3600.0,47.5
+assilah,charf_mghogha,route,,46,,,3600.0,56.2
+assilah,bni_makada,route,,42,,,3600.0,47.4
+assilah,gueznaya,route,,31,,,3600.0,37.8
+assilah,ksar_sghir,route,,56,,,3600.0,79.2
+ksar_sghir,stade_tanger,route,,39,,,3600.0,50.1
+ksar_sghir,gare_tanger_ville,route,,37,,,3600.0,42.3
+ksar_sghir,gare_routiere_tanger,route,,37,,,3600.0,48.9
+ksar_sghir,gare_ctm_tanger,route,,35,,,3600.0,39.9
+ksar_sghir,aeroport_tanger,route,,51,,,3600.0,55.6
+ksar_sghir,port_tanger_med,route,,16,,,1800.0,7.1
+ksar_sghir,port_tanger_ville,route,,40,,,3600.0,43.9
+ksar_sghir,medina_tanger,route,,39,,,3600.0,43.5
+ksar_sghir,fan_zone_tanger,route,,37,,,3600.0,42.0
+ksar_sghir,gare_routiere_tetouan,route,,62,,,3600.0,67.9
+ksar_sghir,gare_ctm_tetouan,route,,60,,,3600.0,66.0
+ksar_sghir,tanger_medina,route,,40,,,3600.0,43.7
+ksar_sghir,charf_souani,route,,39,,,3600.0,43.5
+ksar_sghir,charf_mghogha,route,,34,,,3600.0,38.7
+ksar_sghir,bni_makada,route,,38,,,3600.0,42.4
+ksar_sghir,gueznaya,route,,39,,,3600.0,50.3
+ksar_sghir,assilah,route,,56,,,3600.0,79.4
+ksar_sghir,fnideq,route,,35,,,1800.0,31.9
+ksar_sghir,mdiq,route,,52,,,1800.0,50.0
+ksar_sghir,martil,route,,62,,,3600.0,63.8
+ksar_sghir,tetouan,route,,61,,,3600.0,66.2
+fnideq,gare_tanger_ville,route,,67,,,3600.0,72.9
+fnideq,gare_routiere_tanger,route,,66,,,3600.0,79.5
+fnideq,gare_ctm_tanger,route,,65,,,3600.0,70.5
+fnideq,port_tanger_med,route,,34,,,1800.0,27.5
+fnideq,port_tanger_ville,route,,70,,,3600.0,74.5
+fnideq,medina_tanger,route,,69,,,3600.0,74.1
+fnideq,fan_zone_tanger,route,,66,,,3600.0,72.6
+fnideq,gare_routiere_tetouan,route,,31,,,3600.0,38.3
+fnideq,gare_ctm_tetouan,route,,28,,,3600.0,34.6
+fnideq,tanger_medina,route,,70,,,3600.0,74.3
+fnideq,charf_souani,route,,69,,,3600.0,74.0
+fnideq,charf_mghogha,route,,64,,,3600.0,69.3
+fnideq,bni_makada,route,,68,,,3600.0,73.0
+fnideq,ksar_sghir,route,,35,,,1800.0,32.0
+fnideq,mdiq,route,,20,,,3600.0,20.4
+fnideq,martil,route,,29,,,3600.0,32.5
+fnideq,tetouan,route,,29,,,3600.0,34.8
+mdiq,gare_tanger_ville,route,,74,,,1800.0,73.5
+mdiq,gare_ctm_tanger,route,,72,,,1800.0,71.1
+mdiq,port_tanger_med,route,,51,,,1800.0,48.0
+mdiq,port_tanger_ville,route,,78,,,1800.0,75.1
+mdiq,medina_tanger,route,,77,,,1800.0,74.7
+mdiq,fan_zone_tanger,route,,74,,,1800.0,73.2
+mdiq,gare_routiere_tetouan,route,,21,,,1800.0,20.2
+mdiq,gare_ctm_tetouan,route,,18,,,1800.0,16.5
+mdiq,tanger_medina,route,,78,,,1800.0,74.9
+mdiq,charf_souani,route,,76,,,1800.0,74.7
+mdiq,charf_mghogha,route,,71,,,1800.0,69.9
+mdiq,bni_makada,route,,75,,,1800.0,73.6
+mdiq,ksar_sghir,route,,51,,,3600.0,52.5
+mdiq,fnideq,route,,19,,,3600.0,21.2
+mdiq,martil,route,,14,,,1800.0,11.0
+mdiq,tetouan,route,,18,,,1800.0,16.7
+martil,stade_tanger,route,,75,,,3600.0,79.6
+martil,gare_tanger_ville,route,,70,,,1800.0,69.7
+martil,gare_routiere_tanger,route,,73,,,3600.0,78.4
+martil,gare_ctm_tanger,route,,68,,,1800.0,67.3
+martil,port_tanger_med,route,,61,,,1800.0,59.2
+martil,port_tanger_ville,route,,73,,,1800.0,71.3
+martil,medina_tanger,route,,72,,,1800.0,70.8
+martil,fan_zone_tanger,route,,70,,,1800.0,69.4
+martil,gare_routiere_tetouan,route,,17,,,1800.0,14.9
+martil,gare_ctm_tetouan,route,,14,,,1800.0,12.2
+martil,tanger_medina,route,,73,,,1800.0,71.1
+martil,charf_souani,route,,72,,,1800.0,70.8
+martil,charf_mghogha,route,,67,,,1800.0,66.1
+martil,bni_makada,route,,71,,,1800.0,69.8
+martil,gueznaya,route,,75,,,3600.0,79.9
+martil,ksar_sghir,route,,62,,,3600.0,63.7
+martil,fnideq,route,,30,,,3600.0,32.4
+martil,mdiq,route,,15,,,1800.0,11.1
+martil,tetouan,route,,15,,,1800.0,12.5
+tetouan,stade_tanger,route,,62,,,3600.0,66.8
+tetouan,gare_tanger_ville,route,,57,,,1800.0,56.9
+tetouan,gare_routiere_tanger,route,,60,,,3600.0,65.6
+tetouan,gare_ctm_tanger,route,,55,,,1800.0,54.5
+tetouan,aeroport_tanger,route,,74,,,1800.0,72.2
+tetouan,port_tanger_med,route,,61,,,3600.0,62.2
+tetouan,port_tanger_ville,route,,60,,,1800.0,58.4
+tetouan,medina_tanger,route,,59,,,1800.0,58.0
+tetouan,fan_zone_tanger,route,,57,,,3600.0,56.5
+tetouan,gare_routiere_tetouan,route,,4,,,1800.0,2.2
+tetouan,gare_ctm_tetouan,route,,2,,,1800.0,0.9
+tetouan,tanger_medina,route,,60,,,1800.0,58.3
+tetouan,charf_souani,route,,59,,,1800.0,58.0
+tetouan,charf_mghogha,route,,54,,,1800.0,53.2
+tetouan,bni_makada,route,,58,,,1800.0,56.9
+tetouan,gueznaya,route,,62,,,3600.0,67.0
+tetouan,ksar_sghir,route,,59,,,3600.0,66.6
+tetouan,fnideq,route,,30,,,3600.0,35.4
+tetouan,mdiq,route,,18,,,1800.0,16.7
+tetouan,martil,route,,17,,,1800.0,12.8
+al_hoceima,gare_routiere_al_hoceima,route,,3,,,1800.0,1.9
+al_hoceima,aeroport_al_hoceima,route,,22,,,1800.0,16.6
+al_hoceima,imzouren,route,,23,,,1800.0,17.8
+imzouren,gare_routiere_al_hoceima,route,,21,,,1800.0,16.1
+imzouren,aeroport_al_hoceima,route,,8,,,1800.0,5.4
+imzouren,al_hoceima,route,,23,,,1800.0,17.7
+stade_tanger,gare_routiere_tanger,marche,,30,0.0,,,2.2
+gare_routiere_tanger,stade_tanger,marche,,30,0.0,,,2.2
+gare_tanger_ville,fan_zone_tanger,marche,,39,0.0,,,2.9
+fan_zone_tanger,gare_tanger_ville,marche,,39,0.0,,,2.9
+port_tanger_ville,medina_tanger,marche,,11,0.0,,,0.8
+medina_tanger,port_tanger_ville,marche,,11,0.0,,,0.8
+port_tanger_ville,tanger_medina,marche,,12,0.0,,,0.9
+tanger_medina,port_tanger_ville,marche,,12,0.0,,,0.9
+medina_tanger,tanger_medina,marche,,2,0.0,,,0.1
+tanger_medina,medina_tanger,marche,,2,0.0,,,0.1
+medina_tanger,charf_souani,marche,,34,0.0,,,2.6
+charf_souani,medina_tanger,marche,,34,0.0,,,2.6
+gare_routiere_tetouan,gare_ctm_tetouan,marche,,20,0.0,,,1.5
+gare_ctm_tetouan,gare_routiere_tetouan,marche,,20,0.0,,,1.5
+gare_routiere_tetouan,tetouan,marche,,26,0.0,,,1.9
+tetouan,gare_routiere_tetouan,marche,,26,0.0,,,1.9
+gare_ctm_tetouan,tetouan,marche,,7,0.0,,,0.5
+tetouan,gare_ctm_tetouan,marche,,7,0.0,,,0.5
+gare_routiere_al_hoceima,al_hoceima,marche,,22,0.0,,,1.6
+al_hoceima,gare_routiere_al_hoceima,marche,,22,0.0,,,1.6
+tanger_medina,charf_souani,marche,,36,0.0,,,2.7
+charf_souani,tanger_medina,marche,,36,0.0,,,2.7
+charf_souani,bni_makada,marche,,36,0.0,,,2.7
+bni_makada,charf_souani,marche,,36,0.0,,,2.7
+bni_makada,stade_tanger,bus,Bus 1 Beni Makada – Boukhalef,22,4.0,20.0,300.0,6.0
+stade_tanger,bni_makada,bus,Bus 1 Beni Makada – Boukhalef,22,4.0,20.0,300.0,6.0
+stade_tanger,gare_tanger_ville,bus,Bus 2 Boukhalef – Iberia – Gare ferroviaire,38,4.0,13.0,462.0,9.0
+gare_tanger_ville,stade_tanger,bus,Bus 2 Boukhalef – Iberia – Gare ferroviaire,39,4.0,13.0,462.0,9.3
+tanger_medina,gare_tanger_ville,bus,Bus 2 Boukhalef – Iberia – Gare ferroviaire,13,4.0,13.0,462.0,3.1
+gare_tanger_ville,tanger_medina,bus,Bus 2 Boukhalef – Iberia – Gare ferroviaire,15,4.0,13.0,462.0,3.6
+stade_tanger,gare_tanger_ville,bus,Bus 20 Tanja Balia – Bir Chifa – Boukhalef,31,4.0,8.0,750.0,9.0
+gare_tanger_ville,stade_tanger,bus,Bus 20 Tanja Balia – Bir Chifa – Boukhalef,32,4.0,8.0,750.0,9.3
+charf_mghogha,gare_tanger_ville,bus,Bus 20 Tanja Balia – Bir Chifa – Boukhalef,15,4.0,8.0,750.0,4.1
+gare_tanger_ville,charf_mghogha,bus,Bus 20 Tanja Balia – Bir Chifa – Boukhalef,13,4.0,8.0,750.0,3.6
+bni_makada,stade_tanger,bus,Bus 20 Tanja Balia – Bir Chifa – Boukhalef,21,4.0,8.0,750.0,6.0
+stade_tanger,bni_makada,bus,Bus 20 Tanja Balia – Bir Chifa – Boukhalef,21,4.0,8.0,750.0,6.0
+tanger_medina,stade_tanger,bus,Bus 9A Dradeb – Gzenaya (aéroport),33,4.0,15.0,400.0,8.9
+stade_tanger,tanger_medina,bus,Bus 9A Dradeb – Gzenaya (aéroport),30,4.0,15.0,400.0,8.1
+stade_tanger,aeroport_tanger,bus,Bus 9A Dradeb – Gzenaya (aéroport),35,4.0,15.0,400.0,9.4
+aeroport_tanger,stade_tanger,bus,Bus 9A Dradeb – Gzenaya (aéroport),35,4.0,15.0,400.0,9.5
+aeroport_tanger,gueznaya,bus,Bus 9A Dradeb – Gzenaya (aéroport),25,4.0,15.0,400.0,6.7
+gueznaya,aeroport_tanger,bus,Bus 9A Dradeb – Gzenaya (aéroport),25,4.0,15.0,400.0,6.7
+charf_souani,stade_tanger,bus,Bus 19 Nouvelle Ville Ibn Batouta – Castilla,19,4.5,95.0,63.0,6.4
+stade_tanger,charf_souani,bus,Bus 19 Nouvelle Ville Ibn Batouta – Castilla,17,4.5,95.0,63.0,5.9
+stade_tanger,aeroport_tanger,bus,Bus 19 Nouvelle Ville Ibn Batouta – Castilla,26,4.5,95.0,63.0,9.4
+aeroport_tanger,stade_tanger,bus,Bus 19 Nouvelle Ville Ibn Batouta – Castilla,27,4.5,95.0,63.0,9.5
+tanger_medina,stade_tanger,bus,Bus 21 Boukhalef – Dradeb,29,4.0,40.0,150.0,8.9
+stade_tanger,tanger_medina,bus,Bus 21 Boukhalef – Dradeb,26,4.0,40.0,150.0,8.1
+charf_souani,stade_tanger,bus,Bus 26 Castilla – Dchar L'Aouama,21,4.0,40.0,150.0,6.4
+stade_tanger,charf_souani,bus,Bus 26 Castilla – Dchar L'Aouama,19,4.0,40.0,150.0,5.9
+medina_tanger,gare_routiere_tanger,bus,Bus 6 Sidi Bouabid – Sidi Driss – Gare routière,49,4.0,25.0,240.0,10.1
+gare_routiere_tanger,medina_tanger,bus,Bus 6 Sidi Bouabid – Sidi Driss – Gare routière,50,4.0,25.0,240.0,10.4
+tanger_medina,bni_makada,bus,Bus 3 Iberia – Beni Makada,31,4.0,15.0,400.0,5.7
+bni_makada,tanger_medina,bus,Bus 3 Iberia – Beni Makada,33,4.0,15.0,400.0,6.1
+gare_tanger_ville,charf_mghogha,bus,Bus 13 Marjane (route de Tétouan) – Gare ferroviaire,17,4.0,75.0,80.0,3.6
+charf_mghogha,gare_tanger_ville,bus,Bus 13 Marjane (route de Tétouan) – Gare ferroviaire,18,4.0,75.0,80.0,4.1
+gare_routiere_tanger,gare_tanger_ville,bus,Bus 30 Boukhalef – Aouama – Gare ferroviaire,37,4.0,40.0,150.0,9.6
+gare_tanger_ville,gare_routiere_tanger,bus,Bus 30 Boukhalef – Aouama – Gare ferroviaire,39,4.0,40.0,150.0,10.0
+charf_souani,stade_tanger,bus,Bus I2 Castilla – Assilah,11,7.0,35.0,171.0,6.4
+stade_tanger,charf_souani,bus,Bus I2 Castilla – Assilah,10,7.0,35.0,171.0,5.9
+stade_tanger,aeroport_tanger,bus,Bus I2 Castilla – Assilah,22,7.0,35.0,171.0,9.4
+aeroport_tanger,stade_tanger,bus,Bus I2 Castilla – Assilah,22,7.0,35.0,171.0,9.5
+aeroport_tanger,assilah,bus,Bus I2 Castilla – Assilah,70,7.0,35.0,171.0,40.2
+assilah,aeroport_tanger,bus,Bus I2 Castilla – Assilah,71,7.0,35.0,171.0,40.9
+gare_tanger_ville,port_tanger_med,bus,Bus I3 Port Tanger Med – Gare ferroviaire,74,7.0,40.0,150.0,44.0
+port_tanger_med,gare_tanger_ville,bus,Bus I3 Port Tanger Med – Gare ferroviaire,74,7.0,40.0,150.0,44.0
+gare_routiere_tetouan,martil,bus,Issal Tétouan (n° de ligne à relever),33,5.0,20.0,300.0,13.7
+martil,gare_routiere_tetouan,bus,Issal Tétouan (n° de ligne à relever),36,5.0,20.0,300.0,14.9
+gare_routiere_tetouan,mdiq,bus,Issal Tétouan (n° de ligne à relever),44,5.0,20.0,300.0,18.4
+mdiq,gare_routiere_tetouan,bus,Issal Tétouan (n° de ligne à relever),48,5.0,20.0,300.0,20.2
+mdiq,fnideq,bus,Issal Tétouan (n° de ligne à relever),51,5.0,20.0,300.0,21.2
+fnideq,mdiq,bus,Issal Tétouan (n° de ligne à relever),49,5.0,20.0,300.0,20.4
+gare_tanger_ville,stade_tanger,navette,Navette match (hypothèse) depuis gare_tanger_ville,22,0.0,5.0,1200.0,9.3
+stade_tanger,gare_tanger_ville,navette,Navette match (hypothèse) depuis gare_tanger_ville,22,0.0,5.0,1200.0,9.0
+medina_tanger,stade_tanger,navette,Navette match (hypothèse) depuis medina_tanger,21,0.0,5.0,1200.0,8.9
+stade_tanger,medina_tanger,navette,Navette match (hypothèse) depuis medina_tanger,19,0.0,5.0,1200.0,7.8
+fan_zone_tanger,stade_tanger,navette,Navette match (hypothèse) depuis fan_zone_tanger,30,0.0,5.0,1200.0,12.5
+stade_tanger,fan_zone_tanger,navette,Navette match (hypothèse) depuis fan_zone_tanger,28,0.0,5.0,1200.0,11.3
+aeroport_tanger,stade_tanger,navette,Navette match (hypothèse) depuis aeroport_tanger,23,0.0,5.0,1200.0,9.5
+stade_tanger,aeroport_tanger,navette,Navette match (hypothèse) depuis aeroport_tanger,23,0.0,5.0,1200.0,9.4
+gare_routiere_tanger,stade_tanger,navette,Navette match (hypothèse) depuis gare_routiere_tanger,7,0.0,5.0,1200.0,2.9
+stade_tanger,gare_routiere_tanger,navette,Navette match (hypothèse) depuis gare_routiere_tanger,7,0.0,5.0,1200.0,3.0
+port_tanger_ville,stade_tanger,navette,Navette match (hypothèse) depuis port_tanger_ville,22,0.0,5.0,1200.0,9.4
+stade_tanger,port_tanger_ville,navette,Navette match (hypothèse) depuis port_tanger_ville,23,0.0,5.0,1200.0,9.9
+gare_ctm_tanger,gare_ctm_tetouan,car,CTM Tanger – Tétouan,60,35.0,180.0,17.0,54.0
+gare_ctm_tetouan,gare_ctm_tanger,car,CTM Tanger – Tétouan,60,35.0,180.0,17.0,54.7
+gare_routiere_al_hoceima,gare_ctm_tanger,car,CTM Al Hoceïma – Tanger (direct),510,160.0,1080.0,3.0,282.4
+gare_ctm_tanger,gare_routiere_al_hoceima,car,CTM Al Hoceïma – Tanger (direct),510,160.0,1080.0,3.0,281.6
+gare_routiere_tanger,gare_routiere_tetouan,grand_taxi,Grand taxi Tanger – Tétouan,63,35.0,10.0,36.0,66.8
+gare_routiere_tetouan,gare_routiere_tanger,grand_taxi,Grand taxi Tanger – Tétouan,61,35.0,10.0,36.0,66.9
+martil,mdiq,grand_taxi,Grand taxi Martil – M'diq,15,6.0,10.0,36.0,11.1
+mdiq,martil,grand_taxi,Grand taxi Martil – M'diq,14,6.0,10.0,36.0,11.0
+mdiq,gare_routiere_tetouan,grand_taxi,Grand taxi M'diq – Tétouan,21,8.0,10.0,36.0,20.2
+gare_routiere_tetouan,mdiq,grand_taxi,Grand taxi M'diq – Tétouan,18,8.0,10.0,36.0,18.4
+martil,gare_routiere_tetouan,grand_taxi,Grand taxi Martil – Tétouan,17,6.0,10.0,36.0,14.9
+gare_routiere_tetouan,martil,grand_taxi,Grand taxi Martil – Tétouan,16,6.0,10.0,36.0,13.7
+fnideq,gare_routiere_tetouan,grand_taxi,Grand taxi Fnideq – Tétouan,31,12.0,10.0,36.0,38.3
+gare_routiere_tetouan,fnideq,grand_taxi,Grand taxi Fnideq – Tétouan,30,12.0,10.0,36.0,37.1
+al_hoceima,imzouren,grand_taxi,Grand taxi Al Hoceïma – Imzouren,23,8.0,15.0,24.0,17.8
+imzouren,al_hoceima,grand_taxi,Grand taxi Al Hoceïma – Imzouren,23,8.0,15.0,24.0,17.7
+gare_tanger_ville,assilah,train,Train Al Atlas Tanger – Asilah,36,26.0,240.0,125.0,47.0
+assilah,gare_tanger_ville,train,Train Al Atlas Tanger – Asilah,32,26.0,240.0,125.0,47.0

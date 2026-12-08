@@ -1,0 +1,15 @@
+ville_id,gare_id,mode,ligne,duree_min,cout_mad,frequence_min,source
+ville_rabat,gare_tanger_ville,train,Al Boraq Rabat-Tanger,80,143,60,"ONCF tarif standard 2e classe (115-172 MAD), Medias24/Hespress ; 1h20 (vérifié 02/12/2026)"
+ville_kenitra,gare_tanger_ville,train,Al Boraq Kénitra-Tanger,50,116,60,"ONCF 2e classe 93-139 MAD (milieu), Medias24 ; 50 min (vérifié 02/12/2026)"
+ville_casablanca,gare_tanger_ville,train,Al Boraq Casablanca-Tanger,130,187,60,"ONCF tarif standard 2e classe (149-224 MAD), Hespress ; 2h10, 14 trains/jour (Wikipedia) (vérifié 02/12/2026)"
+ville_marrakech,gare_tanger_ville,train,Al Boraq via Casablanca,300,330,120,estimation équipe - à vérifier
+ville_fes,gare_tanger_ville,train,Al Atlas Fès-Tanger,253,120,240,"rome2rio : train direct 4h13, 120-250 MAD, ~5/jour (vérifié 02/12/2026)"
+ville_meknes,gare_tanger_ville,train,Al Atlas Meknès-Tanger,218,95,240,"rome2rio : train direct 3h38, 2e classe 95-140 MAD, ~5/jour (vérifié 02/12/2026)"
+ville_oujda,gare_tanger_ville,train,Al Atlas Oujda-Tanger (via Fès),650,240,480,"Rail Monsters / rome2rio : 10h50 à 11h, 240-380 MAD, ~3/jour (vérifié 02/12/2026)"
+ville_fes,gare_ctm_tetouan,car,CTM Fès-Tétouan,360,100,240,"rome2rio (CTM) : 6h, 100-180 MAD, 5/jour (vérifié 02/12/2026)"
+ville_casablanca,gare_ctm_tetouan,car,CTM Casablanca-Tétouan,330,215,180,"Omio/ComparaBus (CTM) : 5h-6h, 19,5-22 € (~215-240 MAD), 8/jour (vérifié 02/12/2026)"
+ville_nador,gare_routiere_al_hoceima,car,CTM Nador-Al Hoceïma,180,90,360,"Busbud (CTM) : 3h, ~9 $ (~90 MAD), 1 à 4/jour (vérifié 02/12/2026)"
+ville_fes,gare_routiere_al_hoceima,car,CTM Fès-Al Hoceïma,330,170,480,"CheckMyBus/Busbud (CTM) : 5h15-5h45, 17-20 $ (~170-200 MAD), 2-3/jour (vérifié 02/12/2026)"
+ville_agadir,gare_ctm_tanger,car,CTM Agadir-Tanger,780,330,360,"rome2rio (CTM) : 12h-15h, 330-460 MAD, 2-4/jour (vérifié 02/12/2026)"
+ville_algeciras,port_tanger_med,ferry,Ferry Algésiras-Tanger Med,90,308,45,"Ferryhopper : 1h30, à partir de 28 € (Naviera Armas) × 10,99 MAD ; ~33 traversées/jour (Baleària, Armas, AML) (vérifié 02/12/2026)"
+ville_tarifa,port_tanger_ville,ferry,Ferry Tarifa-Tanger Ville (port),60,440,60,"Ferryhopper 40 € × 10,99 MAD (relevé équipe 02/12/2026)"

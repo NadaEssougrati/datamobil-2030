@@ -1,0 +1,15 @@
+# Collecte hors ligne (scripts pipeline/03b, 04 et 05)
+-r requirements.txt
+requests
+beautifulsoup4
+lxml
+geopandas
+shapely
+pyogrio
+pyproj
+osmnx
+overpy
+geopy
+gtfs-kit
+playwright
+tenacity

@@ -1,0 +1,34 @@
+ville,type_logement,prix_median_nuit,nb_annonces
+Al Hoceïma,appartement,745.0,49
+Al Hoceïma,hotel,552.0,41
+Al Hoceïma,maison_hotes,660.0,2
+Al Hoceïma,maison_vacances,876.0,8
+Al Hoceïma,villa,870.0,4
+Assilah,appartement,584.0,50
+Assilah,hotel,780.0,9
+Assilah,maison_hotes,657.0,43
+Assilah,maison_vacances,1017.0,32
+Assilah,riad_chambre_hotes,709.0,25
+Assilah,villa,2857.0,35
+Fnideq,appartement,690.0,9
+Fnideq,hotel,683.0,72
+Fnideq,maison_hotes,408.0,12
+Fnideq,maison_vacances,958.0,39
+Fnideq,riad_chambre_hotes,549.0,3
+Fnideq,villa,2020.0,28
+M'diq,appartement,936.0,33
+M'diq,hotel,591.0,57
+M'diq,maison_hotes,680.0,2
+M'diq,maison_vacances,874.0,4
+M'diq,villa,1561.0,5
+Martil,appartement,788.0,31
+Martil,hotel,379.0,45
+Martil,maison_hotes,602.0,1
+Martil,maison_vacances,610.0,1
+Tanger,appartement,672.0,32
+Tanger,hotel,786.0,58
+Tanger,maison_vacances,480.0,2
+Tanger,riad_chambre_hotes,703.0,17
+Tanger,villa,2424.0,2
+Tétouan,appartement,419.0,31
+Tétouan,hotel,438.0,36

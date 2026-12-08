@@ -1,0 +1,15 @@
+ville_id,gare_id,mode,ligne,duree_min,cout_mad,frequence_min,source
+ville_rabat,gare_tanger_ville,train,Al Boraq Rabat-Tanger,80,150,60,estimation équipe - à vérifier
+ville_kenitra,gare_tanger_ville,train,Al Boraq Kénitra-Tanger,50,110,60,estimation équipe - à vérifier
+ville_casablanca,gare_tanger_ville,train,Al Boraq Casablanca-Tanger,130,220,60,estimation équipe - à vérifier
+ville_marrakech,gare_tanger_ville,train,Al Boraq via Casablanca,300,330,120,estimation équipe - à vérifier
+ville_fes,gare_tanger_ville,train,Al Atlas Fès-Tanger,270,120,180,estimation équipe - à vérifier
+ville_meknes,gare_tanger_ville,train,Al Atlas Meknès-Tanger,240,110,180,estimation équipe - à vérifier
+ville_oujda,gare_tanger_ville,train,Al Atlas Oujda-Tanger (via Fès),600,250,360,estimation équipe - à vérifier
+ville_fes,gare_ctm_tetouan,car,CTM Fès-Tétouan,300,110,240,estimation équipe - à vérifier
+ville_casablanca,gare_ctm_tetouan,car,CTM Casablanca-Tétouan,420,160,240,estimation équipe - à vérifier
+ville_nador,gare_routiere_al_hoceima,car,CTM Nador-Al Hoceïma,180,60,240,estimation équipe - à vérifier
+ville_fes,gare_routiere_al_hoceima,car,CTM Fès-Al Hoceïma,330,120,360,estimation équipe - à vérifier
+ville_agadir,gare_ctm_tanger,car,CTM Agadir-Tanger,720,300,480,estimation équipe - à vérifier
+ville_algeciras,port_tanger_med,ferry,Ferry Algésiras-Tanger Med,90,450,60,estimation équipe - à vérifier
+ville_tarifa,port_tanger_ville,ferry,Ferry Tarifa-Tanger Ville (port),60,440,60,"Ferryhopper 40 € × 10,99 MAD (relevé équipe 02/12/2026)"

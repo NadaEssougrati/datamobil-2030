@@ -1,0 +1,27 @@
+id,nom,type,lat,lon
+stade_tanger,Grand Stade de Tanger (Ibn Batouta),stade,35.741163,-5.858467
+gare_tanger_ville,Gare de Tanger Ville (Al Boraq),gare,35.770393,-5.785339
+gare_routiere_tanger,Gare routière de Tanger,gare_routiere,35.728114,-5.860358
+gare_ctm_tanger,Gare CTM de Tanger,gare_routiere,35.751183,-5.792145
+aeroport_tanger,Aéroport Tanger Ibn Battouta,aeroport,35.729217,-5.92038
+port_tanger_med,Port passagers Tanger Med,port,35.877941,-5.516533
+port_tanger_ville,Gare maritime de Tanger Ville,port,35.789117,-5.804526
+medina_tanger,Médina de Tanger (Petit Socco),medina,35.785489,-5.810592
+fan_zone_tanger,Fan zone – Parc Villa Harris,fan_zone,35.781887,-5.764753
+gare_routiere_tetouan,Gare routière de Tétouan,gare_routiere,35.560817,-5.372081
+gare_ctm_tetouan,Gare CTM de Tétouan,gare_routiere,35.567463,-5.372081
+gare_routiere_al_hoceima,Gare routière d'Al Hoceïma,gare_routiere,35.233813,-3.929513
+aeroport_al_hoceima,Aéroport Al Hoceïma Chérif Al Idrissi,aeroport,35.175242,-3.840243
+tanger_medina,Centre de Tanger-Médina,centroide,35.786408,-5.810963
+charf_souani,Centre de Charf-Souani,centroide,35.769094,-5.818581
+charf_mghogha,Centre de Charf-Mghogha,centroide,35.748723,-5.779454
+bni_makada,Centre de Bni Makada,centroide,35.751134,-5.818765
+gueznaya,Centre de Gueznaya,centroide,35.70211,-5.89044
+assilah,Centre d'Assilah,centroide,35.461788,-6.037661
+ksar_sghir,Centre de Ksar Sghir,centroide,35.843159,-5.556852
+fnideq,Centre de Fnideq,centroide,35.839209,-5.361425
+mdiq,Centre de M'diq,centroide,35.68336,-5.323216
+martil,Centre de Martil,centroide,35.617441,-5.274154
+tetouan,Centre de Tétouan,centroide,35.569656,-5.375807
+al_hoceima,Centre d'Al Hoceïma,centroide,35.244974,-3.931302
+imzouren,Centre d'Imzouren,centroide,35.146294,-3.849728

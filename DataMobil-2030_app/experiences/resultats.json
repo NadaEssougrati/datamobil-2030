@@ -1,0 +1,176 @@
+{
+  "aco_vs_dijkstra": [
+    {
+      "cout_dijkstra": 137.82,
+      "cout_aco": 137.82,
+      "ecart_pct": 0.0,
+      "meme_chemin": true,
+      "origine": "tetouan",
+      "destination": "stade_tanger",
+      "secondes": 0.78
+    },
+    {
+      "cout_dijkstra": 122.5,
+      "cout_aco": 122.5,
+      "ecart_pct": 0.0,
+      "meme_chemin": true,
+      "origine": "assilah",
+      "destination": "stade_tanger",
+      "secondes": 0.27
+    },
+    {
+      "cout_dijkstra": 203.0,
+      "cout_aco": 203.0,
+      "ecart_pct": 0.0,
+      "meme_chemin": true,
+      "origine": "fnideq",
+      "destination": "gare_tanger_ville",
+      "secondes": 0.73
+    },
+    {
+      "cout_dijkstra": 60.79,
+      "cout_aco": 60.79,
+      "ecart_pct": 0.0,
+      "meme_chemin": true,
+      "origine": "tanger_medina",
+      "destination": "aeroport_tanger",
+      "secondes": 0.47
+    },
+    {
+      "cout_dijkstra": 153.5,
+      "cout_aco": 153.5,
+      "ecart_pct": 0.0,
+      "meme_chemin": true,
+      "origine": "martil",
+      "destination": "stade_tanger",
+      "secondes": 0.5
+    },
+    {
+      "cout_dijkstra": 957.85,
+      "cout_aco": 957.85,
+      "ecart_pct": 0.0,
+      "meme_chemin": true,
+      "origine": "al_hoceima",
+      "destination": "stade_tanger",
+      "secondes": 1.06
+    },
+    {
+      "cout_dijkstra": 158.35,
+      "cout_aco": 158.35,
+      "ecart_pct": 0.0,
+      "meme_chemin": true,
+      "origine": "ksar_sghir",
+      "destination": "medina_tanger",
+      "secondes": 0.74
+    },
+    {
+      "cout_dijkstra": 75.85,
+      "cout_aco": 75.85,
+      "ecart_pct": 0.0,
+      "meme_chemin": true,
+      "origine": "gueznaya",
+      "destination": "fan_zone_tanger",
+      "secondes": 0.83
+    }
+  ],
+  "aco_vs_dijkstra_sans_heuristique": [
+    {
+      "cout_dijkstra": 137.82,
+      "cout_aco": 146.78,
+      "ecart_pct": 6.51,
+      "meme_chemin": false,
+      "origine": "tetouan",
+      "destination": "stade_tanger",
+      "secondes": 9.62
+    },
+    {
+      "cout_dijkstra": 122.5,
+      "cout_aco": 153.85,
+      "ecart_pct": 25.59,
+      "meme_chemin": false,
+      "origine": "assilah",
+      "destination": "stade_tanger",
+      "secondes": 1.65
+    },
+    {
+      "cout_dijkstra": 203.0,
+      "cout_aco": 219.35,
+      "ecart_pct": 8.05,
+      "meme_chemin": false,
+      "origine": "fnideq",
+      "destination": "gare_tanger_ville",
+      "secondes": 9.25
+    },
+    {
+      "cout_dijkstra": 60.79,
+      "cout_aco": 72.79,
+      "ecart_pct": 19.74,
+      "meme_chemin": false,
+      "origine": "tanger_medina",
+      "destination": "aeroport_tanger",
+      "secondes": 7.2
+    },
+    {
+      "cout_dijkstra": 153.5,
+      "cout_aco": 202.63,
+      "ecart_pct": 32.01,
+      "meme_chemin": false,
+      "origine": "martil",
+      "destination": "stade_tanger",
+      "secondes": 6.77
+    },
+    {
+      "cout_dijkstra": 957.85,
+      "cout_aco": 1284.45,
+      "ecart_pct": 34.1,
+      "meme_chemin": false,
+      "origine": "al_hoceima",
+      "destination": "stade_tanger",
+      "secondes": 7.46
+    },
+    {
+      "cout_dijkstra": 158.35,
+      "cout_aco": 161.64,
+      "ecart_pct": 2.08,
+      "meme_chemin": false,
+      "origine": "ksar_sghir",
+      "destination": "medina_tanger",
+      "secondes": 7.91
+    },
+    {
+      "cout_dijkstra": 75.85,
+      "cout_aco": 75.85,
+      "ecart_pct": 0.0,
+      "meme_chemin": true,
+      "origine": "gueznaya",
+      "destination": "fan_zone_tanger",
+      "secondes": 10.28
+    }
+  ],
+  "anti_surcharge": {
+    "tout_ou_rien": {
+      "vc_max": 1.74,
+      "axe_plus_charge": "bni_makada -> stade_tanger",
+      "ic_max": 2.38,
+      "temps_total_vehicules_h": 573270.0,
+      "baisse_vc_max_pct": 0.0,
+      "baisse_temps_total_pct": 0.0
+    },
+    "incrementale": {
+      "vc_max": 1.47,
+      "axe_plus_charge": "bni_makada -> stade_tanger",
+      "ic_max": 1.71,
+      "temps_total_vehicules_h": 572922.9,
+      "baisse_vc_max_pct": 15.5,
+      "baisse_temps_total_pct": 0.06
+    },
+    "aco": {
+      "vc_max": 1.47,
+      "axe_plus_charge": "bni_makada -> stade_tanger",
+      "ic_max": 1.7,
+      "temps_total_vehicules_h": 572921.7,
+      "baisse_vc_max_pct": 15.5,
+      "baisse_temps_total_pct": 0.06
+    }
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "S1",
+    "nom": "Match de groupe (soirée)",
+    "date": "2030-06-14",
+    "heure_coup_envoi": "20:00",
+    "affluence": 60000,
+    "stade": "stade_tanger",
+    "parts_modales": {
+      "transport_collectif": 0.4,
+      "voiture_taxi": 0.35,
+      "navette": 0.25
+    }
+  },
+  {
+    "id": "S2",
+    "nom": "Match de groupe (après-midi)",
+    "date": "2030-06-19",
+    "heure_coup_envoi": "17:00",
+    "affluence": 65000,
+    "stade": "stade_tanger",
+    "parts_modales": {
+      "transport_collectif": 0.4,
+      "voiture_taxi": 0.35,
+      "navette": 0.25
+    }
+  },
+  {
+    "id": "S3",
+    "nom": "Huitième de finale",
+    "date": "2030-07-01",
+    "heure_coup_envoi": "21:00",
+    "affluence": 72000,
+    "stade": "stade_tanger",
+    "parts_modales": {
+      "transport_collectif": 0.35,
+      "voiture_taxi": 0.35,
+      "navette": 0.3
+    }
+  }
+]

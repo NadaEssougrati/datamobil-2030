@@ -1,0 +1,5 @@
+code_hcp,code,nom,nom_ar,commune,population_2024,menages_2024,superficie_km2,densite_2024,id_zone,source
+15110103,01.511.01.03,Bni Makada,بني مكادة,Tanger,567465,150816,24.3,23349.51,bni_makada,"HCP, RGPH 2024 et 2014 (via communes.pages.dev)"
+15110107,01.511.01.07,Médina,المدينة,Tanger,343535,107078,76.21,4507.56,tanger_medina,"HCP, RGPH 2024 et 2014 (via communes.pages.dev)"
+15110105,01.511.01.05,Mghogha,مغوغة,Tanger,252656,70679,43.81,5767.67,charf_mghogha,"HCP, RGPH 2024 et 2014 (via communes.pages.dev)"
+15110106,01.511.01.06,Souani,السواني,Tanger,111772,33489,5.09,21972.47,charf_souani,"HCP, RGPH 2024 et 2014 (via communes.pages.dev)"

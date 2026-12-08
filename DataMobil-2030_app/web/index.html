@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0F766E">
+  <title>DataMobil-2030</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z' fill='%23F4B400'/%3E%3Ccircle cx='12' cy='9' r='2.8' fill='%230F766E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header id="entete">
+  <a class="logo" href="#" onclick="go('E0');return false;"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="#F4B400"/><circle cx="12" cy="9" r="2.8" fill="#0F766E"/></svg>DataMobil<span>2030</span></a>
+  <span class="espace"></span>
+  <select id="langue" aria-label="Langue">
+    <option value="fr">FR</option><option value="en">EN</option><option value="ar">ع</option><option value="es">ES</option>
+  </select>
+  <button class="avatar" id="avatar" onclick="menuAvatar()" aria-label="Compte">N</button>
+  <div class="menu-avatar" id="menu_avatar">
+    <button onclick="menuAvatar();go('E8')">Profil</button>
+    <button onclick="deconnexion()">Se déconnecter</button>
+  </div>
+</header>
+
+<main>
+  <!-- A0 Bienvenue (non connecté) -->
+  <section id="A0" class="ecran auth actif">
+    <a class="logo grand" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="#F4B400"/><circle cx="12" cy="9" r="2.8" fill="#0F766E"/></svg>DataMobil<span>2030</span></a>
+    <p class="accroche" data-t="accroche">Logement et trajets sans bouchon pour la Coupe du monde.</p>
+    <button class="principal" onclick="go('A2')" data-t="se_connecter">Se connecter</button>
+    <button class="secondaire-btn" onclick="go('A1')" data-t="creer_compte">Créer un compte</button>
+  </section>
+
+  <!-- A1 Inscription -->
+  <section id="A1" class="ecran auth">
+    <button class="retour" onclick="go('A0')">← Retour</button>
+    <h2 data-t="creer_compte">Créer un compte</h2>
+    <form id="f_inscription" onsubmit="return inscription(event)" novalidate>
+      <label>Vous êtes</label>
+      <div class="roles" id="roles">
+        <button type="button" class="role on" data-role="visiteur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12v11H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Visiteur<small>Je viens au match</small></button>
+        <button type="button" class="role" data-role="habitant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v9h12v-9"/></svg>Habitant<small>Je vis ici</small></button>
+      </div>
+      <label for="i_nom">Nom</label><input id="i_nom" autocomplete="name" placeholder="Nada">
+      <p class="err" id="i_nom_err"></p>
+      <label for="i_email">E-mail</label><input id="i_email" type="email" autocomplete="email" placeholder="nom@exemple.ma">
+      <p class="err" id="i_email_err"></p>
+      <label for="i_mdp">Mot de passe</label>
+      <div class="champ-mdp"><input id="i_mdp" type="password" autocomplete="new-password" placeholder="8 caractères minimum"><button type="button" class="oeil" onclick="oeil('i_mdp',this)">Voir</button></div>
+      <p class="err" id="i_mdp_err"></p>
+      <button class="principal" type="submit" data-t="creer_compte_btn">Créer mon compte</button>
+    </form>
+    <p class="petit" style="text-align:center">Déjà inscrit ? <button class="lien-texte" onclick="go('A2')">Se connecter</button></p>
+  </section>
+
+  <!-- A2 Connexion -->
+  <section id="A2" class="ecran auth">
+    <button class="retour" onclick="go('A0')">← Retour</button>
+    <h2 data-t="se_connecter">Se connecter</h2>
+    <form id="f_connexion" onsubmit="return connexion(event)" novalidate>
+      <label for="c_email">E-mail</label><input id="c_email" type="email" autocomplete="email">
+      <p class="err" id="c_email_err"></p>
+      <label for="c_mdp">Mot de passe</label>
+      <div class="champ-mdp"><input id="c_mdp" type="password" autocomplete="current-password"><button type="button" class="oeil" onclick="oeil('c_mdp',this)">Voir</button></div>
+      <p class="err" id="c_mdp_err"></p>
+      <button type="button" class="lien-texte" onclick="mdpOublie()">Mot de passe oublié ?</button>
+      <button class="principal" type="submit" style="margin-top:6px" data-t="se_connecter">Se connecter</button>
+    </form>
+    <p class="petit" style="text-align:center">Pas de compte ? <button class="lien-texte" onclick="go('A1')">Créer un compte</button></p>
+  </section>
+
+  <!-- E0 Accueil (selon le profil) -->
+  <section id="E0" class="ecran"><div id="e0_contenu"></div></section>
+
+  <!-- E1 Ma visite -->
+  <section id="E1" class="ecran">
+    <h2><span class="etape">1/3</span> <span data-t="ma_visite">Ma visite</span></h2>
+    <label data-t="destination">Destination</label>
+    <select id="v_dest"></select>
+    <label data-t="jour">Jour</label>
+    <select id="v_date"></select>
+    <label data-t="heure_arrivee">Arrivée à l'heure de</label>
+    <input id="v_heure" type="time" value="18:30">
+    <label><span data-t="budget_nuit">Logement / nuit</span> : <b id="v_bn_val">600</b> MAD</label>
+    <input id="v_bn" type="range" min="150" max="2000" step="50" value="600">
+    <label><span data-t="budget_trajet">Transport / trajet</span> : <b id="v_bt_val">60</b> MAD</label>
+    <input id="v_bt" type="range" min="0" max="400" step="5" value="60">
+    <div class="ligne2">
+      <div><label data-t="personnes">Personnes</label><input id="v_pers" type="number" min="1" max="10" value="2"></div>
+      <div><label data-t="nuits">Nuits</label><input id="v_nuits" type="number" min="1" max="30" value="2"></div>
+    </div>
+    <label class="case"><input id="v_voiture" type="checkbox"> <span data-t="voiture">J'ai une voiture</span></label>
+    <button class="principal" onclick="ecranE2()" data-t="voir_logements">Voir où loger</button>
+  </section>
+
+  <!-- E2 Où loger -->
+  <section id="E2" class="ecran">
+    <h2><span class="etape">2/3</span> <span data-t="ou_loger">Où loger</span></h2>
+    <div id="e2_alerte"></div>
+    <div id="carte2" class="carte"></div>
+    <p class="legende"><i class="pt vert"></i>idéal <i class="pt orange"></i>moyen <i class="pt rouge"></i>faible <i class="pt gris"></i>hors budget</p>
+    <div id="e2_liste"></div>
+    <p class="source" id="e2_source"></p>
+  </section>
+
+  <!-- E3 Comment y aller -->
+  <section id="E3" class="ecran">
+    <h2><span class="etape">3/3</span> <span data-t="comment_aller">Comment y aller</span></h2>
+    <div class="ligne2">
+      <div><label data-t="depart">Départ</label><input id="t_orig" list="liste_lieux"></div>
+      <div><label data-t="destination">Destination</label><input id="t_dest" list="liste_lieux"></div>
+    </div>
+    <button class="petitbtn" onclick="ecranE3()" data-t="recalculer">Recalculer</button>
+    <div id="e3_reco"></div>
+    <div id="carte3" class="carte"></div>
+    <p class="legende"><i class="pt vert"></i>fluide <i class="pt orange"></i>moyen <i class="pt rouge"></i>saturé</p>
+    <label class="case"><input type="checkbox" id="e3_trafic" onchange="traficE3()"> Voir le trafic autour</label>
+    <div id="e3_horaire"></div>
+    <h3 data-t="options">Tous les moyens</h3>
+    <div id="e3_options"></div>
+    <h3 data-t="alternatives">Alternatives</h3>
+    <div id="e3_alts"></div>
+    <div id="e3_retour"></div>
+    <p class="source" id="e3_source"></p>
+  </section>
+
+  <!-- E4 Mes trajets -->
+  <section id="E4" class="ecran">
+    <h2 data-t="mes_trajets">Mes trajets</h2>
+    <div class="carteblanche">
+      <label data-t="depart">Départ</label><input id="h_orig" list="liste_lieux" placeholder="Bni Makada">
+      <label data-t="destination">Destination</label><input id="h_dest" list="liste_lieux" placeholder="Aéroport Tanger">
+      <div class="ligne2">
+        <div><label data-t="heure">Heure habituelle</label><input id="h_heure" type="time" value="18:30"></div>
+        <div><label data-t="moyen">Moyen</label>
+          <select id="h_mode">
+            <option value="voiture">Voiture</option><option value="taxi">Petit taxi</option><option value="bus">Bus</option>
+            <option value="grand_taxi">Grand taxi</option><option value="car">Car</option><option value="marche">Marche</option>
+          </select></div>
+      </div>
+      <button class="principal" onclick="ajouterTrajet()" data-t="enregistrer">Enregistrer ce trajet</button>
+    </div>
+    <div id="e4_trajets"></div>
+    <h3 data-t="calendrier">Calendrier des jours de match</h3>
+    <div id="e4_calendrier"></div>
+  </section>
+
+  <!-- E5 Quand partir -->
+  <section id="E5" class="ecran">
+    <h2 data-t="quand_partir">Quand partir</h2>
+    <p id="e5_titre" class="sous"></p>
+    <label data-t="jour">Jour</label><select id="h_date"></select>
+    <label data-t="fenetre">Fenêtre de départ</label>
+    <div class="ligne2"><input id="h_f1" type="time" value="17:00"><input id="h_f2" type="time" value="21:00"></div>
+    <button class="petitbtn" onclick="ecranE5()" data-t="recalculer">Recalculer</button>
+    <div id="e5_best"></div>
+    <div class="graph"><canvas id="courbe"></canvas></div>
+    <h3 data-t="alternatives">Alternatives</h3>
+    <div id="e5_alts"></div>
+    <h3 data-t="carte_charge">Carte de charge</h3>
+    <label><span data-t="creneau">Créneau</span> : <b id="e5_cr_val">18:00</b></label>
+    <input id="e5_cr" type="range" min="0" max="35" value="24">
+    <div id="carte5" class="carte"></div>
+    <p class="legende"><i class="pt vert"></i>fluide <i class="pt orange"></i>moyen <i class="pt rouge"></i>chargé</p>
+    <div id="e5_eviter"></div>
+    <p class="source" id="e5_source"></p>
+  </section>
+
+  <!-- E6 Méthode -->
+  <section id="E6" class="ecran">
+    <button class="retour" onclick="go('E8')">← Profil</button>
+    <h2 data-t="apropos">À propos</h2>
+    <div class="carteblanche texte">
+      <h3>En bref</h3>
+      <p>L'app te propose où loger dans ton budget et le trajet le plus rapide, en évitant les routes et bus déjà pleins.</p>
+      <h3>Comment</h3>
+      <ul>
+        <li>Chemin le plus rapide (Dijkstra, fourmis, 3 alternatives).</li>
+        <li>Les voyageurs sont répartis pour ne pas tous prendre le même axe.</li>
+        <li>Fluide, moyen, chargé : selon le temps de trajet par rapport à une route vide.</li>
+      </ul>
+      <h3>Jour de match</h3>
+      <p class="badge-sim-texte">Les chiffres des jours de match sont une <b>simulation</b>, pas une prédiction.</p>
+      <h3>Sources</h3>
+      <p>OpenStreetMap, Google Routes, ONCF, CTM, HCP, Booking.com.</p>
+      <h3>Limites</h3>
+      <p>Lignes de bus indicatives, prix d'un échantillon daté, calendrier des matchs hypothétique.</p>
+      <div id="e6_etat"></div>
+    </div>
+  </section>
+
+  <!-- E7 Carte : trajet du départ vers la destination -->
+  <section id="E7" class="ecran">
+    <h2 data-t="carte">Carte</h2>
+    <div class="ligne2">
+      <div><label>Je pars de</label><input id="v_orig" list="liste_lieux" placeholder="Rabat, Tétouan…"></div>
+      <div><label>Je vais à</label><input id="m_dest" list="liste_lieux" placeholder="Stade"></div>
+    </div>
+    <button class="principal" onclick="trajetCarte()">Voir mon trajet</button>
+    <div id="carte7" class="carte haute"></div>
+    <p class="legende"><i class="pt vert"></i>fluide <i class="pt orange"></i>moyen <i class="pt rouge"></i>chargé</p>
+    <div id="e7_resume"></div>
+    <label class="case"><input type="checkbox" id="e7_trafic" onchange="traficE7()"> Montrer les bouchons</label>
+  </section>
+
+  <!-- E8 Profil -->
+  <section id="E8" class="ecran">
+    <div class="profil-tete"><button class="avatar" id="p_avatar" tabindex="-1">N</button><div><h2 id="p_nom" style="margin:0"></h2><div class="petit" id="p_email"></div></div></div>
+    <div class="carteblanche">
+      <label style="margin-top:0">Profil</label>
+      <div class="segment" id="p_role"><button data-role="visiteur">Visiteur</button><button data-role="habitant">Habitant</button></div>
+      <div id="p_prefs">
+        <div class="ligne2">
+          <div><label>Budget nuit (MAD)</label><input id="p_bn" type="number" min="0" step="50"></div>
+          <div><label>Budget trajet (MAD)</label><input id="p_bt" type="number" min="0" step="5"></div>
+        </div>
+        <label>Ville de départ</label><input id="p_ville" list="liste_lieux" placeholder="Rabat, Tétouan…">
+      </div>
+      <button class="principal" onclick="sauverProfil()">Enregistrer</button>
+    </div>
+    <div class="carteblanche"><button class="lien-texte" onclick="go('E6')">À propos, sources et limites</button><br>
+      <button class="lien-texte" style="color:var(--rouge)" onclick="deconnexion()">Se déconnecter</button></div>
+  </section>
+</main>
+
+<nav id="barre"></nav>
+<datalist id="liste_lieux"></datalist>
+<div id="chargement" class="chargement">Calcul…</div>
+<div id="bienvenue" class="bienvenue"></div>
+<div id="toast" class="toast"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

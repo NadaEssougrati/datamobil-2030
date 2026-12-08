@@ -1,0 +1,859 @@
+id,source,type_logement,url,prix_nuit_mad,prix_mois_mad,surface_m2,ville,lat,lon,id_zone,date_collecte,date_sejour
+booking_bnm-costa,booking,appartement,https://www.booking.com/hotel/ma/bnm-costa.fr.html,422,,,Tanger,,,,2026-12-02,2027-01-01
+booking_medina-home-tanger,booking,appartement,https://www.booking.com/hotel/ma/medina-home-tanger.fr.html,196,,,Tanger,,,,2026-12-02,2027-01-01
+booking_hilton-city-center-residences-view-tower-13c,booking,appartement,https://www.booking.com/hotel/ma/hilton-city-center-residences-view-tower-13c.fr.html,1051,,,Tanger,,,,2026-12-02,2027-01-01
+booking_sky-7-mansion-with-pool-and-sea-view,booking,appartement,https://www.booking.com/hotel/ma/sky-7-mansion-with-pool-and-sea-view.fr.html,1616,,,Tanger,,,,2026-12-02,2027-01-01
+booking_appartement-familial-en-deux-facades-en-face-ahlen-amp-supermarche-marjane,booking,appartement,https://www.booking.com/hotel/ma/appartement-familial-en-deux-facades-en-face-ahlen-amp-supermarche-marjane.fr.html,339,,,Tanger,,,,2026-12-02,2027-01-01
+booking_sara-appart-mcdo-playa,booking,appartement,https://www.booking.com/hotel/ma/sara-appart-mcdo-playa.fr.html,547,,,Tanger,,,,2026-12-02,2027-01-01
+booking_appartement-lux-tetouan,booking,appartement,https://www.booking.com/hotel/ma/appartement-lux-tetouan.fr.html,867,,,Tétouan,,,tetouan,2026-12-02,2027-01-01
+booking_appartement-2-bedrooms-avec-fiber,booking,appartement,https://www.booking.com/hotel/ma/appartement-2-bedrooms-avec-fiber.fr.html,4188,,,Martil,,,martil,2026-12-02,2027-01-01
+booking_cozy-apartment-in-bella-vista-cabo,booking,appartement,https://www.booking.com/hotel/ma/cozy-apartment-in-bella-vista-cabo.fr.html,1971,,,M'diq,,,mdiq,2026-12-02,2027-01-01
+booking_dyar-al-bahr,booking,appartement,https://www.booking.com/hotel/ma/dyar-al-bahr.fr.html,739,,,Al Hoceïma,,,al_hoceima,2026-12-02,2027-01-01
+booking_hilton-tanger-view-tower,booking,appartement,https://www.booking.com/hotel/ma/hilton-tanger-view-tower.fr.html,2036,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_deluxe-luxury-apartment-new-building-new-furniture-3-min-from-the-beach,booking,appartement,https://www.booking.com/hotel/ma/deluxe-luxury-apartment-new-building-new-furniture-3-min-from-the-beach.fr.html,712,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_residence-mont-blanc,booking,appartement,https://www.booking.com/hotel/ma/residence-mont-blanc.fr.html,434,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_apartment-berriko,booking,appartement,https://www.booking.com/hotel/ma/apartment-berriko.fr.html,452,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_hilton-view-tower-tanger-city-centre-residences,booking,appartement,https://www.booking.com/hotel/ma/hilton-view-tower-tanger-city-centre-residences.fr.html,1048,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_apparently-very-beautiful-sea,booking,appartement,https://www.booking.com/hotel/ma/apparently-very-beautiful-sea.fr.html,594,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_luxury-downtown-apartment-2-bedrooms-2-bathrooms-amp-pool,booking,appartement,https://www.booking.com/hotel/ma/luxury-downtown-apartment-2-bedrooms-2-bathrooms-amp-pool.fr.html,631,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_apartment-aimouby-98,booking,appartement,https://www.booking.com/hotel/ma/apartment-aimouby-98.fr.html,602,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_apparts-proclub-cote-tgv-et-wifi-haute-debut-gratuit,booking,appartement,https://www.booking.com/hotel/ma/apparts-proclub-cote-tgv-et-wifi-haute-debut-gratuit.fr.html,392,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_zahrate-tanger,booking,appartement,https://www.booking.com/hotel/ma/zahrate-tanger.fr.html,479,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_luxury-new-apartments-modern-building-amp-elevator,booking,appartement,https://www.booking.com/hotel/ma/luxury-new-apartments-modern-building-amp-elevator.fr.html,739,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_centrico,booking,appartement,https://www.booking.com/hotel/ma/centrico.fr.html,631,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_hilton-tanger-city-center-residence,booking,appartement,https://www.booking.com/hotel/ma/hilton-tanger-city-center-residence.fr.html,1521,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_centrico-6-tanger-bendibane,booking,appartement,https://www.booking.com/hotel/ma/centrico-6-tanger-bendibane.fr.html,754,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_original-amp-modern-apartment-with-parking,booking,appartement,https://www.booking.com/hotel/ma/original-amp-modern-apartment-with-parking.fr.html,985,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_studio-josafat-medina-tanger,booking,appartement,https://www.booking.com/hotel/ma/studio-josafat-medina-tanger.fr.html,843,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_appartement-triple-tower,booking,appartement,https://www.booking.com/hotel/ma/appartement-triple-tower.fr.html,1642,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_stay-here-tanger,booking,appartement,https://www.booking.com/hotel/ma/stay-here-tanger.fr.html,525,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_bel-appartement-au-centre-ville-de-tanger-tanger1,booking,appartement,https://www.booking.com/hotel/ma/bel-appartement-au-centre-ville-de-tanger-tanger1.fr.html,931,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_casa-pearla,booking,appartement,https://www.booking.com/hotel/ma/casa-pearla.fr.html,787,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_studio-centre-ville-tanger-tanger,booking,appartement,https://www.booking.com/hotel/ma/studio-centre-ville-tanger-tanger.fr.html,345,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_luxury-marina-waterfront-apartment-pool-access-prime-tangier-location,booking,appartement,https://www.booking.com/hotel/ma/luxury-marina-waterfront-apartment-pool-access-prime-tangier-location.fr.html,1419,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_sea-view-amp-terrace-2-min-tgv-tangier,booking,appartement,https://www.booking.com/hotel/ma/sea-view-amp-terrace-2-min-tgv-tangier.fr.html,1061,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_appart-2-ch-vue-mer-en-face-gare-tgv,booking,appartement,https://www.booking.com/hotel/ma/appart-2-ch-vue-mer-en-face-gare-tgv.fr.html,493,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_nora-studios-cozy-t,booking,appartement,https://www.booking.com/hotel/ma/nora-studios-cozy-t.fr.html,525,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_appartement-tanger-64,booking,appartement,https://www.booking.com/hotel/ma/appartement-tanger-64.fr.html,754,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_riad-kasbah-tangier,booking,maison_vacances,https://www.booking.com/hotel/ma/riad-kasbah-tangier.fr.html,650,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_hostel-tanger-medina,booking,maison_vacances,https://www.booking.com/hotel/ma/hostel-tanger-medina.fr.html,310,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_malabata-tnj1,booking,villa,https://www.booking.com/hotel/ma/malabata-tnj1.fr.html,469,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_nwiderr-villa-vista,booking,villa,https://www.booking.com/hotel/ma/nwiderr-villa-vista.fr.html,4379,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_malabata-gardien-villa,booking,villa,https://www.booking.com/hotel/ma/malabata-gardien-villa.fr.html,5693,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_palazzo-bella,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/palazzo-bella.fr.html,985,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_rembrandt,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/rembrandt.fr.html,742,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_medina-residency,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/medina-residency.fr.html,690,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_riad-sultana-tanger,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/riad-sultana-tanger.fr.html,848,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_chateau,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/chateau.fr.html,488,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_lutetia,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/lutetia.fr.html,266,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_tarik,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/tarik.fr.html,7249,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_el-muniria-tanger12,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/el-muniria-tanger12.fr.html,234,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_andalucia-hospitality,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/andalucia-hospitality.fr.html,975,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_galata,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/galata.fr.html,488,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_laghrib-house,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/laghrib-house.fr.html,591,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_mandarin-palace-amp-spa,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/mandarin-palace-amp-spa.fr.html,725,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_chellah,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/chellah.fr.html,703,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_el-djenina-tanger,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/el-djenina-tanger.fr.html,837,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_the-medina-hostel,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/the-medina-hostel.fr.html,266,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_twin-tanger-tanger,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/twin-tanger-tanger.fr.html,1055,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_tanger-city-tanger7,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/tanger-city-tanger7.fr.html,547,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_ha-tel-tanjah-flandria,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/ha-tel-tanjah-flandria.fr.html,1064,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_hilton-garden-inn-tanger-city-centre,booking,hotel,https://www.booking.com/hotel/ma/hilton-garden-inn-tanger-city-centre.fr.html,935,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_royal-tulip-city-center,booking,hotel,https://www.booking.com/hotel/ma/royal-tulip-city-center.fr.html,1485,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_marina-bay-center-tanger,booking,hotel,https://www.booking.com/hotel/ma/marina-bay-center-tanger.fr.html,1013,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_adresse-boutique-amp-spa-tanger,booking,hotel,https://www.booking.com/hotel/ma/adresse-boutique-amp-spa-tanger.fr.html,1346,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_grand-mogador-seaviewampspa,booking,hotel,https://www.booking.com/hotel/ma/grand-mogador-seaviewampspa.fr.html,1076,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_appart-le-rio,booking,hotel,https://www.booking.com/hotel/ma/appart-le-rio.fr.html,843,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_ibis-moussafir-tanger-city-center,booking,hotel,https://www.booking.com/hotel/ma/ibis-moussafir-tanger-city-center.fr.html,583,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_ramada-encore-tanger,booking,hotel,https://www.booking.com/hotel/ma/ramada-encore-tanger.fr.html,560,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_dixil-garden-tanger,booking,hotel,https://www.booking.com/hotel/ma/dixil-garden-tanger.fr.html,759,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_pestana-tanger-city-center-suites-amp-apartments,booking,hotel,https://www.booking.com/hotel/ma/pestana-tanger-city-center-suites-amp-apartments.fr.html,945,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_el-toro-tanger,booking,hotel,https://www.booking.com/hotel/ma/el-toro-tanger.fr.html,791,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_kenzi-solazur,booking,hotel,https://www.booking.com/hotel/ma/kenzi-solazur.fr.html,727,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_hilton-tanger-city-center-residences,booking,hotel,https://www.booking.com/hotel/ma/hilton-tanger-city-center-residences.fr.html,2040,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_apart-immoka-suites,booking,hotel,https://www.booking.com/hotel/ma/apart-immoka-suites.fr.html,708,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_mamora-bay-tanger,booking,hotel,https://www.booking.com/hotel/ma/mamora-bay-tanger.fr.html,782,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_suites-by-le-reve,booking,hotel,https://www.booking.com/hotel/ma/suites-by-le-reve.fr.html,2053,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_diagonal,booking,hotel,https://www.booking.com/hotel/ma/diagonal.fr.html,713,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_el-oumnia-puerto,booking,hotel,https://www.booking.com/hotel/ma/el-oumnia-puerto.fr.html,1084,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_ben-batouta,booking,hotel,https://www.booking.com/hotel/ma/ben-batouta.fr.html,680,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_mauritanie,booking,hotel,https://www.booking.com/hotel/ma/mauritanie.fr.html,354,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_ha-tel-farah-tanger,booking,hotel,https://www.booking.com/hotel/ma/ha-tel-farah-tanger.fr.html,1258,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_almohades-city-center-tanger,booking,hotel,https://www.booking.com/hotel/ma/almohades-city-center-tanger.fr.html,1952,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_work-amp-stay,booking,hotel,https://www.booking.com/hotel/ma/work-amp-stay.fr.html,263,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_atlas-tnj,booking,hotel,https://www.booking.com/hotel/ma/atlas-tnj.fr.html,690,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_sbn-suite,booking,hotel,https://www.booking.com/hotel/ma/sbn-suite.fr.html,1126,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_ibis-budget-tanger,booking,hotel,https://www.booking.com/hotel/ma/ibis-budget-tanger.fr.html,532,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_idou-malabata-beach-and-spa,booking,hotel,https://www.booking.com/hotel/ma/idou-malabata-beach-and-spa.fr.html,3150,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_etoile-du-nord,booking,hotel,https://www.booking.com/hotel/ma/etoile-du-nord.fr.html,680,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_fairmont-tazi-palace-tangier,booking,hotel,https://www.booking.com/hotel/ma/fairmont-tazi-palace-tangier.fr.html,6000,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_markala-bay,booking,hotel,https://www.booking.com/hotel/ma/markala-bay.fr.html,821,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_astoria-tanger,booking,hotel,https://www.booking.com/hotel/ma/astoria-tanger.fr.html,343,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_le-mirage-tanger-tanger,booking,hotel,https://www.booking.com/hotel/ma/le-mirage-tanger-tanger.fr.html,9082,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_nzl-jbl-trq,booking,hotel,https://www.booking.com/hotel/ma/nzl-jbl-trq.fr.html,328,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_riad-amr,booking,hotel,https://www.booking.com/hotel/ma/riad-amr.fr.html,956,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_miranda-tanger,booking,hotel,https://www.booking.com/hotel/ma/miranda-tanger.fr.html,670,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_comfort-room,booking,hotel,https://www.booking.com/hotel/ma/comfort-room.fr.html,657,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_tanger-sun-studios,booking,hotel,https://www.booking.com/hotel/ma/tanger-sun-studios.fr.html,274,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_asmar-house-tanger,booking,hotel,https://www.booking.com/hotel/ma/asmar-house-tanger.fr.html,1508,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_appart-cosy-corniche-tanger-grand-balcon-et-vue-degagee,booking,hotel,https://www.booking.com/hotel/ma/appart-cosy-corniche-tanger-grand-balcon-et-vue-degagee.fr.html,12481,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_living-apart,booking,hotel,https://www.booking.com/hotel/ma/living-apart.fr.html,829,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_central-sweet-stay,booking,hotel,https://www.booking.com/hotel/ma/central-sweet-stay.fr.html,438,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_miramar-tanger,booking,hotel,https://www.booking.com/hotel/ma/miramar-tanger.fr.html,640,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_dar-chams-tanja,booking,hotel,https://www.booking.com/hotel/ma/dar-chams-tanja.fr.html,2193,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_stade-tanger,booking,hotel,https://www.booking.com/hotel/ma/stade-tanger.fr.html,680,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_dar-omar-khayam,booking,hotel,https://www.booking.com/hotel/ma/dar-omar-khayam.fr.html,513,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_amelia-apart,booking,hotel,https://www.booking.com/hotel/ma/amelia-apart.fr.html,995,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_miramonte-resort,booking,hotel,https://www.booking.com/hotel/ma/miramonte-resort.fr.html,1971,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_tanger-app,booking,hotel,https://www.booking.com/hotel/ma/tanger-app.fr.html,1493,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_mnar-castle,booking,hotel,https://www.booking.com/hotel/ma/mnar-castle.fr.html,1638,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_appart-alia,booking,hotel,https://www.booking.com/hotel/ma/appart-alia.fr.html,611,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_appartement-rania,booking,hotel,https://www.booking.com/hotel/ma/appartement-rania.fr.html,717,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_la-perle-rare-tanger,booking,hotel,https://www.booking.com/hotel/ma/la-perle-rare-tanger.fr.html,438,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_sirena-appart,booking,hotel,https://www.booking.com/hotel/ma/sirena-appart.fr.html,1222,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_immoka,booking,hotel,https://www.booking.com/hotel/ma/immoka.fr.html,829,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_ambar-residence,booking,hotel,https://www.booking.com/hotel/ma/ambar-residence.fr.html,744,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_charf,booking,hotel,https://www.booking.com/hotel/ma/charf.fr.html,1173,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_residence-al-salam,booking,hotel,https://www.booking.com/hotel/ma/residence-al-salam.fr.html,542,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_le-tanger-tangier1,booking,hotel,https://www.booking.com/hotel/ma/le-tanger-tangier1.fr.html,1282,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_villa-mirasol-tangier1,booking,hotel,https://www.booking.com/hotel/ma/villa-mirasol-tangier1.fr.html,723,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_welcome-house-appart,booking,hotel,https://www.booking.com/hotel/ma/welcome-house-appart.fr.html,978,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_appart-tanger-marjane,booking,hotel,https://www.booking.com/hotel/ma/appart-tanger-marjane.fr.html,532,,,Tanger,None,None,,2026-12-02,2027-01-01
+booking_mix-traditional-modern-home,booking,appartement,https://www.booking.com/hotel/ma/mix-traditional-modern-home.fr.html,488,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_modern-apartment-in-the-center-of-tetouan,booking,appartement,https://www.booking.com/hotel/ma/modern-apartment-in-the-center-of-tetouan.fr.html,591,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_dar-nour-and-sara,booking,appartement,https://www.booking.com/hotel/ma/dar-nour-and-sara.fr.html,373,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_complexe-doha-marjane-tetouan-tetouan,booking,appartement,https://www.booking.com/hotel/ma/complexe-doha-marjane-tetouan-tetouan.fr.html,595,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_boanan-mandar,booking,appartement,https://www.booking.com/hotel/ma/boanan-mandar.fr.html,1241,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_amsas-house,booking,appartement,https://www.booking.com/hotel/ma/amsas-house.fr.html,236,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_el-hogar-favorito,booking,appartement,https://www.booking.com/hotel/ma/el-hogar-favorito.fr.html,383,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_chill-beachfront-pad,booking,appartement,https://www.booking.com/hotel/ma/chill-beachfront-pad.fr.html,372,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_marhaba-fidar-tetuani,booking,appartement,https://www.booking.com/hotel/ma/marhaba-fidar-tetuani.fr.html,343,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_escapade-au-calme-5,booking,appartement,https://www.booking.com/hotel/ma/escapade-au-calme-5.fr.html,438,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_el-refugio,booking,appartement,https://www.booking.com/hotel/ma/el-refugio.fr.html,328,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_tamuda-horizon-appartement,booking,appartement,https://www.booking.com/hotel/ma/tamuda-horizon-appartement.fr.html,739,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_appartement-lilacs-garden-cabo-negro-tetouan,booking,appartement,https://www.booking.com/hotel/ma/appartement-lilacs-garden-cabo-negro-tetouan.fr.html,916,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_appartement-a-tetouan-tetouan1,booking,appartement,https://www.booking.com/hotel/ma/appartement-a-tetouan-tetouan1.fr.html,296,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_studio-de-luxe-avec-piscine,booking,appartement,https://www.booking.com/hotel/ma/studio-de-luxe-avec-piscine.fr.html,296,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_vaste-appartement-au-centre-de-tetouan,booking,appartement,https://www.booking.com/hotel/ma/vaste-appartement-au-centre-de-tetouan.fr.html,1576,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_studio-coeur-de-la-medina,booking,appartement,https://www.booking.com/hotel/ma/studio-coeur-de-la-medina.fr.html,383,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_apart-impaca-centro-2-rooms-wifi-5-p-excursions,booking,appartement,https://www.booking.com/hotel/ma/apart-impaca-centro-2-rooms-wifi-5-p-excursions.fr.html,399,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_the-rest,booking,appartement,https://www.booking.com/hotel/ma/the-rest.fr.html,328,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_escapade-familiale-au-calme-12-tetouan,booking,appartement,https://www.booking.com/hotel/ma/escapade-familiale-au-calme-12-tetouan.fr.html,438,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_paloma-apartment-tetouan,booking,appartement,https://www.booking.com/hotel/ma/paloma-apartment-tetouan.fr.html,383,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_dar-tetuan-4-you-ii,booking,appartement,https://www.booking.com/hotel/ma/dar-tetuan-4-you-ii.fr.html,322,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_bright-apartment-in-tetouan,booking,appartement,https://www.booking.com/hotel/ma/bright-apartment-in-tetouan.fr.html,640,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_chic-studio-with-balcony-quiet-amp-bright,booking,appartement,https://www.booking.com/hotel/ma/chic-studio-with-balcony-quiet-amp-bright.fr.html,355,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_44-apartment-bouanane,booking,appartement,https://www.booking.com/hotel/ma/44-apartment-bouanane.fr.html,1173,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_residence-khamlichi,booking,appartement,https://www.booking.com/hotel/ma/residence-khamlichi.fr.html,419,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_el-nido,booking,appartement,https://www.booking.com/hotel/ma/el-nido.fr.html,328,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_le-diamant-tetouan,booking,appartement,https://www.booking.com/hotel/ma/le-diamant-tetouan.fr.html,547,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_comfort-and-quiet-in-the-heart-of-tetuan,booking,appartement,https://www.booking.com/hotel/ma/comfort-and-quiet-in-the-heart-of-tetuan.fr.html,1084,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_tetouan-sky-residence,booking,appartement,https://www.booking.com/hotel/ma/tetouan-sky-residence.fr.html,1861,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_riad-las-mil-y-una-noches,booking,hotel,https://www.booking.com/hotel/ma/riad-las-mil-y-una-noches.fr.html,617,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_riad-el-sultan,booking,hotel,https://www.booking.com/hotel/ma/riad-el-sultan.fr.html,1077,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_riad-los-simbolos,booking,hotel,https://www.booking.com/hotel/ma/riad-los-simbolos.fr.html,865,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_bella-buena-vista-guesthouse,booking,hotel,https://www.booking.com/hotel/ma/bella-buena-vista-guesthouse.fr.html,285,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_riad-darna-tetuan,booking,hotel,https://www.booking.com/hotel/ma/riad-darna-tetuan.fr.html,602,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_riad-dar-achaach-ta-c-touan,booking,hotel,https://www.booking.com/hotel/ma/riad-dar-achaach-ta-c-touan.fr.html,739,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_dar-yla,booking,hotel,https://www.booking.com/hotel/ma/dar-yla.fr.html,716,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_hostel-dar-khelifa,booking,hotel,https://www.booking.com/hotel/ma/hostel-dar-khelifa.fr.html,195,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_dar-rehla,booking,hotel,https://www.booking.com/hotel/ma/dar-rehla.fr.html,591,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_riad-dari,booking,hotel,https://www.booking.com/hotel/ma/riad-dari.fr.html,438,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_medina-5-min-mountain-amp-river-view-private-parking,booking,hotel,https://www.booking.com/hotel/ma/medina-5-min-mountain-amp-river-view-private-parking.fr.html,688,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_riad-tetuan,booking,hotel,https://www.booking.com/hotel/ma/riad-tetuan.fr.html,542,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_le-petit-bijou-tetouan3,booking,hotel,https://www.booking.com/hotel/ma/le-petit-bijou-tetouan3.fr.html,493,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_double-bed-studios-in-the-city-center-bab-nouader,booking,hotel,https://www.booking.com/hotel/ma/double-bed-studios-in-the-city-center-bab-nouader.fr.html,333,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_ideal-tetuan,booking,hotel,https://www.booking.com/hotel/ma/ideal-tetuan.fr.html,838,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_la-esmeralda,booking,hotel,https://www.booking.com/hotel/ma/la-esmeralda.fr.html,493,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_el-manantial,booking,hotel,https://www.booking.com/hotel/ma/el-manantial.fr.html,887,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_el-rincon-bonito,booking,hotel,https://www.booking.com/hotel/ma/el-rincon-bonito.fr.html,504,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_lovely-small-apartment-in-the-heart-of-medina,booking,hotel,https://www.booking.com/hotel/ma/lovely-small-apartment-in-the-heart-of-medina.fr.html,375,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_tetouan-house-vue-2,booking,hotel,https://www.booking.com/hotel/ma/tetouan-house-vue-2.fr.html,350,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_bab-rmouz-apartment,booking,hotel,https://www.booking.com/hotel/ma/bab-rmouz-apartment.fr.html,370,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_apartamento-dos-habitaciones-parking-cerca-del-aeropuerto,booking,hotel,https://www.booking.com/hotel/ma/apartamento-dos-habitaciones-parking-cerca-del-aeropuerto.fr.html,328,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_cozy-room-amp-modern-amenities-6,booking,hotel,https://www.booking.com/hotel/ma/cozy-room-amp-modern-amenities-6.fr.html,151,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_mon-tresor,booking,hotel,https://www.booking.com/hotel/ma/mon-tresor.fr.html,438,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_marjane-apartment-1,booking,hotel,https://www.booking.com/hotel/ma/marjane-apartment-1.fr.html,296,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_small-studios-in-the-city-center-bab-nouader,booking,hotel,https://www.booking.com/hotel/ma/small-studios-in-the-city-center-bab-nouader.fr.html,333,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_appartement-de-charme-tetouan,booking,hotel,https://www.booking.com/hotel/ma/appartement-de-charme-tetouan.fr.html,414,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_la-granja,booking,hotel,https://www.booking.com/hotel/ma/la-granja.fr.html,335,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_tetouan-house-dar-sultana-high-end-and-beautiful-in-the-center-of-tetouan,booking,hotel,https://www.booking.com/hotel/ma/tetouan-house-dar-sultana-high-end-and-beautiful-in-the-center-of-tetouan.fr.html,1034,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_sejour-confort-a-tetouan-ideal-pour-familles,booking,hotel,https://www.booking.com/hotel/ma/sejour-confort-a-tetouan-ideal-pour-familles.fr.html,591,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_comfort-studio,booking,hotel,https://www.booking.com/hotel/ma/comfort-studio.fr.html,286,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_appart-dar-khelifa,booking,hotel,https://www.booking.com/hotel/ma/appart-dar-khelifa.fr.html,217,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_appartement-etoile-tetouan,booking,hotel,https://www.booking.com/hotel/ma/appartement-etoile-tetouan.fr.html,434,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_paloma-blanca-tetouan1,booking,hotel,https://www.booking.com/hotel/ma/paloma-blanca-tetouan1.fr.html,355,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_corazon-de-la-ciudad,booking,hotel,https://www.booking.com/hotel/ma/corazon-de-la-ciudad.fr.html,1703,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_sunset-apartment-near-the-city-center,booking,hotel,https://www.booking.com/hotel/ma/sunset-apartment-near-the-city-center.fr.html,323,,,Tétouan,None,None,tetouan,2026-12-02,2027-01-01
+booking_chic-amp-cozy-apartment-by-the-sea-martil,booking,appartement,https://www.booking.com/hotel/ma/chic-amp-cozy-apartment-by-the-sea-martil.fr.html,657,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-rayhana-martil,booking,appartement,https://www.booking.com/hotel/ma/residence-rayhana-martil.fr.html,918,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_a-wonderful-apartment-for-rent-in-the-city-of-martil,booking,appartement,https://www.booking.com/hotel/ma/a-wonderful-apartment-for-rent-in-the-city-of-martil.fr.html,394,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_dar-jihane-seaside-spirit-apartment,booking,appartement,https://www.booking.com/hotel/ma/dar-jihane-seaside-spirit-apartment.fr.html,1301,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_location-meublee-martil-martil,booking,appartement,https://www.booking.com/hotel/ma/location-meublee-martil-martil.fr.html,346,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_grand-appartement-familial-2-chambres-centre-martil,booking,appartement,https://www.booking.com/hotel/ma/grand-appartement-familial-2-chambres-centre-martil.fr.html,181,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_costa-mar-pool-amp-resort-suite,booking,appartement,https://www.booking.com/hotel/ma/costa-mar-pool-amp-resort-suite.fr.html,350,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_luxueux-appartement-avec-vue-sur-mer-a-martil,booking,appartement,https://www.booking.com/hotel/ma/luxueux-appartement-avec-vue-sur-mer-a-martil.fr.html,1301,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-a-martil-5-min-de-la-plage,booking,appartement,https://www.booking.com/hotel/ma/appartement-a-martil-5-min-de-la-plage.fr.html,876,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_aroussat-annakhil,booking,appartement,https://www.booking.com/hotel/ma/aroussat-annakhil.fr.html,788,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_aparttement-avec-piscine,booking,appartement,https://www.booking.com/hotel/ma/aparttement-avec-piscine.fr.html,657,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_apartamento-vista-bella,booking,appartement,https://www.booking.com/hotel/ma/apartamento-vista-bella.fr.html,1030,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-prive-cite-jardin-vue-mer,booking,appartement,https://www.booking.com/hotel/ma/residence-prive-cite-jardin-vue-mer.fr.html,936,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_bright-apartment-with-an-ideal-location,booking,appartement,https://www.booking.com/hotel/ma/bright-apartment-with-an-ideal-location.fr.html,493,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_luxus-unterkunft-mit-bergblick,booking,appartement,https://www.booking.com/hotel/ma/luxus-unterkunft-mit-bergblick.fr.html,861,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_panoramic-apartment-in-les-jardins-bleus-martil,booking,appartement,https://www.booking.com/hotel/ma/panoramic-apartment-in-les-jardins-bleus-martil.fr.html,788,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-moderne-securise-et-bien-situe,booking,appartement,https://www.booking.com/hotel/ma/appartement-moderne-securise-et-bien-situe.fr.html,821,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_your-home-martil2,booking,appartement,https://www.booking.com/hotel/ma/your-home-martil2.fr.html,493,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-rayhana-10,booking,appartement,https://www.booking.com/hotel/ma/residence-rayhana-10.fr.html,1163,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-avec-3-piscines-plage-a-200m-parking,booking,appartement,https://www.booking.com/hotel/ma/residence-avec-3-piscines-plage-a-200m-parking.fr.html,547,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_costa-mar-evasion-standing-piscine-et-plage,booking,appartement,https://www.booking.com/hotel/ma/costa-mar-evasion-standing-piscine-et-plage.fr.html,591,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_le-playa-studio,booking,appartement,https://www.booking.com/hotel/ma/le-playa-studio.fr.html,642,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_lilis-home-cabo-negro-apartment,booking,appartement,https://www.booking.com/hotel/ma/lilis-home-cabo-negro-apartment.fr.html,1084,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-rayhana-martil2,booking,appartement,https://www.booking.com/hotel/ma/residence-rayhana-martil2.fr.html,1024,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_apparemment-de-luxe-mrtyl,booking,appartement,https://www.booking.com/hotel/ma/apparemment-de-luxe-mrtyl.fr.html,2380,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-aylane-3,booking,appartement,https://www.booking.com/hotel/ma/residence-aylane-3.fr.html,966,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_bel-appartement-familial-a-martil-parking-gratuit,booking,appartement,https://www.booking.com/hotel/ma/bel-appartement-familial-a-martil-parking-gratuit.fr.html,201,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_elegant-family-retreat-martil,booking,appartement,https://www.booking.com/hotel/ma/elegant-family-retreat-martil.fr.html,788,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-familiale-martil-a-5-minutes-de-la-plage,booking,appartement,https://www.booking.com/hotel/ma/appartement-familiale-martil-a-5-minutes-de-la-plage.fr.html,419,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-rmilat-garden-martil,booking,appartement,https://www.booking.com/hotel/ma/residence-rmilat-garden-martil.fr.html,608,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_heart-of-targha,booking,maison_vacances,https://www.booking.com/hotel/ma/heart-of-targha.fr.html,610,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_9-suites-1-chambre-double,booking,maison_hotes,https://www.booking.com/hotel/ma/9-suites-1-chambre-double.fr.html,602,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_la-planque,booking,hotel,https://www.booking.com/hotel/ma/la-planque.fr.html,296,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_apartment-in-martil-150meters-walk-to-the-beach,booking,hotel,https://www.booking.com/hotel/ma/apartment-in-martil-150meters-walk-to-the-beach.fr.html,227,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_leo-stam,booking,hotel,https://www.booking.com/hotel/ma/leo-stam.fr.html,279,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_najd,booking,hotel,https://www.booking.com/hotel/ma/najd.fr.html,364,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_super-appartement-vue-sur-piscine-et-la-plage,booking,hotel,https://www.booking.com/hotel/ma/super-appartement-vue-sur-piscine-et-la-plage.fr.html,355,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_la-casita,booking,hotel,https://www.booking.com/hotel/ma/la-casita.fr.html,384,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_casa-de-marinero,booking,hotel,https://www.booking.com/hotel/ma/casa-de-marinero.fr.html,843,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_high-quality-appartement-4eme-etage,booking,hotel,https://www.booking.com/hotel/ma/high-quality-appartement-4eme-etage.fr.html,296,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_horizon-bleu,booking,hotel,https://www.booking.com/hotel/ma/horizon-bleu.fr.html,328,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_martil-martil1234567891011121314,booking,hotel,https://www.booking.com/hotel/ma/martil-martil1234567891011121314.fr.html,296,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-jamal,booking,hotel,https://www.booking.com/hotel/ma/residence-jamal.fr.html,328,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-familial-centre-martil-avec-balcon,booking,hotel,https://www.booking.com/hotel/ma/appartement-familial-centre-martil-avec-balcon.fr.html,246,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_super-appartement-vue-sur-mer-et-a-2-minutes-de-la-plage-de-martil,booking,hotel,https://www.booking.com/hotel/ma/super-appartement-vue-sur-mer-et-a-2-minutes-de-la-plage-de-martil.fr.html,355,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_costa-mar-martil7,booking,hotel,https://www.booking.com/hotel/ma/costa-mar-martil7.fr.html,611,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-au-centre-de-martil,booking,hotel,https://www.booking.com/hotel/ma/appartement-au-centre-de-martil.fr.html,296,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_casa-rima,booking,hotel,https://www.booking.com/hotel/ma/casa-rima.fr.html,166,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_logement-el-amal,booking,hotel,https://www.booking.com/hotel/ma/logement-el-amal.fr.html,364,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_an-oasis-close-to-the-beach-martil,booking,hotel,https://www.booking.com/hotel/ma/an-oasis-close-to-the-beach-martil.fr.html,310,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-neuf-2-ch-centre-martil-proche-plage,booking,hotel,https://www.booking.com/hotel/ma/appartement-neuf-2-ch-centre-martil-proche-plage.fr.html,273,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-luxe-martil-martil,booking,hotel,https://www.booking.com/hotel/ma/appartement-luxe-martil-martil.fr.html,946,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-de-luxe-costa-mar-securise-avec-piscine-privee,booking,hotel,https://www.booking.com/hotel/ma/appartement-de-luxe-costa-mar-securise-avec-piscine-privee.fr.html,386,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_kadi-ayad,booking,hotel,https://www.booking.com/hotel/ma/kadi-ayad.fr.html,251,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_modern-beach-appartment-in-the-heart-of-martil,booking,hotel,https://www.booking.com/hotel/ma/modern-beach-appartment-in-the-heart-of-martil.fr.html,510,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_leyths-apartemant-martil,booking,hotel,https://www.booking.com/hotel/ma/leyths-apartemant-martil.fr.html,602,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_nid-douillet-de-costa-cabo,booking,hotel,https://www.booking.com/hotel/ma/nid-douillet-de-costa-cabo.fr.html,1150,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_elegance-amp-piscine-bel-appartement-a-martil,booking,hotel,https://www.booking.com/hotel/ma/elegance-amp-piscine-bel-appartement-a-martil.fr.html,379,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-les-jardins-bleus-2,booking,hotel,https://www.booking.com/hotel/ma/appartement-les-jardins-bleus-2.fr.html,493,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_costa-mar-playa-12,booking,hotel,https://www.booking.com/hotel/ma/costa-mar-playa-12.fr.html,1182,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_new-amp-cozy-luxury-apartment-in-gardenia-martil,booking,hotel,https://www.booking.com/hotel/ma/new-amp-cozy-luxury-apartment-in-gardenia-martil.fr.html,515,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_martil-cozy-appartements-5-min-to-beach,booking,hotel,https://www.booking.com/hotel/ma/martil-cozy-appartements-5-min-to-beach.fr.html,296,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_paradis-island,booking,hotel,https://www.booking.com/hotel/ma/paradis-island.fr.html,897,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_dar-martil,booking,hotel,https://www.booking.com/hotel/ma/dar-martil.fr.html,266,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-elegant-a-5-min-de-la-plage-residence-luxe-avec-piscines-amp-parcs-e,booking,hotel,https://www.booking.com/hotel/ma/appartement-elegant-a-5-min-de-la-plage-residence-luxe-avec-piscines-amp-parcs-e.fr.html,1064,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_urban-style,booking,hotel,https://www.booking.com/hotel/ma/urban-style.fr.html,602,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-de-luxe-a-rimal-martil-1-min-de-la-plage,booking,hotel,https://www.booking.com/hotel/ma/appartement-de-luxe-a-rimal-martil-1-min-de-la-plage.fr.html,337,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_modern-beach-apartment-5-minute-walk-to-the-sea,booking,hotel,https://www.booking.com/hotel/ma/modern-beach-apartment-5-minute-walk-to-the-sea.fr.html,325,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_beautiful-appartement-in-a-private-residence,booking,hotel,https://www.booking.com/hotel/ma/beautiful-appartement-in-a-private-residence.fr.html,468,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_costa-mar-martil-martil,booking,hotel,https://www.booking.com/hotel/ma/costa-mar-martil-martil.fr.html,493,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-de-luxe-arena-martil,booking,hotel,https://www.booking.com/hotel/ma/appartement-de-luxe-arena-martil.fr.html,876,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_luxury-sea-view-apartment-pool-beach-1-min-parking-les-jardins-bleu,booking,hotel,https://www.booking.com/hotel/ma/luxury-sea-view-apartment-pool-beach-1-min-parking-les-jardins-bleu.fr.html,1173,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-pres-de-la-plage-martil1,booking,hotel,https://www.booking.com/hotel/ma/appartement-pres-de-la-plage-martil1.fr.html,547,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-costa-mar-martil4,booking,hotel,https://www.booking.com/hotel/ma/residence-costa-mar-martil4.fr.html,547,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_apartamento-nuevo-cerca-del-mar-martil,booking,hotel,https://www.booking.com/hotel/ma/apartamento-nuevo-cerca-del-mar-martil.fr.html,315,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_residence-med-martil,booking,hotel,https://www.booking.com/hotel/ma/residence-med-martil.fr.html,547,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_little-gem,booking,hotel,https://www.booking.com/hotel/ma/little-gem.fr.html,869,,,Martil,None,None,martil,2026-12-02,2027-01-01
+booking_appartement-confortable-a-mdiq,booking,appartement,https://www.booking.com/hotel/ma/appartement-confortable-a-mdiq.fr.html,690,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_flat-in-m-diq,booking,appartement,https://www.booking.com/hotel/ma/flat-in-m-diq.fr.html,296,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-neuf-plage-mdiq,booking,appartement,https://www.booking.com/hotel/ma/appartement-neuf-plage-mdiq.fr.html,379,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_marina-beach-appartement-m-39-diq,booking,appartement,https://www.booking.com/hotel/ma/marina-beach-appartement-m-39-diq.fr.html,1971,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_akm4-diq,booking,appartement,https://www.booking.com/hotel/ma/akm4-diq.fr.html,328,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_shq-mtl-l-lbhr-diq,booking,appartement,https://www.booking.com/hotel/ma/shq-mtl-l-lbhr-diq.fr.html,1576,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_beach-apartment-mdiq,booking,appartement,https://www.booking.com/hotel/ma/beach-apartment-mdiq.fr.html,887,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_apartment-available-for-rent-colina-smir,booking,appartement,https://www.booking.com/hotel/ma/apartment-available-for-rent-colina-smir.fr.html,2299,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_beachside-bliss-cozy-4th-floor,booking,appartement,https://www.booking.com/hotel/ma/beachside-bliss-cozy-4th-floor.fr.html,816,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_resicence-jaouharat-zarkaa,booking,appartement,https://www.booking.com/hotel/ma/resicence-jaouharat-zarkaa.fr.html,394,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-marina-beach-diq,booking,appartement,https://www.booking.com/hotel/ma/appartement-marina-beach-diq.fr.html,1182,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_studio-lmdyq,booking,appartement,https://www.booking.com/hotel/ma/studio-lmdyq.fr.html,493,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_diq-beach-apartments-1-diq,booking,appartement,https://www.booking.com/hotel/ma/diq-beach-apartments-1-diq.fr.html,591,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-lilia-mdiq,booking,appartement,https://www.booking.com/hotel/ma/appartement-lilia-mdiq.fr.html,985,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_modern-apartment-with-pool-family-friendly,booking,appartement,https://www.booking.com/hotel/ma/modern-apartment-with-pool-family-friendly.fr.html,1035,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_cozy-appartement-a-kabila,booking,appartement,https://www.booking.com/hotel/ma/cozy-appartement-a-kabila.fr.html,985,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_casa-vista-bonita,booking,appartement,https://www.booking.com/hotel/ma/casa-vista-bonita.fr.html,744,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_apartment-no1-waterfront,booking,appartement,https://www.booking.com/hotel/ma/apartment-no1-waterfront.fr.html,936,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_your-perfect-mediterranean-getaway,booking,appartement,https://www.booking.com/hotel/ma/your-perfect-mediterranean-getaway.fr.html,887,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_starnest,booking,appartement,https://www.booking.com/hotel/ma/starnest.fr.html,1576,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appart-plage-lmdyq,booking,appartement,https://www.booking.com/hotel/ma/appart-plage-lmdyq.fr.html,1971,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-kabila-marina,booking,appartement,https://www.booking.com/hotel/ma/appartement-kabila-marina.fr.html,2190,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_ksar-rimal-par-immo-marina-vacances-de-reve,booking,appartement,https://www.booking.com/hotel/ma/ksar-rimal-par-immo-marina-vacances-de-reve.fr.html,657,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-au-residence-balneaire-colina-smir,booking,appartement,https://www.booking.com/hotel/ma/appartement-au-residence-balneaire-colina-smir.fr.html,998,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_ayat-bay,booking,appartement,https://www.booking.com/hotel/ma/ayat-bay.fr.html,975,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_la-perla-del-mdiq,booking,appartement,https://www.booking.com/hotel/ma/la-perla-del-mdiq.fr.html,709,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_vue-mer-exceptionnelle,booking,appartement,https://www.booking.com/hotel/ma/vue-mer-exceptionnelle.fr.html,657,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_beachfront-bliss-2br-marina-beach-tetouan,booking,appartement,https://www.booking.com/hotel/ma/beachfront-bliss-2br-marina-beach-tetouan.fr.html,1971,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_etoile-diq,booking,appartement,https://www.booking.com/hotel/ma/etoile-diq.fr.html,1456,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-m-diq-residence-oscar,booking,appartement,https://www.booking.com/hotel/ma/appartement-m-diq-residence-oscar.fr.html,1379,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_cabo-dream-studio-avec-terrasse-amp-piscine,booking,appartement,https://www.booking.com/hotel/ma/cabo-dream-studio-avec-terrasse-amp-piscine.fr.html,276,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_diq-beach-apartments-1,booking,appartement,https://www.booking.com/hotel/ma/diq-beach-apartments-1.fr.html,640,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_maison-de-plage-a-cabo-naegro,booking,maison_vacances,https://www.booking.com/hotel/ma/maison-de-plage-a-cabo-naegro.fr.html,2956,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_bella-vista-tetouan2,booking,maison_vacances,https://www.booking.com/hotel/ma/bella-vista-tetouan2.fr.html,631,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_relax-in-oued-laou,booking,maison_vacances,https://www.booking.com/hotel/ma/relax-in-oued-laou.fr.html,438,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_luxe-penthouse-oued-laou,booking,maison_vacances,https://www.booking.com/hotel/ma/luxe-penthouse-oued-laou.fr.html,1117,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_villa-moderne-a-louer,booking,villa,https://www.booking.com/hotel/ma/villa-moderne-a-louer.fr.html,16422,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_amsa-aqua-villa,booking,villa,https://www.booking.com/hotel/ma/amsa-aqua-villa.fr.html,988,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_luxury-villa-with-sea-view,booking,villa,https://www.booking.com/hotel/ma/luxury-villa-with-sea-view.fr.html,1892,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_the-view-tetouan,booking,villa,https://www.booking.com/hotel/ma/the-view-tetouan.fr.html,1654,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_villa-amsa-ttwn,booking,villa,https://www.booking.com/hotel/ma/villa-amsa-ttwn.fr.html,631,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_luxury-duplex-with-private-pool-sea-view-and-fast-wifi,booking,villa,https://www.booking.com/hotel/ma/luxury-duplex-with-private-pool-sea-view-and-fast-wifi.fr.html,1561,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_sensia-mediterranean-escape,booking,maison_hotes,https://www.booking.com/hotel/ma/sensia-mediterranean-escape.fr.html,1084,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_dar-el-cadi-quaa-assrasse-chefchaouen,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-el-cadi-quaa-assrasse-chefchaouen.fr.html,276,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_zephyr-martil,booking,hotel,https://www.booking.com/hotel/ma/zephyr-martil.fr.html,1011,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_suites-omeya,booking,hotel,https://www.booking.com/hotel/ma/suites-omeya.fr.html,1150,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_hostal-mh-borj-mrtyl,booking,hotel,https://www.booking.com/hotel/ma/hostal-mh-borj-mrtyl.fr.html,394,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_suite-martil,booking,hotel,https://www.booking.com/hotel/ma/suite-martil.fr.html,581,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appart-playa-martil,booking,hotel,https://www.booking.com/hotel/ma/appart-playa-martil.fr.html,350,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_hacienda,booking,hotel,https://www.booking.com/hotel/ma/hacienda.fr.html,493,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_aurea,booking,hotel,https://www.booking.com/hotel/ma/aurea.fr.html,838,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_al-mandari,booking,hotel,https://www.booking.com/hotel/ma/al-mandari.fr.html,778,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_soho-boutique-tetuan,booking,hotel,https://www.booking.com/hotel/ma/soho-boutique-tetuan.fr.html,1320,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_riad-las-mi-y-una-noches-2,booking,hotel,https://www.booking.com/hotel/ma/riad-las-mi-y-una-noches-2.fr.html,678,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_a44,booking,hotel,https://www.booking.com/hotel/ma/a44.fr.html,524,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_luxery-rooms,booking,hotel,https://www.booking.com/hotel/ma/luxery-rooms.fr.html,452,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_riad-dar-home-tetuan,booking,hotel,https://www.booking.com/hotel/ma/riad-dar-home-tetuan.fr.html,591,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_riad-borj-blue,booking,hotel,https://www.booking.com/hotel/ma/riad-borj-blue.fr.html,448,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_chams-tetouan,booking,hotel,https://www.booking.com/hotel/ma/chams-tetouan.fr.html,613,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_atenas,booking,hotel,https://www.booking.com/hotel/ma/atenas.fr.html,1077,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_dream-s,booking,hotel,https://www.booking.com/hotel/ma/dream-s.fr.html,758,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_la-paloma,booking,hotel,https://www.booking.com/hotel/ma/la-paloma.fr.html,842,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_luxury-suitemar,booking,hotel,https://www.booking.com/hotel/ma/luxury-suitemar.fr.html,523,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_near-everything-in-m-diq-beach-souk-transport-diq,booking,hotel,https://www.booking.com/hotel/ma/near-everything-in-m-diq-beach-souk-transport-diq.fr.html,99,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_diq-terasse,booking,hotel,https://www.booking.com/hotel/ma/diq-terasse.fr.html,138,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_near-everything-in-m-diq-beach-souk-transport,booking,hotel,https://www.booking.com/hotel/ma/near-everything-in-m-diq-beach-souk-transport.fr.html,252,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-d-ete,booking,hotel,https://www.booking.com/hotel/ma/appartement-d-ete.fr.html,158,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_miramar-diq,booking,hotel,https://www.booking.com/hotel/ma/miramar-diq.fr.html,631,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_el-balcon-del-mediterraneo,booking,hotel,https://www.booking.com/hotel/ma/el-balcon-del-mediterraneo.fr.html,328,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_waterfront-apartment-in-mdiq,booking,hotel,https://www.booking.com/hotel/ma/waterfront-apartment-in-mdiq.fr.html,1182,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_casa-rincon-diq,booking,hotel,https://www.booking.com/hotel/ma/casa-rincon-diq.fr.html,690,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_residence-yahya-diq,booking,hotel,https://www.booking.com/hotel/ma/residence-yahya-diq.fr.html,434,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_ideal-sejour-mdiq,booking,hotel,https://www.booking.com/hotel/ma/ideal-sejour-mdiq.fr.html,522,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_marina-beach-tetouan-mdiq-lmdyq1,booking,hotel,https://www.booking.com/hotel/ma/marina-beach-tetouan-mdiq-lmdyq1.fr.html,646,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_lotissement-alyomn,booking,hotel,https://www.booking.com/hotel/ma/lotissement-alyomn.fr.html,591,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_superbe-appartement-chaleureux-a-350m-de-la-plage,booking,hotel,https://www.booking.com/hotel/ma/superbe-appartement-chaleureux-a-350m-de-la-plage.fr.html,571,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_prestige-stay-mdiq,booking,hotel,https://www.booking.com/hotel/ma/prestige-stay-mdiq.fr.html,359,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_stunning-sea-views-in-a-residential-complex-with-swimming-pool-in-m-diq-diq1,booking,hotel,https://www.booking.com/hotel/ma/stunning-sea-views-in-a-residential-complex-with-swimming-pool-in-m-diq-diq1.fr.html,438,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appart-familial-m-diq-plage-amp-calme-a-10-min,booking,hotel,https://www.booking.com/hotel/ma/appart-familial-m-diq-plage-amp-calme-a-10-min.fr.html,701,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_bouaziz-mdiq-tetouan,booking,hotel,https://www.booking.com/hotel/ma/bouaziz-mdiq-tetouan.fr.html,493,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_residence-colina-smir,booking,hotel,https://www.booking.com/hotel/ma/residence-colina-smir.fr.html,1144,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_al-youmn,booking,hotel,https://www.booking.com/hotel/ma/al-youmn.fr.html,690,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_el-rincon,booking,hotel,https://www.booking.com/hotel/ma/el-rincon.fr.html,2340,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_residence-yasmina-diq,booking,hotel,https://www.booking.com/hotel/ma/residence-yasmina-diq.fr.html,263,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_mina-elegante-stadtwohnung-nahe-strand,booking,hotel,https://www.booking.com/hotel/ma/mina-elegante-stadtwohnung-nahe-strand.fr.html,591,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_apartamento-mdiq,booking,hotel,https://www.booking.com/hotel/ma/apartamento-mdiq.fr.html,274,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_madiq-beach-apartment,booking,hotel,https://www.booking.com/hotel/ma/madiq-beach-apartment.fr.html,345,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_luxury-apartment-kabila-vista-mdiq-morocco,booking,hotel,https://www.booking.com/hotel/ma/luxury-apartment-kabila-vista-mdiq-morocco.fr.html,1872,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_mdiaq-madiq,booking,hotel,https://www.booking.com/hotel/ma/mdiaq-madiq.fr.html,255,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_apartment-in-colina-smir-mdiq,booking,hotel,https://www.booking.com/hotel/ma/apartment-in-colina-smir-mdiq.fr.html,1419,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_your-confort,booking,hotel,https://www.booking.com/hotel/ma/your-confort.fr.html,887,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_chic-perla-mediteranea-piscine-privee,booking,hotel,https://www.booking.com/hotel/ma/chic-perla-mediteranea-piscine-privee.fr.html,696,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_mona-elegante-stadtwohnung-nahe-strand,booking,hotel,https://www.booking.com/hotel/ma/mona-elegante-stadtwohnung-nahe-strand.fr.html,597,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_qm-srys,booking,hotel,https://www.booking.com/hotel/ma/qm-srys.fr.html,712,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_lilacs-garden-cabo,booking,hotel,https://www.booking.com/hotel/ma/lilacs-garden-cabo.fr.html,1251,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-vue-sur-piscine-lilia-aljabal,booking,hotel,https://www.booking.com/hotel/ma/appartement-vue-sur-piscine-lilia-aljabal.fr.html,712,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_quiet-apartment-in-m-diq,booking,hotel,https://www.booking.com/hotel/ma/quiet-apartment-in-m-diq.fr.html,374,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-marina-beach-mdiq,booking,hotel,https://www.booking.com/hotel/ma/appartement-marina-beach-mdiq.fr.html,394,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_jawhara-smir-mdiq4,booking,hotel,https://www.booking.com/hotel/ma/jawhara-smir-mdiq4.fr.html,1877,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_la-colina-m-39-diq,booking,hotel,https://www.booking.com/hotel/ma/la-colina-m-39-diq.fr.html,493,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_appartement-a-louer-mdiq-diq,booking,hotel,https://www.booking.com/hotel/ma/appartement-a-louer-mdiq-diq.fr.html,429,,,M'diq,None,None,mdiq,2026-12-02,2027-01-01
+booking_fnideq-style,booking,appartement,https://www.booking.com/hotel/ma/fnideq-style.fr.html,755,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_shqq-y-ly-lfnydq,booking,appartement,https://www.booking.com/hotel/ma/shqq-y-ly-lfnydq.fr.html,591,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_alcudia-playa-beautiful-seaside-apartment,booking,appartement,https://www.booking.com/hotel/ma/alcudia-playa-beautiful-seaside-apartment.fr.html,1655,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_plage-al-amine-eden,booking,appartement,https://www.booking.com/hotel/ma/plage-al-amine-eden.fr.html,1478,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appartement-calme-et-confortable-fnideq,booking,appartement,https://www.booking.com/hotel/ma/appartement-calme-et-confortable-fnideq.fr.html,571,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appart-cosy-fnideq,booking,appartement,https://www.booking.com/hotel/ma/appart-cosy-fnideq.fr.html,788,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_cozy-home-fnideq,booking,appartement,https://www.booking.com/hotel/ma/cozy-home-fnideq.fr.html,15765,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appartement-a-louer-a-fnideq-fnideq1,booking,appartement,https://www.booking.com/hotel/ma/appartement-a-louer-a-fnideq-fnideq1.fr.html,443,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appartement-des-familles,booking,appartement,https://www.booking.com/hotel/ma/appartement-des-familles.fr.html,512,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_residencial-privado-fnideq-vista-ceuta,booking,appartement,https://www.booking.com/hotel/ma/residencial-privado-fnideq-vista-ceuta.fr.html,690,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_casa-de-mima-casa-rural,booking,maison_vacances,https://www.booking.com/hotel/ma/casa-de-mima-casa-rural.fr.html,352,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_mediterranean-pearl-comfort-and-luxury,booking,maison_vacances,https://www.booking.com/hotel/ma/mediterranean-pearl-comfort-and-luxury.fr.html,679,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_golden-sunrise-by-the-sea,booking,maison_vacances,https://www.booking.com/hotel/ma/golden-sunrise-by-the-sea.fr.html,8868,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_serenity-house-fahs-anjra1,booking,maison_vacances,https://www.booking.com/hotel/ma/serenity-house-fahs-anjra1.fr.html,286,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_horizon-heights,booking,maison_vacances,https://www.booking.com/hotel/ma/horizon-heights.fr.html,286,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_dar-fatima-tnj,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-fatima-tnj.fr.html,197,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_serenity-house-fahs-anjra,booking,maison_vacances,https://www.booking.com/hotel/ma/serenity-house-fahs-anjra.fr.html,286,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_basma-house-peaceful-stay-with-stunning-views,booking,maison_vacances,https://www.booking.com/hotel/ma/basma-house-peaceful-stay-with-stunning-views.fr.html,931,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_2-bedrooms-3-beds-1-bathroom-2-living-rooms,booking,maison_vacances,https://www.booking.com/hotel/ma/2-bedrooms-3-beds-1-bathroom-2-living-rooms.fr.html,607,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_garden-apartment,booking,maison_vacances,https://www.booking.com/hotel/ma/garden-apartment.fr.html,394,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_maison-de-plage-marsa-m-diq,booking,maison_vacances,https://www.booking.com/hotel/ma/maison-de-plage-marsa-m-diq.fr.html,1104,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_maison-residence-mdiq-marsa,booking,maison_vacances,https://www.booking.com/hotel/ma/maison-residence-mdiq-marsa.fr.html,719,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_chalet-para-disfrutar-de-un-amanecer-paz-y-tranquilidad-en-familia,booking,maison_vacances,https://www.booking.com/hotel/ma/chalet-para-disfrutar-de-un-amanecer-paz-y-tranquilidad-en-familia.fr.html,2080,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_la-maison-yacht,booking,maison_vacances,https://www.booking.com/hotel/ma/la-maison-yacht.fr.html,958,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-avec-piscine-cabo-negro,booking,maison_vacances,https://www.booking.com/hotel/ma/villa-avec-piscine-cabo-negro.fr.html,1971,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_casa-ahmed,booking,maison_vacances,https://www.booking.com/hotel/ma/casa-ahmed.fr.html,702,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appart-magnifique-cabo-negro,booking,maison_vacances,https://www.booking.com/hotel/ma/appart-magnifique-cabo-negro.fr.html,1738,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_maison-de-vacances-cabo-negro,booking,maison_vacances,https://www.booking.com/hotel/ma/maison-de-vacances-cabo-negro.fr.html,1025,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_family-home-large-terrace-10-min-from-the-beach,booking,maison_vacances,https://www.booking.com/hotel/ma/family-home-large-terrace-10-min-from-the-beach.fr.html,493,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_cabo-house-cabo-negro,booking,maison_vacances,https://www.booking.com/hotel/ma/cabo-house-cabo-negro.fr.html,1314,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_tamuda-golf-cabo-negro2,booking,maison_vacances,https://www.booking.com/hotel/ma/tamuda-golf-cabo-negro2.fr.html,670,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_chy-dreams,booking,maison_vacances,https://www.booking.com/hotel/ma/chy-dreams.fr.html,1379,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_magnifique-appartement-villa,booking,maison_vacances,https://www.booking.com/hotel/ma/magnifique-appartement-villa.fr.html,1182,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_dar-sultana-cabo-vue-sur-mer,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-sultana-cabo-vue-sur-mer.fr.html,10937,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-cabonegro-cabo-negro,booking,maison_vacances,https://www.booking.com/hotel/ma/villa-cabonegro-cabo-negro.fr.html,2956,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_les-jardines-de-cabo-cabo-negro,booking,maison_vacances,https://www.booking.com/hotel/ma/les-jardines-de-cabo-cabo-negro.fr.html,1883,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_maison-front-de-mer,booking,maison_vacances,https://www.booking.com/hotel/ma/maison-front-de-mer.fr.html,1847,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_casa-aicha-martil-oid-malah,booking,maison_vacances,https://www.booking.com/hotel/ma/casa-aicha-martil-oid-malah.fr.html,757,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_duplex-face-a-la-mer-au-complex-tarifa,booking,maison_vacances,https://www.booking.com/hotel/ma/duplex-face-a-la-mer-au-complex-tarifa.fr.html,7045,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_ryad-mrtyl1,booking,maison_vacances,https://www.booking.com/hotel/ma/ryad-mrtyl1.fr.html,985,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_large-family-house-3-minutes-from-the-beach,booking,maison_vacances,https://www.booking.com/hotel/ma/large-family-house-3-minutes-from-the-beach.fr.html,680,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_residence-sofia-bay-a-martil,booking,maison_vacances,https://www.booking.com/hotel/ma/residence-sofia-bay-a-martil.fr.html,1752,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-a-oued-alien,booking,maison_vacances,https://www.booking.com/hotel/ma/villa-a-oued-alien.fr.html,887,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_casa-aicha-martil,booking,maison_vacances,https://www.booking.com/hotel/ma/casa-aicha-martil.fr.html,780,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_sherezade-riad,booking,maison_vacances,https://www.booking.com/hotel/ma/sherezade-riad.fr.html,985,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_fedans-home,booking,maison_vacances,https://www.booking.com/hotel/ma/fedans-home.fr.html,2895,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_chez-dini,booking,maison_vacances,https://www.booking.com/hotel/ma/chez-dini.fr.html,276,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_chez-halima-a-playa-blanca-au-bord-de-la-mer-tanger,booking,maison_vacances,https://www.booking.com/hotel/ma/chez-halima-a-playa-blanca-au-bord-de-la-mer-tanger.fr.html,975,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_high-above-tangier-peaceful-bay-retreat,booking,maison_vacances,https://www.booking.com/hotel/ma/high-above-tangier-peaceful-bay-retreat.fr.html,467,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-a-tetouan,booking,maison_vacances,https://www.booking.com/hotel/ma/villa-a-tetouan.fr.html,1971,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_rural-escape,booking,maison_vacances,https://www.booking.com/hotel/ma/rural-escape.fr.html,2463,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_tetuan-2025-tetouan10,booking,maison_vacances,https://www.booking.com/hotel/ma/tetuan-2025-tetouan10.fr.html,1404,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-alcudia-smir-fnideq3,booking,villa,https://www.booking.com/hotel/ma/villa-alcudia-smir-fnideq3.fr.html,5025,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_luxury-villa-at-marina-smir,booking,villa,https://www.booking.com/hotel/ma/luxury-villa-at-marina-smir.fr.html,13685,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_alcoudia-smir-v2,booking,villa,https://www.booking.com/hotel/ma/alcoudia-smir-v2.fr.html,2660,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_house-with-sea-and-mountain-views-belyounech,booking,villa,https://www.booking.com/hotel/ma/house-with-sea-and-mountain-views-belyounech.fr.html,631,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_duplex-bord-de-mer-residence-restinga-smir,booking,villa,https://www.booking.com/hotel/ma/duplex-bord-de-mer-residence-restinga-smir.fr.html,3564,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-jasmin-12,booking,villa,https://www.booking.com/hotel/ma/villa-jasmin-12.fr.html,12043,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_elegance-cotiere,booking,villa,https://www.booking.com/hotel/ma/elegance-cotiere.fr.html,1182,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_mediterranean-sea-view-house-tnj,booking,villa,https://www.booking.com/hotel/ma/mediterranean-sea-view-house-tnj.fr.html,503,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_luxurious-spacious-and-family-villa,booking,villa,https://www.booking.com/hotel/ma/luxurious-spacious-and-family-villa.fr.html,2069,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_luxury-villa-with-pool-200-m-from-the-beach,booking,villa,https://www.booking.com/hotel/ma/luxury-villa-with-pool-200-m-from-the-beach.fr.html,8621,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_vue-sur-mer-panorama-villa-acces-plage,booking,villa,https://www.booking.com/hotel/ma/vue-sur-mer-panorama-villa-acces-plage.fr.html,966,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_paradise-villa-vue-sur-mer,booking,villa,https://www.booking.com/hotel/ma/paradise-villa-vue-sur-mer.fr.html,15765,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-bouzaghlal-diq,booking,villa,https://www.booking.com/hotel/ma/villa-bouzaghlal-diq.fr.html,7882,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-de-luxe-rotterdam,booking,villa,https://www.booking.com/hotel/ma/villa-de-luxe-rotterdam.fr.html,4927,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_martil-oasis-with-private-pool,booking,villa,https://www.booking.com/hotel/ma/martil-oasis-with-private-pool.fr.html,985,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-taha-piscine-jacuzzi-clim,booking,villa,https://www.booking.com/hotel/ma/villa-taha-piscine-jacuzzi-clim.fr.html,1874,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-a-cabonegro-tetouan,booking,villa,https://www.booking.com/hotel/ma/villa-a-cabonegro-tetouan.fr.html,6618,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-vue-sur-la-mediterranee,booking,villa,https://www.booking.com/hotel/ma/villa-vue-sur-la-mediterranee.fr.html,4483,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-yassir-expert-cabo,booking,villa,https://www.booking.com/hotel/ma/villa-yassir-expert-cabo.fr.html,9755,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_family-vacation-pool-sea-garden-quiet,booking,villa,https://www.booking.com/hotel/ma/family-vacation-pool-sea-garden-quiet.fr.html,8496,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_dar-sultana-cabo-negro,booking,villa,https://www.booking.com/hotel/ma/dar-sultana-cabo-negro.fr.html,12043,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-a-louer-ain-said,booking,villa,https://www.booking.com/hotel/ma/villa-a-louer-ain-said.fr.html,3744,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_casa-yassin-stitou,booking,villa,https://www.booking.com/hotel/ma/casa-yassin-stitou.fr.html,1182,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_luxury-villa-with-pool,booking,villa,https://www.booking.com/hotel/ma/luxury-villa-with-pool.fr.html,5912,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-chouiakh-private-pool-mountain-view,booking,villa,https://www.booking.com/hotel/ma/villa-chouiakh-private-pool-mountain-view.fr.html,2340,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_welcome-or-sky-blue,booking,villa,https://www.booking.com/hotel/ma/welcome-or-sky-blue.fr.html,2414,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_boracay-island,booking,villa,https://www.booking.com/hotel/ma/boracay-island.fr.html,2660,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-avec-piscine-vue-mer-et-coucher-de-soleil-tanger-ain-zaitoune,booking,villa,https://www.booking.com/hotel/ma/villa-avec-piscine-vue-mer-et-coucher-de-soleil-tanger-ain-zaitoune.fr.html,2956,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-avec-vue-exceptionnelle,booking,villa,https://www.booking.com/hotel/ma/villa-avec-vue-exceptionnelle.fr.html,1951,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-bella-tanger,booking,villa,https://www.booking.com/hotel/ma/villa-bella-tanger.fr.html,1127,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_private-pool-villa-sea-amp-mountain-views,booking,villa,https://www.booking.com/hotel/ma/private-pool-villa-sea-amp-mountain-views.fr.html,1065,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-victoria,booking,villa,https://www.booking.com/hotel/ma/villa-victoria.fr.html,1419,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-avec-piscine-vue-mer-et-montagne-tanger,booking,villa,https://www.booking.com/hotel/ma/villa-avec-piscine-vue-mer-et-montagne-tanger.fr.html,1576,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-boufraji,booking,villa,https://www.booking.com/hotel/ma/villa-boufraji.fr.html,1478,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-luxueuse-beni-mejmel-avec-vue-exceptionnelle,booking,villa,https://www.booking.com/hotel/ma/villa-luxueuse-beni-mejmel-avec-vue-exceptionnelle.fr.html,2956,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_luxurious-beachfront-villa-playa-blanca,booking,villa,https://www.booking.com/hotel/ma/luxurious-beachfront-villa-playa-blanca.fr.html,1971,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-avec-piscine-tanger1,booking,villa,https://www.booking.com/hotel/ma/villa-avec-piscine-tanger1.fr.html,5419,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-a-bouanan-tetouan,booking,villa,https://www.booking.com/hotel/ma/villa-a-bouanan-tetouan.fr.html,5474,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_charming-quiet-villa-close-to-tangier,booking,villa,https://www.booking.com/hotel/ma/charming-quiet-villa-close-to-tangier.fr.html,2956,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-elegante-avec-piscine-privee,booking,villa,https://www.booking.com/hotel/ma/villa-elegante-avec-piscine-privee.fr.html,49265,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-meryem-tanger-tanger,booking,villa,https://www.booking.com/hotel/ma/villa-meryem-tanger-tanger.fr.html,3832,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-d-exception-sur-les-hauteurs-de-tanger,booking,villa,https://www.booking.com/hotel/ma/villa-d-exception-sur-les-hauteurs-de-tanger.fr.html,2452,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-mnar-tanger2,booking,villa,https://www.booking.com/hotel/ma/villa-mnar-tanger2.fr.html,8690,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_maison-d-hotes-kamilia,booking,maison_hotes,https://www.booking.com/hotel/ma/maison-d-hotes-kamilia.fr.html,723,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_chambres-maya,booking,maison_hotes,https://www.booking.com/hotel/ma/chambres-maya.fr.html,315,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_lrml-njr,booking,maison_hotes,https://www.booking.com/hotel/ma/lrml-njr.fr.html,115,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_lrml-njr-ramla-anjra,booking,maison_hotes,https://www.booking.com/hotel/ma/lrml-njr-ramla-anjra.fr.html,103,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_tetouan-cozy-rooms,booking,maison_hotes,https://www.booking.com/hotel/ma/tetouan-cozy-rooms.fr.html,276,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_casa-medina-sanaa,booking,maison_hotes,https://www.booking.com/hotel/ma/casa-medina-sanaa.fr.html,493,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_casa-del-tito,booking,maison_hotes,https://www.booking.com/hotel/ma/casa-del-tito.fr.html,821,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_riad-nostalgie,booking,maison_hotes,https://www.booking.com/hotel/ma/riad-nostalgie.fr.html,372,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_charming-guesthouse-heart-of-medina-tetouan,booking,maison_hotes,https://www.booking.com/hotel/ma/charming-guesthouse-heart-of-medina-tetouan.fr.html,443,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_artist-home-vue-montagne-centreville,booking,maison_hotes,https://www.booking.com/hotel/ma/artist-home-vue-montagne-centreville.fr.html,365,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_maison-d-hotes-casa-azla,booking,maison_hotes,https://www.booking.com/hotel/ma/maison-d-hotes-casa-azla.fr.html,454,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_rayani-maison-d-39-hotes,booking,maison_hotes,https://www.booking.com/hotel/ma/rayani-maison-d-39-hotes.fr.html,569,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_karima-house,booking,maison_hotes,https://www.booking.com/hotel/ma/karima-house.fr.html,11912,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_espace-socio-culturel-dr-masmudi,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/espace-socio-culturel-dr-masmudi.fr.html,542,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_dar-fama,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/dar-fama.fr.html,678,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_malabata-guest-house-tanger,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/malabata-guest-house-tanger.fr.html,549,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_the-st-regis-la-bahia-blanca-resort-tamuda-bay,booking,hotel,https://www.booking.com/hotel/ma/the-st-regis-la-bahia-blanca-resort-tamuda-bay.fr.html,3000,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_la-corniche-fnideq-fnideq1,booking,hotel,https://www.booking.com/hotel/ma/la-corniche-fnideq-fnideq1.fr.html,621,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_al-andalous,booking,hotel,https://www.booking.com/hotel/ma/al-andalous.fr.html,177,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_kabila,booking,hotel,https://www.booking.com/hotel/ma/kabila.fr.html,1084,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_escale-suites-marina-smir-by-7av-hotels,booking,hotel,https://www.booking.com/hotel/ma/escale-suites-marina-smir-by-7av-hotels.fr.html,719,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_playa-del-pacha-suites-marina-smir,booking,hotel,https://www.booking.com/hotel/ma/playa-del-pacha-suites-marina-smir.fr.html,1024,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_marina-smir-oceanica,booking,hotel,https://www.booking.com/hotel/ma/marina-smir-oceanica.fr.html,547,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_tamuda-beach,booking,hotel,https://www.booking.com/hotel/ma/tamuda-beach.fr.html,1095,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_marina-smir-hotel-and-spa,booking,hotel,https://www.booking.com/hotel/ma/marina-smir-hotel-and-spa.fr.html,1710,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_smir-park-appart,booking,hotel,https://www.booking.com/hotel/ma/smir-park-appart.fr.html,789,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_sofitel-tamuda-bay-beach-and-spa,booking,hotel,https://www.booking.com/hotel/ma/sofitel-tamuda-bay-beach-and-spa.fr.html,2280,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_zain-marina-smir,booking,hotel,https://www.booking.com/hotel/ma/zain-marina-smir.fr.html,421,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_sary-39-s,booking,hotel,https://www.booking.com/hotel/ma/sary-39-s.fr.html,493,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_laluna-bay,booking,hotel,https://www.booking.com/hotel/ma/laluna-bay.fr.html,709,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_studio-avec-piscine-dream2-cabo-negro,booking,hotel,https://www.booking.com/hotel/ma/studio-avec-piscine-dream2-cabo-negro.fr.html,223,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_mirador-golf-cabo-negro12,booking,hotel,https://www.booking.com/hotel/ma/mirador-golf-cabo-negro12.fr.html,210,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_seduisant-studio-vue-piscine,booking,hotel,https://www.booking.com/hotel/ma/seduisant-studio-vue-piscine.fr.html,197,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_apparthotel-haute-gamme-a-cabonegro,booking,hotel,https://www.booking.com/hotel/ma/apparthotel-haute-gamme-a-cabonegro.fr.html,374,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appartement-cabo-dream-n88,booking,hotel,https://www.booking.com/hotel/ma/appartement-cabo-dream-n88.fr.html,263,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appart-cabo-dream-cabo-negro14,booking,hotel,https://www.booking.com/hotel/ma/appart-cabo-dream-cabo-negro14.fr.html,512,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_studio-a-cabo-negro-m-39-diq,booking,hotel,https://www.booking.com/hotel/ma/studio-a-cabo-negro-m-39-diq.fr.html,206,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_riviere-garden,booking,hotel,https://www.booking.com/hotel/ma/riviere-garden.fr.html,608,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-diki-beach,booking,hotel,https://www.booking.com/hotel/ma/villa-diki-beach.fr.html,739,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appart-cabo-dream-diq,booking,hotel,https://www.booking.com/hotel/ma/appart-cabo-dream-diq.fr.html,333,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_andalucia-appart,booking,hotel,https://www.booking.com/hotel/ma/andalucia-appart.fr.html,2414,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-diki-beach-tanger,booking,hotel,https://www.booking.com/hotel/ma/villa-diki-beach-tanger.fr.html,739,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_studio-en-residence-mirador-golf,booking,hotel,https://www.booking.com/hotel/ma/studio-en-residence-mirador-golf.fr.html,766,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_casa-del-senator-fnideq,booking,hotel,https://www.booking.com/hotel/ma/casa-del-senator-fnideq.fr.html,536,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_banyan-tree-tamouda-bay,booking,hotel,https://www.booking.com/hotel/ma/banyan-tree-tamouda-bay.fr.html,4149,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appartement-a-louer-fnidaq,booking,hotel,https://www.booking.com/hotel/ma/appartement-a-louer-fnidaq.fr.html,390,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_relaxing-pool-view-apartment,booking,hotel,https://www.booking.com/hotel/ma/relaxing-pool-view-apartment.fr.html,319,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_al-cudia-smir-diq,booking,hotel,https://www.booking.com/hotel/ma/al-cudia-smir-diq.fr.html,443,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_ghali-apartment-sea-view,booking,hotel,https://www.booking.com/hotel/ma/ghali-apartment-sea-view.fr.html,488,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_soleil-du-chamal,booking,hotel,https://www.booking.com/hotel/ma/soleil-du-chamal.fr.html,384,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appart-residence-sabrin,booking,hotel,https://www.booking.com/hotel/ma/appart-residence-sabrin.fr.html,931,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_chalet-avec-grand-jardin-prive-10-mn-de-la-plage,booking,hotel,https://www.booking.com/hotel/ma/chalet-avec-grand-jardin-prive-10-mn-de-la-plage.fr.html,547,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_dar-al-amira-fnideq-beach-apartment,booking,hotel,https://www.booking.com/hotel/ma/dar-al-amira-fnideq-beach-apartment.fr.html,388,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_lshq-4,booking,hotel,https://www.booking.com/hotel/ma/lshq-4.fr.html,542,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_comfort-lfnydq,booking,hotel,https://www.booking.com/hotel/ma/comfort-lfnydq.fr.html,493,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appartement-cosy-fnideq,booking,hotel,https://www.booking.com/hotel/ma/appartement-cosy-fnideq.fr.html,547,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_rs-isra,booking,hotel,https://www.booking.com/hotel/ma/rs-isra.fr.html,1281,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_jad-moon-stay,booking,hotel,https://www.booking.com/hotel/ma/jad-moon-stay.fr.html,926,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_luxury-apartment-3-min-from-the-sea-and-ceuta,booking,hotel,https://www.booking.com/hotel/ma/luxury-apartment-3-min-from-the-sea-and-ceuta.fr.html,525,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_honor-appart,booking,hotel,https://www.booking.com/hotel/ma/honor-appart.fr.html,985,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_mediterraneen-escapade,booking,hotel,https://www.booking.com/hotel/ma/mediterraneen-escapade.fr.html,757,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_fnideq-playa,booking,hotel,https://www.booking.com/hotel/ma/fnideq-playa.fr.html,1084,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_apartamento-dina-13,booking,hotel,https://www.booking.com/hotel/ma/apartamento-dina-13.fr.html,788,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_apartment-with-pool-near-beach,booking,hotel,https://www.booking.com/hotel/ma/apartment-with-pool-near-beach.fr.html,876,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_residence-al-massirra,booking,hotel,https://www.booking.com/hotel/ma/residence-al-massirra.fr.html,876,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_residence-bab-sebta,booking,hotel,https://www.booking.com/hotel/ma/residence-bab-sebta.fr.html,788,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_ouadie-hebergement,booking,hotel,https://www.booking.com/hotel/ma/ouadie-hebergement.fr.html,296,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_beach-apartment-complex-plage-soumia-fnideq,booking,hotel,https://www.booking.com/hotel/ma/beach-apartment-complex-plage-soumia-fnideq.fr.html,1051,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_residence-bab-sebta-fnideq12,booking,hotel,https://www.booking.com/hotel/ma/residence-bab-sebta-fnideq12.fr.html,774,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_apartment-right-on-the-beach,booking,hotel,https://www.booking.com/hotel/ma/apartment-right-on-the-beach.fr.html,1478,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_appartement-yanis-avec-piscine,booking,hotel,https://www.booking.com/hotel/ma/appartement-yanis-avec-piscine.fr.html,1144,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_beb-septa,booking,hotel,https://www.booking.com/hotel/ma/beb-septa.fr.html,529,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_soumaya-plage-appartement,booking,hotel,https://www.booking.com/hotel/ma/soumaya-plage-appartement.fr.html,985,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_plage-amp-confort,booking,hotel,https://www.booking.com/hotel/ma/plage-amp-confort.fr.html,856,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_entre-vagues-et-saveurs-votre-oasis-a-fnideq,booking,hotel,https://www.booking.com/hotel/ma/entre-vagues-et-saveurs-votre-oasis-a-fnideq.fr.html,591,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_dr-llrh,booking,hotel,https://www.booking.com/hotel/ma/dr-llrh.fr.html,315,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_apartment-ziad,booking,hotel,https://www.booking.com/hotel/ma/apartment-ziad.fr.html,591,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_le-relais-mediterraneen,booking,hotel,https://www.booking.com/hotel/ma/le-relais-mediterraneen.fr.html,657,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_residence-calme-fnideq,booking,hotel,https://www.booking.com/hotel/ma/residence-calme-fnideq.fr.html,657,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_comforts-plage,booking,hotel,https://www.booking.com/hotel/ma/comforts-plage.fr.html,520,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_villa-avec-rooftop-bahia-smir-bord-de-mer,booking,hotel,https://www.booking.com/hotel/ma/villa-avec-rooftop-bahia-smir-bord-de-mer.fr.html,4379,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_rue-allah-ben-abdellah,booking,hotel,https://www.booking.com/hotel/ma/rue-allah-ben-abdellah.fr.html,355,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_studio-de-50-m2-dans-une-residence-fermee,booking,hotel,https://www.booking.com/hotel/ma/studio-de-50-m2-dans-une-residence-fermee.fr.html,887,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_plage-el-amine-fnedeq,booking,hotel,https://www.booking.com/hotel/ma/plage-el-amine-fnedeq.fr.html,1108,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_apartamento-adam,booking,hotel,https://www.booking.com/hotel/ma/apartamento-adam.fr.html,364,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_linamar,booking,hotel,https://www.booking.com/hotel/ma/linamar.fr.html,1182,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_downtown-fnideq-quiet-beach,booking,hotel,https://www.booking.com/hotel/ma/downtown-fnideq-quiet-beach.fr.html,927,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_dream-villa-sea-view-4br-terrace-amp-garden,booking,hotel,https://www.booking.com/hotel/ma/dream-villa-sea-view-4br-terrace-amp-garden.fr.html,7685,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_seaside-luxury-villa-4br-fnideq-bahia-smir,booking,hotel,https://www.booking.com/hotel/ma/seaside-luxury-villa-4br-fnideq-bahia-smir.fr.html,7685,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_2br-lux-la-ceramica,booking,hotel,https://www.booking.com/hotel/ma/2br-lux-la-ceramica.fr.html,1527,,,Fnideq,None,None,fnideq,2026-12-02,2027-01-01
+booking_apartamento-la-fontana-2,booking,appartement,https://www.booking.com/hotel/ma/apartamento-la-fontana-2.fr.html,426,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_apartement-near-the-airport-and-beach-gzenaya,booking,appartement,https://www.booking.com/hotel/ma/apartement-near-the-airport-and-beach-gzenaya.fr.html,397,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_cosy-appart-ii-merchan-tanger,booking,appartement,https://www.booking.com/hotel/ma/cosy-appart-ii-merchan-tanger.fr.html,786,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_travels-std-tanger-airport-plages-mountain-tours,booking,appartement,https://www.booking.com/hotel/ma/travels-std-tanger-airport-plages-mountain-tours.fr.html,168,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_samadis-home-2,booking,appartement,https://www.booking.com/hotel/ma/samadis-home-2.fr.html,222,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_puerto-marina-asilah-asilah,booking,appartement,https://www.booking.com/hotel/ma/puerto-marina-asilah-asilah.fr.html,674,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_hote-abdo,booking,appartement,https://www.booking.com/hotel/ma/hote-abdo.fr.html,542,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_samadis-home-4,booking,appartement,https://www.booking.com/hotel/ma/samadis-home-4.fr.html,246,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_city-luxe-nord,booking,appartement,https://www.booking.com/hotel/ma/city-luxe-nord.fr.html,3175,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_maison-briach,booking,appartement,https://www.booking.com/hotel/ma/maison-briach.fr.html,532,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_samadis-home-3,booking,appartement,https://www.booking.com/hotel/ma/samadis-home-3.fr.html,414,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_widad-appart-tgv,booking,appartement,https://www.booking.com/hotel/ma/widad-appart-tgv.fr.html,438,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_apartamento-asilah-terraza-con-vistas-al-mar,booking,appartement,https://www.booking.com/hotel/ma/apartamento-asilah-terraza-con-vistas-al-mar.fr.html,739,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_studio-de-luxe-vue-mer-au-16-etage-triple-towers-la-plus-haute-residence-de-tang,booking,appartement,https://www.booking.com/hotel/ma/studio-de-luxe-vue-mer-au-16-etage-triple-towers-la-plus-haute-residence-de-tang.fr.html,985,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_moderno-studio-residence-nada-3,booking,appartement,https://www.booking.com/hotel/ma/moderno-studio-residence-nada-3.fr.html,512,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_nadia-studio-mall-s,booking,appartement,https://www.booking.com/hotel/ma/nadia-studio-mall-s.fr.html,602,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_appartement-familial-proche-a-plage-houara-tanger-asilah,booking,appartement,https://www.booking.com/hotel/ma/appartement-familial-proche-a-plage-houara-tanger-asilah.fr.html,631,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_golden-holiday,booking,appartement,https://www.booking.com/hotel/ma/golden-holiday.fr.html,322,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_studios-hicham-residence-c,booking,appartement,https://www.booking.com/hotel/ma/studios-hicham-residence-c.fr.html,602,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_charming-apartment-near-airport-gueznaia,booking,appartement,https://www.booking.com/hotel/ma/charming-apartment-near-airport-gueznaia.fr.html,279,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_younes-residence-2,booking,appartement,https://www.booking.com/hotel/ma/younes-residence-2.fr.html,285,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_modern-appartement-en-asilah,booking,appartement,https://www.booking.com/hotel/ma/modern-appartement-en-asilah.fr.html,307,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_le-pique,booking,appartement,https://www.booking.com/hotel/ma/le-pique.fr.html,621,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_apartamento-costero-en-tanger,booking,appartement,https://www.booking.com/hotel/ma/apartamento-costero-en-tanger.fr.html,739,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_luxury-apartememt-in-asilah,booking,appartement,https://www.booking.com/hotel/ma/luxury-apartememt-in-asilah.fr.html,149,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_stayhere-tangier-malabata-beach-residence,booking,appartement,https://www.booking.com/hotel/ma/stayhere-tangier-malabata-beach-residence.fr.html,924,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_herrliche-maisonette-duplex-am-meer,booking,appartement,https://www.booking.com/hotel/ma/herrliche-maisonette-duplex-am-meer.fr.html,566,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_comfy-stay-in-laraches-center,booking,appartement,https://www.booking.com/hotel/ma/comfy-stay-in-laraches-center.fr.html,445,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_elites-apt-tangier-airport-beaches-ocean-tours,booking,appartement,https://www.booking.com/hotel/ma/elites-apt-tangier-airport-beaches-ocean-tours.fr.html,215,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_hercules-tanger,booking,appartement,https://www.booking.com/hotel/ma/hercules-tanger.fr.html,876,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_lovely-apartment-rental-with-pool,booking,appartement,https://www.booking.com/hotel/ma/lovely-apartment-rental-with-pool.fr.html,631,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_le-penseur-gare-tgv-plage-3mn,booking,appartement,https://www.booking.com/hotel/ma/le-penseur-gare-tgv-plage-3mn.fr.html,601,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_luxury-apartment-tangier-city-center-near-beach-tgv-amp-city-center,booking,appartement,https://www.booking.com/hotel/ma/luxury-apartment-tangier-city-center-near-beach-tgv-amp-city-center.fr.html,1576,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_tangier-waves,booking,appartement,https://www.booking.com/hotel/ma/tangier-waves.fr.html,475,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_studio-family-residence-adam-c,booking,appartement,https://www.booking.com/hotel/ma/studio-family-residence-adam-c.fr.html,602,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_appartement-hyper-centre-de-tanger-boulevard-pasteur,booking,appartement,https://www.booking.com/hotel/ma/appartement-hyper-centre-de-tanger-boulevard-pasteur.fr.html,328,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_traditional-apartment-city-center-sea-playa-wifi,booking,appartement,https://www.booking.com/hotel/ma/traditional-apartment-city-center-sea-playa-wifi.fr.html,1051,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_city-view-s,booking,appartement,https://www.booking.com/hotel/ma/city-view-s.fr.html,547,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dardiaff,booking,appartement,https://www.booking.com/hotel/ma/dardiaff.fr.html,887,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-hicham,booking,appartement,https://www.booking.com/hotel/ma/dar-hicham.fr.html,246,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_appartement-al-aamira,booking,appartement,https://www.booking.com/hotel/ma/appartement-al-aamira.fr.html,847,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_tanger-appart-centre-ville,booking,appartement,https://www.booking.com/hotel/ma/tanger-appart-centre-ville.fr.html,840,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_urbans-apt-tanger-airport-plages-jardins-tours,booking,appartement,https://www.booking.com/hotel/ma/urbans-apt-tanger-airport-plages-jardins-tours.fr.html,254,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_ines-residence-t2,booking,appartement,https://www.booking.com/hotel/ma/ines-residence-t2.fr.html,712,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_malabata-bella,booking,appartement,https://www.booking.com/hotel/ma/malabata-bella.fr.html,798,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_hiba-appartements-h,booking,appartement,https://www.booking.com/hotel/ma/hiba-appartements-h.fr.html,602,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_urban-refuge-next-to-the-beach,booking,appartement,https://www.booking.com/hotel/ma/urban-refuge-next-to-the-beach.fr.html,1248,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_grand-daya,booking,appartement,https://www.booking.com/hotel/ma/grand-daya.fr.html,252,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-amber-tangier-elegant-lux-3brs-cinema-balcony,booking,appartement,https://www.booking.com/hotel/ma/dar-amber-tangier-elegant-lux-3brs-cinema-balcony.fr.html,1391,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_appart-plein-centre-ville-en-bord-de-mer,booking,appartement,https://www.booking.com/hotel/ma/appart-plein-centre-ville-en-bord-de-mer.fr.html,417,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-weldi-maison-au-coeur-de-la-kasbah,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-weldi-maison-au-coeur-de-la-kasbah.fr.html,1173,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-hikayat-de-la-kasbah,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-hikayat-de-la-kasbah.fr.html,1759,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_studio-tnaker,booking,maison_vacances,https://www.booking.com/hotel/ma/studio-tnaker.fr.html,597,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-jeddi-moroccan-home-near-kasbah-amp-hafa-cafe,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-jeddi-moroccan-home-near-kasbah-amp-hafa-cafe.fr.html,430,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_petite-maison-fans-la-casbah-de-tanger,booking,maison_vacances,https://www.booking.com/hotel/ma/petite-maison-fans-la-casbah-de-tanger.fr.html,608,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_the-african-tower-tanger,booking,maison_vacances,https://www.booking.com/hotel/ma/the-african-tower-tanger.fr.html,1064,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_casa-al-captane-au-medina-tanger,booking,maison_vacances,https://www.booking.com/hotel/ma/casa-al-captane-au-medina-tanger.fr.html,1201,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_cova360-tanger,booking,maison_vacances,https://www.booking.com/hotel/ma/cova360-tanger.fr.html,591,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_beralmar-assilah-chez-houda,booking,maison_vacances,https://www.booking.com/hotel/ma/beralmar-assilah-chez-houda.fr.html,788,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_charming-oceanfront-cottage-in-briech,booking,maison_vacances,https://www.booking.com/hotel/ma/charming-oceanfront-cottage-in-briech.fr.html,988,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-yamna-maison-typique-kasbah-de-tanger,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-yamna-maison-typique-kasbah-de-tanger.fr.html,1046,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-habibi-f-saint-laurent,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-habibi-f-saint-laurent.fr.html,2128,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_family-getaway-in-asilah-coastal-medina,booking,maison_vacances,https://www.booking.com/hotel/ma/family-getaway-in-asilah-coastal-medina.fr.html,712,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-zar9a,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-zar9a.fr.html,591,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_mesana,booking,maison_vacances,https://www.booking.com/hotel/ma/mesana.fr.html,2463,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_riad-mama-aicha-asilah2,booking,maison_vacances,https://www.booking.com/hotel/ma/riad-mama-aicha-asilah2.fr.html,985,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_belle-maison-ou-coeur-tanger,booking,maison_vacances,https://www.booking.com/hotel/ma/belle-maison-ou-coeur-tanger.fr.html,399,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dr-ldyf-mrhb,booking,maison_vacances,https://www.booking.com/hotel/ma/dr-ldyf-mrhb.fr.html,2956,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_maison-othmane,booking,maison_vacances,https://www.booking.com/hotel/ma/maison-othmane.fr.html,591,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_encantadora-casa-centrica,booking,maison_vacances,https://www.booking.com/hotel/ma/encantadora-casa-centrica.fr.html,1549,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dija-riad-suite,booking,maison_vacances,https://www.booking.com/hotel/ma/dija-riad-suite.fr.html,1576,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-candal-assilah,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-candal-assilah.fr.html,1576,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_maison-a-jbila-pres-de-la-plage,booking,maison_vacances,https://www.booking.com/hotel/ma/maison-a-jbila-pres-de-la-plage.fr.html,7390,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_tidal-tranquillity-costal-escape,booking,maison_vacances,https://www.booking.com/hotel/ma/tidal-tranquillity-costal-escape.fr.html,8621,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_apartamento-asilah,booking,maison_vacances,https://www.booking.com/hotel/ma/apartamento-asilah.fr.html,493,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_3-bedrooms-villa-at-asilah-500-m-away-from-the-beach-with-sea-view-privat-asilah,booking,maison_vacances,https://www.booking.com/hotel/ma/3-bedrooms-villa-at-asilah-500-m-away-from-the-beach-with-sea-view-privat-asilah.fr.html,1664,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_ashila-hawmat-ginawa,booking,maison_vacances,https://www.booking.com/hotel/ma/ashila-hawmat-ginawa.fr.html,246,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_abdellah-al-berrak,booking,maison_vacances,https://www.booking.com/hotel/ma/abdellah-al-berrak.fr.html,503,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-abdo-asilah,booking,maison_vacances,https://www.booking.com/hotel/ma/villa-abdo-asilah.fr.html,2606,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_la-casa-de-larache,booking,maison_vacances,https://www.booking.com/hotel/ma/la-casa-de-larache.fr.html,640,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_hilton-residence-view-tower-sea-view-11f,booking,maison_vacances,https://www.booking.com/hotel/ma/hilton-residence-view-tower-sea-view-11f.fr.html,1993,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-tazrout,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-tazrout.fr.html,887,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-hakouna-matata,booking,maison_vacances,https://www.booking.com/hotel/ma/dar-hakouna-matata.fr.html,3547,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_fluture,booking,maison_vacances,https://www.booking.com/hotel/ma/fluture.fr.html,1281,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_private-rooftop-with-sea-amp-medina-views,booking,villa,https://www.booking.com/hotel/ma/private-rooftop-with-sea-amp-medina-views.fr.html,1567,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-merkala-beach,booking,villa,https://www.booking.com/hotel/ma/villa-merkala-beach.fr.html,3078,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-lujosa-con-vistas-al-mar,booking,villa,https://www.booking.com/hotel/ma/villa-lujosa-con-vistas-al-mar.fr.html,1748,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-agnes,booking,villa,https://www.booking.com/hotel/ma/villa-agnes.fr.html,4379,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-ghailan,booking,villa,https://www.booking.com/hotel/ma/villa-ghailan.fr.html,1331,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_elegant-villa-with-private-pool-full-privacy,booking,villa,https://www.booking.com/hotel/ma/elegant-villa-with-private-pool-full-privacy.fr.html,4379,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-naima,booking,villa,https://www.booking.com/hotel/ma/villa-naima.fr.html,2956,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-eleonor,booking,villa,https://www.booking.com/hotel/ma/villa-eleonor.fr.html,4270,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_bait-yazid-ali,booking,villa,https://www.booking.com/hotel/ma/bait-yazid-ali.fr.html,640,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_privet-villa-with-private-swimming-pool,booking,villa,https://www.booking.com/hotel/ma/privet-villa-with-private-swimming-pool.fr.html,2779,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-linda,booking,villa,https://www.booking.com/hotel/ma/villa-linda.fr.html,2737,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-tanger-cap-spartel,booking,villa,https://www.booking.com/hotel/ma/villa-tanger-cap-spartel.fr.html,2722,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_la-ola-villa-with-panoramic-views-of-the-atlantic,booking,villa,https://www.booking.com/hotel/ma/la-ola-villa-with-panoramic-views-of-the-atlantic.fr.html,2857,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-vue-sur-mer-avec-piscine-houara,booking,villa,https://www.booking.com/hotel/ma/villa-vue-sur-mer-avec-piscine-houara.fr.html,3153,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_brand-new-private-luxury-villa-with-pool,booking,villa,https://www.booking.com/hotel/ma/brand-new-private-luxury-villa-with-pool.fr.html,6404,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-rayan-amp-adam,booking,villa,https://www.booking.com/hotel/ma/villa-rayan-amp-adam.fr.html,2857,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_jnan-lemonie,booking,villa,https://www.booking.com/hotel/ma/jnan-lemonie.fr.html,4927,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-estria,booking,villa,https://www.booking.com/hotel/ma/villa-estria.fr.html,2190,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_stylish-villa-in-tanger-with-pool,booking,villa,https://www.booking.com/hotel/ma/stylish-villa-in-tanger-with-pool.fr.html,1736,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-le-luxe,booking,villa,https://www.booking.com/hotel/ma/villa-le-luxe.fr.html,4270,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-k-m,booking,villa,https://www.booking.com/hotel/ma/villa-k-m.fr.html,1675,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-swimming-pool-jacuzzi-steam-room,booking,villa,https://www.booking.com/hotel/ma/villa-swimming-pool-jacuzzi-steam-room.fr.html,2463,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-misterkoch,booking,villa,https://www.booking.com/hotel/ma/villa-misterkoch.fr.html,2956,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_falaise-d-or-ocean-view-tanger,booking,villa,https://www.booking.com/hotel/ma/falaise-d-or-ocean-view-tanger.fr.html,8430,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_mydar-achakkar,booking,villa,https://www.booking.com/hotel/ma/mydar-achakkar.fr.html,2531,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-mejlaw,booking,villa,https://www.booking.com/hotel/ma/villa-mejlaw.fr.html,4927,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-elite-tanger,booking,villa,https://www.booking.com/hotel/ma/villa-elite-tanger.fr.html,13685,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_entire-villa-private-pool-amp-garden-amp-no-overlooking,booking,villa,https://www.booking.com/hotel/ma/entire-villa-private-pool-amp-garden-amp-no-overlooking.fr.html,5912,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_location-villa-vacances-sur-tanger,booking,villa,https://www.booking.com/hotel/ma/location-villa-vacances-sur-tanger.fr.html,3273,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-ms-tanger,booking,villa,https://www.booking.com/hotel/ma/villa-ms-tanger.fr.html,15164,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-hassan-hassan,booking,villa,https://www.booking.com/hotel/ma/villa-hassan-hassan.fr.html,4335,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_front-beach-villa-achakkar,booking,villa,https://www.booking.com/hotel/ma/front-beach-villa-achakkar.fr.html,2168,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_new-villa-with-huge-swimming-pool-and-6-bedrooms,booking,villa,https://www.booking.com/hotel/ma/new-villa-with-huge-swimming-pool-and-6-bedrooms.fr.html,1793,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-farid-tanger1,booking,villa,https://www.booking.com/hotel/ma/villa-farid-tanger1.fr.html,3547,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_3-bedroom-swimming-pool-villa,booking,villa,https://www.booking.com/hotel/ma/3-bedroom-swimming-pool-villa.fr.html,1653,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-diyafa-kannoua,booking,villa,https://www.booking.com/hotel/ma/dar-diyafa-kannoua.fr.html,602,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_mediouna-tanger,booking,villa,https://www.booking.com/hotel/ma/mediouna-tanger.fr.html,5124,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-aurea-5br-pool,booking,villa,https://www.booking.com/hotel/ma/villa-aurea-5br-pool.fr.html,4927,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_stylish-family-sized-villa-for-rent,booking,villa,https://www.booking.com/hotel/ma/stylish-family-sized-villa-for-rent.fr.html,1774,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_lovely-villa,booking,villa,https://www.booking.com/hotel/ma/lovely-villa.fr.html,7664,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-des-lauriers,booking,villa,https://www.booking.com/hotel/ma/villa-des-lauriers.fr.html,3941,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_sea-view-villa-tanger,booking,villa,https://www.booking.com/hotel/ma/sea-view-villa-tanger.fr.html,7664,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-deyafa,booking,villa,https://www.booking.com/hotel/ma/dar-deyafa.fr.html,3449,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_hill-valley-luxury-villa-near-asilah-and-tanger,booking,villa,https://www.booking.com/hotel/ma/hill-valley-luxury-villa-near-asilah-and-tanger.fr.html,65687,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_riad-oasis-d-39-asilah,booking,maison_hotes,https://www.booking.com/hotel/ma/riad-oasis-d-39-asilah.fr.html,1035,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_darna1,booking,maison_hotes,https://www.booking.com/hotel/ma/darna1.fr.html,532,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-zarrouk-eco-lodge-briech-assilah,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-zarrouk-eco-lodge-briech-assilah.fr.html,1564,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_la-perle-de-briech-asillah1,booking,maison_hotes,https://www.booking.com/hotel/ma/la-perle-de-briech-asillah1.fr.html,291,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-souad-tanger,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-souad-tanger.fr.html,186,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-adam-tangier,booking,maison_hotes,https://www.booking.com/hotel/ma/villa-adam-tangier.fr.html,547,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_riad-larache,booking,maison_hotes,https://www.booking.com/hotel/ma/riad-larache.fr.html,581,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_abmgreen,booking,maison_hotes,https://www.booking.com/hotel/ma/abmgreen.fr.html,1101,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_cozy-vintage-styl-bedroom-in-tangier,booking,maison_hotes,https://www.booking.com/hotel/ma/cozy-vintage-styl-bedroom-in-tangier.fr.html,276,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_tanjalucia-hostel-tanger1,booking,maison_hotes,https://www.booking.com/hotel/ma/tanjalucia-hostel-tanger1.fr.html,325,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dmina-house,booking,maison_hotes,https://www.booking.com/hotel/ma/dmina-house.fr.html,985,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_kasbay-maison-d-hotes-tanger-medina,booking,maison_hotes,https://www.booking.com/hotel/ma/kasbay-maison-d-hotes-tanger-medina.fr.html,1310,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-tanja,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-tanja.fr.html,1232,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_kasba-green,booking,maison_hotes,https://www.booking.com/hotel/ma/kasba-green.fr.html,874,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-naciria-tanger,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-naciria-tanger.fr.html,558,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_le-riad-32-old-medina-asilah,booking,maison_hotes,https://www.booking.com/hotel/ma/le-riad-32-old-medina-asilah.fr.html,684,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_nj-house-tanger,booking,maison_hotes,https://www.booking.com/hotel/ma/nj-house-tanger.fr.html,1921,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_zagour-houses,booking,maison_hotes,https://www.booking.com/hotel/ma/zagour-houses.fr.html,227,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_tanjitan-hospitalite,booking,maison_hotes,https://www.booking.com/hotel/ma/tanjitan-hospitalite.fr.html,302,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_coszab1,booking,maison_hotes,https://www.booking.com/hotel/ma/coszab1.fr.html,430,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_riad-al-qurtubi,booking,maison_hotes,https://www.booking.com/hotel/ma/riad-al-qurtubi.fr.html,1490,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-lalla-yasmina-gest-house,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-lalla-yasmina-gest-house.fr.html,416,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_mar-y-montana-house,booking,maison_hotes,https://www.booking.com/hotel/ma/mar-y-montana-house.fr.html,1478,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_achakar-32,booking,maison_hotes,https://www.booking.com/hotel/ma/achakar-32.fr.html,1305,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-el-pirata-asilah,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-el-pirata-asilah.fr.html,326,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-el-hayet,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-el-hayet.fr.html,657,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-west-tangier-assilah,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-west-tangier-assilah.fr.html,936,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_nbta-house,booking,maison_hotes,https://www.booking.com/hotel/ma/nbta-house.fr.html,876,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_absinthe-guesthouse,booking,maison_hotes,https://www.booking.com/hotel/ma/absinthe-guesthouse.fr.html,1179,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-baba-tanger2,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-baba-tanger2.fr.html,2513,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_kasbah-house,booking,maison_hotes,https://www.booking.com/hotel/ma/kasbah-house.fr.html,3547,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_studio-high-lux-01,booking,maison_hotes,https://www.booking.com/hotel/ma/studio-high-lux-01.fr.html,493,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_aertistic-space-in-the-centre,booking,maison_hotes,https://www.booking.com/hotel/ma/aertistic-space-in-the-centre.fr.html,265,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_chambre-double-privee-surf-camp-achakkar,booking,maison_hotes,https://www.booking.com/hotel/ma/chambre-double-privee-surf-camp-achakkar.fr.html,1379,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-le-belvedere,booking,maison_hotes,https://www.booking.com/hotel/ma/villa-le-belvedere.fr.html,2759,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_studio-ocean-view,booking,maison_hotes,https://www.booking.com/hotel/ma/studio-ocean-view.fr.html,690,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_jnane-yemma,booking,maison_hotes,https://www.booking.com/hotel/ma/jnane-yemma.fr.html,846,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_villa-andalus,booking,maison_hotes,https://www.booking.com/hotel/ma/villa-andalus.fr.html,394,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_chambre-au-calme-a-3mn-de-l-aeroport-30mn-a-pied,booking,maison_hotes,https://www.booking.com/hotel/ma/chambre-au-calme-a-3mn-de-l-aeroport-30mn-a-pied.fr.html,438,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_studio-sky-lux-94,booking,maison_hotes,https://www.booking.com/hotel/ma/studio-sky-lux-94.fr.html,547,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_casa-celia,booking,maison_hotes,https://www.booking.com/hotel/ma/casa-celia.fr.html,195,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_aertisticspace-in-the-center-room-8,booking,maison_hotes,https://www.booking.com/hotel/ma/aertisticspace-in-the-center-room-8.fr.html,187,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_room-in-perefct-location,booking,maison_hotes,https://www.booking.com/hotel/ma/room-in-perefct-location.fr.html,201,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_le-terracotta-asilah-douar-dmina,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/le-terracotta-asilah-douar-dmina.fr.html,1314,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_riad-aicha-assilah,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/riad-aicha-assilah.fr.html,438,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-nour,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/dar-nour.fr.html,3065,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-gara,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/dar-gara.fr.html,454,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_the-medina-riad,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/the-medina-riad.fr.html,217,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_syrah-home,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/syrah-home.fr.html,394,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_riad-ider,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/riad-ider.fr.html,936,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_blue-mansion,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/blue-mansion.fr.html,591,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_bayt-alice,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/bayt-alice.fr.html,581,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_sea-view-house,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/sea-view-house.fr.html,876,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_air-de-tanger,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/air-de-tanger.fr.html,798,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_kasbah-rose,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/kasbah-rose.fr.html,1259,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_sultana-larache,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/sultana-larache.fr.html,1193,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-yasmine-tanger,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/dar-yasmine-tanger.fr.html,725,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_christina-39-s-house-asilah,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/christina-39-s-house-asilah.fr.html,438,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_la-ola,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/la-ola.fr.html,709,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_maison-d-hotes-berbari,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/maison-d-hotes-berbari.fr.html,936,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-tanger-medina,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/dar-tanger-medina.fr.html,571,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_chez-reda-assilah1,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/chez-reda-assilah1.fr.html,640,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-tin-jaa,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/dar-tin-jaa.fr.html,1307,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-chefchaouen-tanger,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/dar-chefchaouen-tanger.fr.html,835,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_maison-des-palmiers,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/maison-des-palmiers.fr.html,3295,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_artisticspace-in-the-center-richbreakfast-included-tanger,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/artisticspace-in-the-center-richbreakfast-included-tanger.fr.html,170,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_studio-cozy-04,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/studio-cozy-04.fr.html,394,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_aertisticspace-in-the-center-richbreakfast-included,booking,riad_chambre_hotes,https://www.booking.com/hotel/ma/aertisticspace-in-the-center-richbreakfast-included.fr.html,94,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_hilton-tangier-al-houara-resort-spa,booking,hotel,https://www.booking.com/hotel/ma/hilton-tangier-al-houara-resort-spa.fr.html,1870,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_residence-puerto-marina-corniche-d-39-asilah,booking,hotel,https://www.booking.com/hotel/ma/residence-puerto-marina-corniche-d-39-asilah.fr.html,493,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_casa-bahia-asilah,booking,hotel,https://www.booking.com/hotel/ma/casa-bahia-asilah.fr.html,780,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_al-alba-asilah,booking,hotel,https://www.booking.com/hotel/ma/al-alba-asilah.fr.html,920,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_asilah-32,booking,hotel,https://www.booking.com/hotel/ma/asilah-32.fr.html,1091,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_al-khaima,booking,hotel,https://www.booking.com/hotel/ma/al-khaima.fr.html,887,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_dar-bouanani,booking,hotel,https://www.booking.com/hotel/ma/dar-bouanani.fr.html,345,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_azayla-asilah,booking,hotel,https://www.booking.com/hotel/ma/azayla-asilah.fr.html,443,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_pasta-plaza,booking,hotel,https://www.booking.com/hotel/ma/pasta-plaza.fr.html,640,,,Assilah,None,None,assilah,2026-12-02,2027-01-01
+booking_appatements-dior-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/appatements-dior-al-hoceima.fr.html,394,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_al-hoceima-hay-bades-villa,booking,appartement,https://www.booking.com/hotel/ma/al-hoceima-hay-bades-villa.fr.html,1372,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_residence-villa-blanca,booking,appartement,https://www.booking.com/hotel/ma/residence-villa-blanca.fr.html,1055,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_haitham-oulkadi,booking,appartement,https://www.booking.com/hotel/ma/haitham-oulkadi.fr.html,1358,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_al-hoceima-apartments,booking,appartement,https://www.booking.com/hotel/ma/al-hoceima-apartments.fr.html,670,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-center-ville-vip-alhoceima,booking,appartement,https://www.booking.com/hotel/ma/appartement-center-ville-vip-alhoceima.fr.html,657,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_suite-parentale-et-2-chambres-luxe-moderne-a-5-min-de-la-plage,booking,appartement,https://www.booking.com/hotel/ma/suite-parentale-et-2-chambres-luxe-moderne-a-5-min-de-la-plage.fr.html,576,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-quartier-marsa-al-hoceima-1,booking,appartement,https://www.booking.com/hotel/ma/appartement-quartier-marsa-al-hoceima-1.fr.html,461,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_apart-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/apart-al-hoceima.fr.html,788,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_luxury-apartment-with-private-patio-amp-city-charm,booking,appartement,https://www.booking.com/hotel/ma/luxury-apartment-with-private-patio-amp-city-charm.fr.html,975,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_riadh-bades,booking,appartement,https://www.booking.com/hotel/ma/riadh-bades.fr.html,1074,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-moderne-hay-marsa,booking,appartement,https://www.booking.com/hotel/ma/appartement-moderne-hay-marsa.fr.html,820,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-a-louer-a-al-hoceima-sidi-abid,booking,appartement,https://www.booking.com/hotel/ma/appartement-a-louer-a-al-hoceima-sidi-abid.fr.html,591,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-riyam,booking,appartement,https://www.booking.com/hotel/ma/appartement-riyam.fr.html,745,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_new-cozy-apartment-pool-sea-and-mountain-view,booking,appartement,https://www.booking.com/hotel/ma/new-cozy-apartment-pool-sea-and-mountain-view.fr.html,690,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-a-louer-al-hoceima-mirador,booking,appartement,https://www.booking.com/hotel/ma/appartement-a-louer-al-hoceima-mirador.fr.html,657,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_apart-nordin,booking,appartement,https://www.booking.com/hotel/ma/apart-nordin.fr.html,394,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-elegant-avec-salon-moderne-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/appartement-elegant-avec-salon-moderne-al-hoceima.fr.html,1095,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_les-apparts-d-orient-2d,booking,appartement,https://www.booking.com/hotel/ma/les-apparts-d-orient-2d.fr.html,1061,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-alhoceima-vip-sfiha,booking,appartement,https://www.booking.com/hotel/ma/appartement-alhoceima-vip-sfiha.fr.html,985,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appart-quemadou-ghinia,booking,appartement,https://www.booking.com/hotel/ma/appart-quemadou-ghinia.fr.html,1182,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-chic-et-confortable-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/appartement-chic-et-confortable-al-hoceima.fr.html,1095,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-familial-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/appartement-familial-al-hoceima.fr.html,542,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_carabonita-panorama-apartements,booking,appartement,https://www.booking.com/hotel/ma/carabonita-panorama-apartements.fr.html,2217,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_al-hoceima-city-appartement-2,booking,appartement,https://www.booking.com/hotel/ma/al-hoceima-city-appartement-2.fr.html,493,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-touristique-complexe-radisson,booking,appartement,https://www.booking.com/hotel/ma/appartement-touristique-complexe-radisson.fr.html,2759,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-familial-al-hoceima-al-hoceima1,booking,appartement,https://www.booking.com/hotel/ma/appartement-familial-al-hoceima-al-hoceima1.fr.html,547,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appart-al-hoceima-lhsym,booking,appartement,https://www.booking.com/hotel/ma/appart-al-hoceima-lhsym.fr.html,690,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_rs-amp-apartments-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/rs-amp-apartments-al-hoceima.fr.html,1314,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_shq-llkr-lywmy-khs-bl-y-l-lhsym,booking,appartement,https://www.booking.com/hotel/ma/shq-llkr-lywmy-khs-bl-y-l-lhsym.fr.html,443,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_little-spot,booking,appartement,https://www.booking.com/hotel/ma/little-spot.fr.html,356,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_les-apparts-d-orient-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/les-apparts-d-orient-al-hoceima.fr.html,1024,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_ilyass-house-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/ilyass-house-al-hoceima.fr.html,493,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_med-furnished-apartment,booking,appartement,https://www.booking.com/hotel/ma/med-furnished-apartment.fr.html,1095,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_comfy-stay-terra-youssef,booking,appartement,https://www.booking.com/hotel/ma/comfy-stay-terra-youssef.fr.html,651,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_vacation-appartement-in-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/vacation-appartement-in-al-hoceima.fr.html,547,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_shq-mtl-l-lbhr-k,booking,appartement,https://www.booking.com/hotel/ma/shq-mtl-l-lbhr-k.fr.html,788,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_shq-llkr-lywmy-khs-ll-y-lt,booking,appartement,https://www.booking.com/hotel/ma/shq-llkr-lywmy-khs-ll-y-lt.fr.html,739,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-al-hoceima-al-hoceima4,booking,appartement,https://www.booking.com/hotel/ma/appartement-al-hoceima-al-hoceima4.fr.html,1314,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_fleur-d-oranger-appartement-au-centre-de-la-villle,booking,appartement,https://www.booking.com/hotel/ma/fleur-d-oranger-appartement-au-centre-de-la-villle.fr.html,1165,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_comfystay-a1,booking,appartement,https://www.booking.com/hotel/ma/comfystay-a1.fr.html,690,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-proche-de-la-mer-al-hoceima,booking,appartement,https://www.booking.com/hotel/ma/appartement-proche-de-la-mer-al-hoceima.fr.html,465,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_azure-breeze-retreat-mediterranean-comfort,booking,appartement,https://www.booking.com/hotel/ma/azure-breeze-retreat-mediterranean-comfort.fr.html,16816,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_les-apparts-d-orient,booking,appartement,https://www.booking.com/hotel/ma/les-apparts-d-orient.fr.html,884,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_ajdir-al-hoceima2,booking,appartement,https://www.booking.com/hotel/ma/ajdir-al-hoceima2.fr.html,946,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_elmanzah,booking,appartement,https://www.booking.com/hotel/ma/elmanzah.fr.html,542,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-rif-roayal,booking,appartement,https://www.booking.com/hotel/ma/appartement-rif-roayal.fr.html,766,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_casa-calabonita,booking,appartement,https://www.booking.com/hotel/ma/casa-calabonita.fr.html,1478,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_akr-appartement,booking,appartement,https://www.booking.com/hotel/ma/akr-appartement.fr.html,443,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_al-hoceima-center-apartment,booking,maison_vacances,https://www.booking.com/hotel/ma/al-hoceima-center-apartment.fr.html,438,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_mini-villa-al-hoceima-al-hoceima1,booking,maison_vacances,https://www.booking.com/hotel/ma/mini-villa-al-hoceima-al-hoceima1.fr.html,1305,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_mini-villa-al-hoceima-al-hoceima2,booking,maison_vacances,https://www.booking.com/hotel/ma/mini-villa-al-hoceima-al-hoceima2.fr.html,1025,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_the-grey-haven-at-ait-kamara,booking,maison_vacances,https://www.booking.com/hotel/ma/the-grey-haven-at-ait-kamara.fr.html,525,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_mini-villa-alhoceima,booking,maison_vacances,https://www.booking.com/hotel/ma/mini-villa-alhoceima.fr.html,1481,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_la-colombe-beni-bouayach,booking,maison_vacances,https://www.booking.com/hotel/ma/la-colombe-beni-bouayach.fr.html,728,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-dans-villa,booking,maison_vacances,https://www.booking.com/hotel/ma/appartement-dans-villa.fr.html,328,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_villa-mansoura,booking,maison_vacances,https://www.booking.com/hotel/ma/villa-mansoura.fr.html,1040,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_mini-villa-ajdir-a-cote-de-la-plage-de-sefiha,booking,villa,https://www.booking.com/hotel/ma/mini-villa-ajdir-a-cote-de-la-plage-de-sefiha.fr.html,591,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_mini-villa-trougout,booking,villa,https://www.booking.com/hotel/ma/mini-villa-trougout.fr.html,1084,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_mini-villa-ajdir-ajdir,booking,villa,https://www.booking.com/hotel/ma/mini-villa-ajdir-ajdir.fr.html,657,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_villa-neuf-3-min-de-la-plage-climatise,booking,villa,https://www.booking.com/hotel/ma/villa-neuf-3-min-de-la-plage-climatise.fr.html,1478,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_dwr-ydswlyn-qlym-lhsym-lmgrb,booking,maison_hotes,https://www.booking.com/hotel/ma/dwr-ydswlyn-qlym-lhsym-lmgrb.fr.html,591,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_dar-ouarda,booking,maison_hotes,https://www.booking.com/hotel/ma/dar-ouarda.fr.html,728,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_radisson-blu-resort-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/radisson-blu-resort-al-hoceima.fr.html,729,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_la-perla,booking,hotel,https://www.booking.com/hotel/ma/la-perla.fr.html,657,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_mira-palace,booking,hotel,https://www.booking.com/hotel/ma/mira-palace.fr.html,806,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_ha-tel-al-hoceima-bay,booking,hotel,https://www.booking.com/hotel/ma/ha-tel-al-hoceima-bay.fr.html,729,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_golden-bay-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/golden-bay-al-hoceima.fr.html,704,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_royal-rif,booking,hotel,https://www.booking.com/hotel/ma/royal-rif.fr.html,375,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_la-marina-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/la-marina-al-hoceima.fr.html,328,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_cataleya-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/cataleya-al-hoceima.fr.html,434,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_national-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/national-al-hoceima.fr.html,245,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_radisson-blu-residences-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/radisson-blu-residences-al-hoceima.fr.html,792,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_nexus-budget,booking,hotel,https://www.booking.com/hotel/ma/nexus-budget.fr.html,183,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_antwerpen-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/antwerpen-al-hoceima.fr.html,335,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appart-puerto-marino-al-hoceima1,booking,hotel,https://www.booking.com/hotel/ma/appart-puerto-marino-al-hoceima1.fr.html,739,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_bio,booking,hotel,https://www.booking.com/hotel/ma/bio.fr.html,2463,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_beautiful-elegant-apartment-for-rent,booking,hotel,https://www.booking.com/hotel/ma/beautiful-elegant-apartment-for-rent.fr.html,205,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_breeze-apart,booking,hotel,https://www.booking.com/hotel/ma/breeze-apart.fr.html,248,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_apartment-in-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/apartment-in-al-hoceima.fr.html,438,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_les-iris,booking,hotel,https://www.booking.com/hotel/ma/les-iris.fr.html,427,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-souani-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/appartement-souani-al-hoceima.fr.html,287,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_rif-apartments,booking,hotel,https://www.booking.com/hotel/ma/rif-apartments.fr.html,346,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_belle-vue-appartement-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/belle-vue-appartement-al-hoceima.fr.html,776,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-sidi-abid-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/appartement-sidi-abid-al-hoceima.fr.html,384,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-proche-de-la-corniche-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/appartement-proche-de-la-corniche-al-hoceima.fr.html,355,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartment-igar-azougagh-elhoceima,booking,hotel,https://www.booking.com/hotel/ma/appartment-igar-azougagh-elhoceima.fr.html,438,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-dalisa,booking,hotel,https://www.booking.com/hotel/ma/appartement-dalisa.fr.html,798,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_sidi-abid-apartment,booking,hotel,https://www.booking.com/hotel/ma/sidi-abid-apartment.fr.html,613,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-neuf-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/appartement-neuf-al-hoceima.fr.html,345,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-luxe-proche-de-la-corniche,booking,hotel,https://www.booking.com/hotel/ma/appartement-luxe-proche-de-la-corniche.fr.html,576,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-moderne-tres-proche-toutes-commodites,booking,hotel,https://www.booking.com/hotel/ma/appartement-moderne-tres-proche-toutes-commodites.fr.html,638,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_darmoucha,booking,hotel,https://www.booking.com/hotel/ma/darmoucha.fr.html,586,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_skn-lhy-ljdyd-1,booking,hotel,https://www.booking.com/hotel/ma/skn-lhy-ljdyd-1.fr.html,168,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-4eme-etage-deux-facade,booking,hotel,https://www.booking.com/hotel/ma/appartement-4eme-etage-deux-facade.fr.html,665,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_mini-villa-2-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/mini-villa-2-al-hoceima.fr.html,961,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-biela,booking,hotel,https://www.booking.com/hotel/ma/appartement-biela.fr.html,552,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-de-luxe-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/appartement-de-luxe-al-hoceima.fr.html,1104,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_casa-olivos,booking,hotel,https://www.booking.com/hotel/ma/casa-olivos.fr.html,1637,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartement-a-louer-al-hoceima-igar-azougar,booking,hotel,https://www.booking.com/hotel/ma/appartement-a-louer-al-hoceima-igar-azougar.fr.html,493,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_mini-villa-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/mini-villa-al-hoceima.fr.html,924,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_ayman,booking,hotel,https://www.booking.com/hotel/ma/ayman.fr.html,135,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_jolie-garconniere-a-el-hoceima-al-hoceima,booking,hotel,https://www.booking.com/hotel/ma/jolie-garconniere-a-el-hoceima-al-hoceima.fr.html,493,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
+booking_appartementvilla-matadero,booking,hotel,https://www.booking.com/hotel/ma/appartementvilla-matadero.fr.html,747,,,Al Hoceïma,None,None,al_hoceima,2026-12-02,2027-01-01
