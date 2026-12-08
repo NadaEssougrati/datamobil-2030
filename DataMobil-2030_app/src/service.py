@@ -45,10 +45,13 @@ class Service:
             self.sim.jours, self.sim.calage_google = pickle.load(open(cache, "rb"))
         else:
             self.sim = Simulation(self.r, self.d)
-            cache.parent.mkdir(exist_ok=True)
-            for f in cache.parent.glob("simulation_*.pkl"):
-                f.unlink()
-            pickle.dump((self.sim.jours, self.sim.calage_google), open(cache, "wb"))
+            try:
+                cache.parent.mkdir(exist_ok=True)
+                for f in cache.parent.glob("simulation_*.pkl"):
+                    f.unlink()
+                pickle.dump((self.sim.jours, self.sim.calage_google), open(cache, "wb"))
+            except OSError:      # disque en lecture seule (Vercel) : on continue sans cache
+                pass
         self.compteur_logement = defaultdict(float)   # visiteurs déjà orientés par l'appli (θ augmente)
         self.temps_demarrage = round(time.time() - t0, 1)
 

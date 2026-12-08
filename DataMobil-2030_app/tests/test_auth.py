@@ -1,6 +1,7 @@
 """Comptes : inscription, connexion, trajets (base SQLite temporaire, sans lancer le moteur)."""
 import os, tempfile
 os.environ["DB_PATH"] = os.path.join(tempfile.mkdtemp(), "test.db")
+for v in ("DATABASE_URL", "POSTGRES_URL", "VERCEL"): os.environ.pop(v, None)      # jamais la vraie base
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 from api.auth import router, db
@@ -15,7 +16,7 @@ def test_inscription_connexion_et_mot_de_passe_hache():
     assert client.post("/api/auth/connexion", json={"email": "nada@test.ma", "mot_de_passe": "faux"}).status_code == 401
     assert client.post("/api/auth/connexion", json={"email": "NADA@test.ma", "mot_de_passe": "motdepasse1"}).status_code == 200
     with db() as c:
-        assert "motdepasse1" not in c.execute("SELECT mdp_hash FROM utilisateurs").fetchone()[0]
+        assert "motdepasse1" not in c.execute("SELECT mdp_hash FROM utilisateurs").fetchone()["mdp_hash"]
 
 
 def test_routes_protegees_et_trajets_par_utilisateur():

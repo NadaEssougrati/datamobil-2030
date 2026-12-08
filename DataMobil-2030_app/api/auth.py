@@ -1,5 +1,6 @@
 """
-Comptes utilisateurs DataMobil-2030 : SQLite (bibliothèque standard, aucun serveur à installer).
+Comptes utilisateurs DataMobil-2030 : SQLite en local (aucun serveur à installer), PostgreSQL si DATABASE_URL
+est définie (obligatoire sur Vercel, où le disque est en lecture seule et non partagé entre instances).
 Mots de passe hachés avec scrypt (jamais en clair), jeton signé HMAC-SHA256 valable 7 jours.
 Les données du moteur (CSV, GeoJSON) ne passent PAS par cette base : elle ne contient que les comptes,
 les trajets enregistrés par les habitants et les préférences des visiteurs.
@@ -9,6 +10,12 @@ from pathlib import Path
 from typing import Optional
 from fastapi import APIRouter, Depends, Header, HTTPException
 from pydantic import BaseModel, Field
+
+try:
+    import psycopg
+    from psycopg.rows import dict_row
+except ImportError:      # facultatif en local : SQLite suffit
+    psycopg = None
 
 ROOT = Path(__file__).resolve().parents[1]
 DUREE_JETON = 7 * 24 * 3600
@@ -22,9 +29,20 @@ def chemin_db():
     return Path(os.getenv("DB_PATH", ROOT / "data" / "users.db"))
 
 
+def url_postgres():
+    return os.getenv("DATABASE_URL") or os.getenv("POSTGRES_URL")
+
+
+def _non_configure(variable):
+    print(f"[auth] variable d'environnement manquante sur Vercel : {variable}", flush=True)
+    return HTTPException(503, "Les comptes sont momentanément indisponibles (configuration du serveur)")
+
+
 def cle_secrete():
     if os.getenv("SECRET_KEY"):
         return os.environ["SECRET_KEY"].encode()
+    if os.getenv("VERCEL"):
+        raise _non_configure("SECRET_KEY")
     f = chemin_db().with_suffix(".secret")
     f.parent.mkdir(parents=True, exist_ok=True)
     if not f.exists():
@@ -32,24 +50,62 @@ def cle_secrete():
     return f.read_text().strip().encode()
 
 
+SCHEMA = """
+    CREATE TABLE IF NOT EXISTS utilisateurs (
+        id {cle_auto}, nom TEXT NOT NULL, email TEXT NOT NULL UNIQUE,
+        mdp_hash TEXT NOT NULL, role TEXT NOT NULL CHECK (role IN ('visiteur','habitant')),
+        cree_le {date} NOT NULL DEFAULT CURRENT_TIMESTAMP);
+    CREATE TABLE IF NOT EXISTS trajets_habitant (
+        id {cle_auto},
+        id_utilisateur INTEGER NOT NULL REFERENCES utilisateurs(id) ON DELETE CASCADE,
+        origine TEXT NOT NULL, destination TEXT NOT NULL, heure TEXT NOT NULL, mode TEXT NOT NULL,
+        cree_le {date} NOT NULL DEFAULT CURRENT_TIMESTAMP);
+    CREATE TABLE IF NOT EXISTS preferences_visiteur (
+        id_utilisateur INTEGER PRIMARY KEY REFERENCES utilisateurs(id) ON DELETE CASCADE,
+        budget_nuit {reel}, budget_trajet {reel}, ville_depart TEXT, personnes INTEGER, nuits INTEGER);
+"""
+ERREURS_UNICITE = (sqlite3.IntegrityError,) + ((psycopg.errors.UniqueViolation,) if psycopg else ())
+_schema_pg_pret = False
+
+
+class _Postgres:
+    """Même usage que sqlite3 : `with db() as c: c.execute("... ?", (...))` ; valide puis ferme en sortie."""
+    def __init__(self, url):
+        # prepare_threshold=None : compatible avec les URL « pooled » (PgBouncer)
+        self.c = psycopg.connect(url, row_factory=dict_row, prepare_threshold=None, connect_timeout=10)
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        return self.c.__exit__(*exc)
+
+    def execute(self, sql, params=()):
+        return self.c.execute(sql.replace("?", "%s"), params)
+
+
+def _db_postgres(url):
+    global _schema_pg_pret
+    if psycopg is None:
+        raise RuntimeError("DATABASE_URL est définie mais psycopg n'est pas installé (pip install -r requirements.txt)")
+    if not _schema_pg_pret:
+        with psycopg.connect(url, prepare_threshold=None, connect_timeout=10) as c:
+            c.execute("SELECT pg_advisory_xact_lock(2030)")      # deux instances peuvent démarrer en même temps
+            c.execute(SCHEMA.format(cle_auto="INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY",
+                                    date="TIMESTAMPTZ", reel="DOUBLE PRECISION"))
+        _schema_pg_pret = True
+    return _Postgres(url)
+
+
 def db():
+    if url_postgres():
+        return _db_postgres(url_postgres())
+    if os.getenv("VERCEL"):
+        raise _non_configure("DATABASE_URL")
     p = chemin_db(); p.parent.mkdir(parents=True, exist_ok=True)
     c = sqlite3.connect(p); c.row_factory = sqlite3.Row
     c.execute("PRAGMA foreign_keys = ON")
-    c.executescript("""
-    CREATE TABLE IF NOT EXISTS utilisateurs (
-        id INTEGER PRIMARY KEY AUTOINCREMENT, nom TEXT NOT NULL, email TEXT NOT NULL UNIQUE,
-        mdp_hash TEXT NOT NULL, role TEXT NOT NULL CHECK (role IN ('visiteur','habitant')),
-        cree_le TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
-    CREATE TABLE IF NOT EXISTS trajets_habitant (
-        id INTEGER PRIMARY KEY AUTOINCREMENT,
-        id_utilisateur INTEGER NOT NULL REFERENCES utilisateurs(id) ON DELETE CASCADE,
-        origine TEXT NOT NULL, destination TEXT NOT NULL, heure TEXT NOT NULL, mode TEXT NOT NULL,
-        cree_le TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
-    CREATE TABLE IF NOT EXISTS preferences_visiteur (
-        id_utilisateur INTEGER PRIMARY KEY REFERENCES utilisateurs(id) ON DELETE CASCADE,
-        budget_nuit REAL, budget_trajet REAL, ville_depart TEXT, personnes INTEGER, nuits INTEGER);
-    """)
+    c.executescript(SCHEMA.format(cle_auto="INTEGER PRIMARY KEY AUTOINCREMENT", date="TEXT", reel="REAL"))
     return c
 
 
@@ -151,10 +207,10 @@ def inscription(d: Inscription):
         raise HTTPException(400, "Choisissez Visiteur ou Habitant")
     try:
         with db() as c:
-            cur = c.execute("INSERT INTO utilisateurs (nom, email, mdp_hash, role) VALUES (?,?,?,?)",
+            cur = c.execute("INSERT INTO utilisateurs (nom, email, mdp_hash, role) VALUES (?,?,?,?) RETURNING id",
                             (d.nom.strip(), email, hacher(d.mot_de_passe), d.role))
-            u = {"id": cur.lastrowid, "nom": d.nom.strip(), "email": email, "role": d.role}
-    except sqlite3.IntegrityError:
+            u = {"id": cur.fetchone()["id"], "nom": d.nom.strip(), "email": email, "role": d.role}
+    except ERREURS_UNICITE:
         raise HTTPException(409, "Cette adresse e-mail a déjà un compte")
     return _reponse(u)
 
@@ -218,11 +274,12 @@ def ajouter_trajet(d: Trajet, u=Depends(utilisateur_courant)):
     if d.mode not in MODES:
         raise HTTPException(400, "Moyen de transport invalide")
     with db() as c:
-        if c.execute("SELECT COUNT(*) FROM trajets_habitant WHERE id_utilisateur = ?", (u["id"],)).fetchone()[0] >= 20:
+        if c.execute("SELECT COUNT(*) AS n FROM trajets_habitant WHERE id_utilisateur = ?", (u["id"],)).fetchone()["n"] >= 20:
             raise HTTPException(400, "Maximum 20 trajets enregistrés")
-        cur = c.execute("INSERT INTO trajets_habitant (id_utilisateur, origine, destination, heure, mode) VALUES (?,?,?,?,?)",
+        cur = c.execute("INSERT INTO trajets_habitant (id_utilisateur, origine, destination, heure, mode) VALUES (?,?,?,?,?) RETURNING id",
                         (u["id"], d.origine.strip(), d.destination.strip(), d.heure, d.mode))
-    return {"id": cur.lastrowid, **d.model_dump()}
+        tid = cur.fetchone()["id"]
+    return {"id": tid, **d.model_dump()}
 
 
 @router.delete("/moi/trajets/{tid}")

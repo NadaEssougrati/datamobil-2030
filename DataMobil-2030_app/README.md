@@ -54,8 +54,10 @@ automatiquement. Après toute modification des données, le cache de simulation 
 
 ## Comptes utilisateurs (SQLite)
 Les données du moteur restent en CSV et GeoJSON. Les comptes, les trajets des habitants et les préférences des visiteurs sont dans une base SQLite `data/users.db`, créée automatiquement au premier lancement.
-Tables : `utilisateurs` (mot de passe haché avec scrypt), `trajets_habitant` et `preferences_visiteur`, liées à `utilisateurs.id`. Variables optionnelles : `DB_PATH`, `SECRET_KEY`.
-Sur Render gratuit le disque est effacé à chaque déploiement : les comptes sont alors à recréer.
+Tables : `utilisateurs` (mot de passe haché avec scrypt), `trajets_habitant` et `preferences_visiteur`, liées à `utilisateurs.id`. Variables optionnelles en local : `DB_PATH`, `SECRET_KEY`.
+Si `DATABASE_URL` (ou `POSTGRES_URL`) est définie, les comptes sont stockés dans PostgreSQL au lieu de SQLite ; les tables sont créées automatiquement.
+**Sur Vercel**, `DATABASE_URL` et `SECRET_KEY` sont obligatoires : le disque y est en lecture seule, SQLite ne peut pas fonctionner.
+Sur Render gratuit sans `DATABASE_URL`, le disque est effacé à chaque déploiement : les comptes sont alors à recréer.
 
 ## Tests et validation
 

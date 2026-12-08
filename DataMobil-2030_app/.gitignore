@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+data/cache/
+data/users.db
+data/users.secret
+data/brut/
+.venv/
